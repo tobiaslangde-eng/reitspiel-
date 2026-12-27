@@ -111,3 +111,99 @@ small,.klein,.stufen span,.spiele small,.faelle small{font-size:.9rem}
   .kwerk button{flex:0 0 auto;min-width:62px;padding:6px 4px}
   .klauf{left:12px;translate:none;top:62px;flex-wrap:wrap;gap:6px;max-width:calc(100% - 24px)}
 }
+
+/* EKG-Trainer */
+:root{--ekgpapier:#fffaf8;--ekgfein:#f3c8be;--ekggrob:#e39b8c;--ekglinie:#1d2226}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--ekgpapier:#13171a;--ekgfein:#3a2b2b;--ekggrob:#573b38;--ekglinie:#7af0a8}}
+:root[data-theme=dark]{--ekgpapier:#13171a;--ekgfein:#3a2b2b;--ekggrob:#573b38;--ekglinie:#7af0a8}
+.ekgseite{max-width:1320px;margin:0 auto}
+.ekgseite .wahl.breit{margin:0 0 16px}
+.ekglayout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,1fr);gap:20px;align-items:start}
+.ekgpapier{display:block;max-width:none;background:var(--ekgpapier);border-radius:4px}
+.ekgzwoelf{display:flex;flex-wrap:wrap;gap:3px;overflow-x:auto}
+.ekgzelle{padding:0;border-radius:4px;overflow:hidden;border:1px solid var(--linie);background:none;cursor:zoom-in;line-height:0}
+.ekgzelle:hover{border-color:var(--blau)}
+.ekgrhythmus{margin:10px 0 0;border:1px solid var(--linie);border-radius:4px;overflow-x:auto;line-height:0}
+.ekggross{margin:12px 0 0;border:1px solid var(--blau);border-radius:6px;padding:4px;display:grid;gap:8px;justify-items:start;overflow-x:auto}
+.ekgwerk{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:12px 0 0}
+.ekgwerk .klein{margin:0;flex:1 1 180px}
+.ekgmessung{margin:0;padding:6px 12px;background:var(--blauh);color:var(--blau);border-radius:8px;font-size:.95rem}
+.ekgseite-rechts{display:grid;gap:18px;align-content:start}
+.ekgseite-rechts h2{margin:0 0 8px;font-size:1.05rem}
+.ekgliste{display:grid;gap:3px;margin:0;padding:0;max-height:330px;overflow:auto}
+.ekgliste li{list-style:none}
+.ekgliste button{width:100%;text-align:left;display:grid;gap:1px;padding:7px 10px;border-radius:9px;font-size:.95rem}
+.ekgliste small{color:var(--grau,var(--ink2));font-size:.85rem}
+.ekgliste button:hover{background:var(--flaeche)}
+.ekgliste [aria-pressed=true]{background:var(--blauh);color:var(--blau);font-weight:600}
+.ekgliste.knapp{max-height:200px}
+.ekgbefund dl{margin:0}
+.ekgbefund dt,.ekggebiete dt{font-weight:650;color:var(--blau);margin:10px 0 2px;font-size:.92rem}
+.ekgbefund dd,.ekggebiete dd{margin:0;font-size:.97rem}
+.ekgschritte{display:grid;gap:4px;margin:0 0 12px;padding:0}
+.ekgschritte li{list-style:none}
+.ekgschritte p{margin:4px 0 8px 10px;font-size:.95rem;color:var(--ink2)}
+.ekgaufloesung summary{cursor:pointer;font-weight:600;padding:8px 0}
+.ekgquiz{max-width:900px;margin:0 auto;display:grid;gap:6px;justify-items:start}.ekgquiz .ekgpapier{border:1px solid var(--linie)}.ekgquiz>.ekgpapier{max-width:100%}
+.ekgquiz h2{margin:14px 0 8px}
+.ekgloesung{background:var(--flaeche);border-radius:12px;padding:14px 16px;display:grid;gap:10px;justify-items:start}
+.b-ekg{background:var(--roth)}.b-ekg svg{order:-1;margin-bottom:auto;width:100%;height:auto;max-height:120px}.b-ekg path{fill:none;stroke:var(--rot);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+@media(max-width:1000px){.ekglayout{grid-template-columns:minmax(0,1fr)}.ekgzwoelf{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Laborwerte */
+.laborseite{max-width:880px;margin:0 auto}
+.laborseite .wahl.breit{margin:0 0 16px}
+.lwkopf{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:0 0 12px}
+.lwkopf .suchfeld{flex:1 1 220px}
+.lwliste{margin:0;padding:0;display:grid;gap:2px}
+.lwliste li{list-style:none;border-bottom:1px solid var(--linie)}
+.lwzeile{width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:11px 6px;text-align:left}
+.lwzeile:hover{background:var(--flaeche)}
+.lwref{color:var(--ink2);font-variant-numeric:tabular-nums;font-size:.95rem;white-space:nowrap}
+.lwdetail{padding:2px 6px 14px;display:grid;gap:8px}
+.lwdetail p{margin:0}
+.lwfaelle{margin:0;padding:0;display:grid;gap:8px}
+.lwfaelle li{list-style:none}
+.lwfaelle button{width:100%;text-align:left;display:grid;gap:3px;padding:14px 16px;border:1px solid var(--linie);border-radius:14px}
+.lwfaelle button:hover{border-color:var(--blau);background:var(--flaeche)}
+.lwfaelle small{color:var(--ink2)}
+.lwfall{display:grid;gap:10px;justify-items:start}
+.lwperson{color:var(--ink2);margin:0}
+.lwtab{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.lwtab th,.lwtab td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--linie);font-weight:400}
+.lwtab thead th{font-size:.85rem;color:var(--ink2);font-weight:600}
+.lwtab tbody th{font-weight:550}
+.lwtipp{border:1px solid var(--linie);border-radius:8px;padding:4px 10px;min-width:92px;text-align:left;font-variant-numeric:tabular-nums}
+.lwtipp[aria-pressed=true]{background:var(--blauh);border-color:var(--blau);color:var(--blau);font-weight:650}
+.lwtipp i{font-style:normal;margin-left:4px;font-weight:700}
+.lwtipp i.hoch{color:var(--rot)}.lwtipp i.tief{color:var(--blau)}
+.lwtab tr.ok .lwtipp{border-color:var(--gruen);background:var(--gruenh)}
+.lwtab tr.fehler .lwtipp{border-color:var(--rot);background:var(--roth)}
+.lwbalken{position:relative;display:block;width:100px;height:10px;background:var(--flaeche2);border-radius:5px}
+.lwbalken .feld{position:absolute;top:0;bottom:0;background:var(--gruenh);border-left:1px solid var(--gruen);border-right:1px solid var(--gruen)}
+.lwbalken .punkt{position:absolute;top:1px;width:8px;height:8px;border-radius:50%;background:var(--blau);translate:-50%}
+.lwbalken .punkt.raus{background:var(--rot)}
+.lwloesung{display:grid;gap:8px;justify-items:start;background:var(--flaeche);border-radius:14px;padding:16px 18px}
+.lwloesung h3{margin:6px 0 0;font-size:1rem}
+.lwloesung dt{font-weight:650;color:var(--blau);margin-top:8px}
+.lwloesung dd,.lwloesung p{margin:0}
+
+/* Pharmakologie-Labor */
+.pharmaseite{max-width:1180px;margin:0 auto}
+.pharmaseite .wahl.breit{margin:0 0 16px}
+.pharmalayout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:22px;align-items:start}
+.pharmaliste ul{margin:0;padding:0;display:grid;gap:2px;max-height:70vh;overflow:auto}
+.pharmaliste li{list-style:none}
+.pharmaliste button{width:100%;text-align:left;display:grid;gap:1px;padding:7px 10px;border-radius:9px}
+.pharmaliste small{color:var(--ink2);font-size:.82rem}
+.pharmaliste button:hover{background:var(--flaeche)}
+.pharmaliste [aria-pressed=true]{background:var(--blauh);color:var(--blau);font-weight:600}
+.pharmainhalt h2{margin:0}
+.pharmainhalt>.klein{margin:2px 0 14px}
+.pharmadl{margin:0;display:grid;gap:2px}
+.pharmadl dt{font-weight:650;color:var(--blau);margin-top:12px}
+.pharmadl dd{margin:0}
+@media(max-width:820px){.pharmalayout{grid-template-columns:minmax(0,1fr)}.pharmaliste ul{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));max-height:none}}
+
+/* In kleinen Vorschaubildern wäre die Beschriftung unlesbar klein */
+.mbild .schema text,.bb .schema text{display:none}

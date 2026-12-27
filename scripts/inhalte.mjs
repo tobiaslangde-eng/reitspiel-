@@ -66,7 +66,48 @@ for (const z of fs.readFileSync('content/anatomie/details.txt', 'utf8').split('\
 }
 const bekannt = new Set(JSON.parse(fs.readFileSync('public/daten/anatomie.json', 'utf8')).map((s) => s.k));
 for (const k of Object.keys(details)) if (!bekannt.has(k)) fehler2.push(`details: Struktur ${k} gibt es im Modell nicht`);
-if (fehler2.length) { console.error(fehler2.join('\n')); process.exit(1); }
 fs.writeFileSync('public/daten/details.json', JSON.stringify(details));
-console.log(`${Object.keys(details).length} Strukturdetails`);
+
+// Laborwerte und Fallbeispiele
+const lz = fs.readFileSync('content/labor.txt', 'utf8').split('\n');
+const werte = [], laborfaelle = []; let imFall = false;
+for (const z of lz) {
+  if (z.startsWith('## FAELLE')) { imFall = true; continue; }
+  if (!z.trim() || z[0] === '#') continue;
+  const sp = z.split('|').map((x) => x.trim());
+  if (!imFall) {
+    if (sp.length !== 11) { fehler2.push(`labor ${sp[0]}: ${sp.length} statt 11 Felder`); continue; }
+    const [k, name, einheit, m, w, kind, gruppe, bedeutung, hoch, tief, q] = sp;
+    q.split(',').map((x) => x.trim()).forEach((x) => quellen[x] || fehler2.push(`labor ${k}: Quelle ${x} unbekannt`));
+    werte.push({ k, name, einheit, m, w, kind: kind === '-' ? '' : kind, gruppe, bedeutung, hoch: hoch === '–' ? '' : hoch, tief: tief === '–' ? '' : tief, q });
+  } else {
+    if (sp.length !== 8) { fehler2.push(`laborfall ${sp[0]}: ${sp.length} statt 8 Felder`); continue; }
+    const [id, titel, person, klinik, roh, auff, deutung, q] = sp;
+    const v = {}; roh.split(/\s+/).filter(Boolean).forEach((p2) => { const [a, b] = p2.split('='); v[a] = b; });
+    q.split(',').map((x) => x.trim()).forEach((x) => quellen[x] || fehler2.push(`laborfall ${id}: Quelle ${x} unbekannt`));
+    laborfaelle.push({ id, titel, person, klinik, v, auff: auff.split(/\s+/).filter(Boolean), deutung, q });
+  }
+}
+const kennt = new Set(werte.map((w) => w.k));
+for (const f of laborfaelle) { for (const k of Object.keys(f.v)) if (!kennt.has(k)) fehler2.push(`laborfall ${f.id}: Wert ${k} unbekannt`); for (const k of f.auff) if (!f.v[k]) fehler2.push(`laborfall ${f.id}: auffällig ${k} ohne Wert`); }
+if (new Set(werte.map((w) => w.gruppe)).size > 12) fehler2.push('labor: zu viele Gruppen');
+// Wirkstoffe
+const PF = ['k', 'name', 'gruppe', 'ziel', 'wirkung', 'eintritt', 'hwz', 'vd', 'elimination', 'bv', 'dosis', 'nw', 'ww', 'ki', 'breite', 'q'];
+const stoffe = [];
+for (const z of fs.readFileSync('content/pharma.txt', 'utf8').split('\n')) {
+  if (!z.trim() || z[0] === '#') continue;
+  const sp = z.split('|').map((x) => x.trim());
+  if (sp.length !== PF.length) { fehler2.push(`pharma ${sp[0]}: ${sp.length} statt ${PF.length} Felder`); continue; }
+  const o = {}; PF.forEach((f, i) => (o[f] = sp[i]));
+  o.hwz = o.hwz === '–' ? 0 : Number(o.hwz.replace(',', '.'));
+  o.vd = Number(o.vd.replace(',', '.'));
+  o.bv = o.bv === '–' ? 0 : Number(String(o.bv).match(/\d+/)?.[0] ?? 0);
+  if (!isFinite(o.vd) || o.vd <= 0) fehler2.push(`pharma ${o.k}: Verteilungsvolumen fehlt`);
+  o.q.split(',').map((x) => x.trim()).forEach((x) => quellen[x] || fehler2.push(`pharma ${o.k}: Quelle ${x} unbekannt`));
+  stoffe.push(o);
+}
+fs.writeFileSync('public/daten/pharma.json', JSON.stringify(stoffe));
+if (fehler2.length) { console.error(fehler2.join('\n')); process.exit(1); }
+fs.writeFileSync('public/daten/labor.json', JSON.stringify({ werte, faelle: laborfaelle }));
+console.log(`${Object.keys(details).length} Strukturdetails, ${werte.length} Laborwerte, ${laborfaelle.length} Laborfälle, ${stoffe.length} Wirkstoffe`);
 console.log(`${module.length} Module, ${lektionen.length} Lektionen, ${lektionen.reduce((a, l) => a + l.fragen.length, 0)} Aufgaben, ${begriffe.length} Lexikonbegriffe`);
