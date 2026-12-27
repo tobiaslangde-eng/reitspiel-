@@ -1,0 +1,154 @@
+# genital | Geschlechtsorgane und Schwangerschaft | Systemata genitalia | schema:genital | Organsysteme | endokrin | prometheus,physio,gyn,nfs
+Bau, Hormonsteuerung und Notfälle rund um Fortpflanzung.
+
+## maennlich | Männliche Geschlechtsorgane | 2 | 10 | genital | testis,epididymis,deferent,seminal,prostate,urethra,penis,urinary bladder | endokrin.hormone
+Bildung, Reifung und Transport von Spermien.
+@a
+Hoden (_Testis_), Nebenhoden (_Epididymis_), Samenleiter (_Ductus deferens_), Bläschendrüsen (_Glandulae vesiculosae_), Prostata, Penis mit Schwellkörpern.
+@l
+Die Hoden liegen im Skrotum außerhalb der Bauchhöhle, weil die Spermienbildung etwa 2–4 °C unter Körpertemperatur braucht. Die Prostata umgibt die Harnröhre unterhalb der Blase.
+@f
+- **Leydig-Zellen**: Testosteron (gesteuert durch LH)
+- **Sertoli-Zellen**: unterstützen die Spermatogenese (FSH)
+Spermatogenese dauert etwa 74 Tage, danach folgt die Reifung im Nebenhoden.
+@b
+A. testicularis direkt aus der Aorta. Rechte V. testicularis mündet in die V. cava inferior, linke in die V. renalis sinistra.
+@n
+Erektion parasympathisch (S2–S4), Ejakulation sympathisch.
+@z
+Testosteron beeinflusst Muskelmasse, Knochendichte, Blutbildung und Verhalten.
+@k
+- **Hodentorsion**
+- Epididymitis
+- Benigne Prostatahyperplasie
+- Prostatakarzinom, Hodenkarzinom (häufig bei jungen Männern)
+@c
+Varikozele links häufiger wegen der rechtwinkligen Mündung in die linke Nierenvene.
+@r
+Plötzlicher starker Hodenschmerz bei Jungen und jungen Männern gilt als **Hodentorsion**, bis das Gegenteil bewiesen ist. Zeitfenster zur Rettung des Hodens etwa **4–6 Stunden**. Bei Kindern mit Unterbauchschmerz danach fragen. Schmerz ernst nehmen und Privatsphäre wahren.
+@s
+- Hoden brauchen kühlere Temperatur.
+- LH wirkt auf Leydig-, FSH auf Sertoli-Zellen.
+- Akutes Skrotum ist zeitkritisch.
+@t
+Hodentorsion|Stieldrehung des Hodens|Torsio testis|Verdrehung des Samenstrangs mit Durchblutungsstopp.|Operation innerhalb weniger Stunden.
+Testosteron|männliches Sexualhormon||Androgen aus den Leydig-Zellen.|
+Prostata|Vorsteherdrüse|Prostata|Drüse unterhalb der Blase, umgibt die Harnröhre.|Vergrößerung: Harnverhalt.
+@q
+? 3 14-Jähriger mit plötzlichem starkem Hodenschmerz seit einer Stunde. Was ist richtig?
++ Sofortiger Transport bei Verdacht auf Hodentorsion :: Die Durchblutung muss innerhalb weniger Stunden wiederhergestellt werden.
+- Bis zum nächsten Tag beobachten :: Der Hoden kann verloren gehen.
+- Nur Schmerzmittel geben und zu Hause lassen :: Das verzögert die Operation.
+- Wärmen und Bettruhe :: Das behebt die Torsion nicht.
+? 3 Welche Zellen bilden Testosteron?
++ Leydig-Zellen :: Sie werden durch LH angeregt.
+- Sertoli-Zellen :: Sie unterstützen die Spermienbildung.
+- β-Zellen :: Sie bilden Insulin.
+- Hauptzellen :: Sie bilden im Magen Pepsinogen.
+R 2 Ordne den Weg der Spermien :: Hoden > Nebenhoden > Samenleiter > Prostata mit Harnröhre > Penis :: Im Nebenhoden reifen die Spermien.
+L 2 Die Reifung und Speicherung der Spermien findet im [[Nebenhoden/Epididymis]] statt. :: Er liegt dem Hoden hinten an.
+
+## weiblich | Weibliche Geschlechtsorgane und Zyklus | 2 | 12 | schema:genital | - | endokrin.hormone
+Zwei Eierstöcke, ein muskuläres Organ und ein fein abgestimmter Zyklus.
+@a
+- **Eierstöcke** (_Ovaria_): Eizellen und Hormone
+- **Eileiter** (_Tubae uterinae_)
+- **Gebärmutter** (_Uterus_): Endometrium, Myometrium, Perimetrium
+- **Scheide** (_Vagina_)
+- **Vulva**: Labien, Klitoris, Scheidenvorhof
+@l
+Der Uterus liegt zwischen Blase und Rektum. Die **Excavatio rectouterina** (Douglas-Raum) ist der tiefste Punkt der Bauchhöhle bei aufrechter Haltung.
+@f
+Zyklus im Mittel etwa 28 Tage, normal etwa 24–38 Tage.
+- **Follikelphase**: FSH lässt Follikel reifen, Östrogen baut Schleimhaut auf
+- **Eisprung**: ausgelöst durch LH-Gipfel
+- **Lutealphase**: Gelbkörper bildet Progesteron, etwa 12–14 Tage
+- **Menstruation**: Abfall der Hormone
+@b
+A. ovarica aus der Aorta, A. uterina aus der A. iliaca interna.
+@n
+Vegetativ über Plexus uterovaginalis, Vulva über N. pudendus.
+@z
+Der Eileiter ist zur Bauchhöhle offen: Infektionen können aufsteigen.
+@k
+- **Extrauteringravidität**: Einnistung meist im Eileiter
+- Ovarialtorsion
+- Endometriose
+- Adnexitis
+@c
+Unterbauchschmerz bei Frauen im gebärfähigen Alter: immer an Schwangerschaft denken, auch bei Verhütung.
+@r
+**Rupturierte Eileiterschwangerschaft**: einseitiger Unterbauchschmerz, ausgebliebene Periode, Schmierblutung, Schock, eventuell Schulterschmerz. Schockbehandlung und Transport in Klinik mit Gynäkologie.
+@s
+- LH löst den Eisprung aus.
+- Progesteron erhält die Schleimhaut.
+- Unterbauchschmerz und Schock: Eileiterschwangerschaft bedenken.
+@t
+Ovar|Eierstock|Ovarium|Bildet Eizellen, Östrogen und Progesteron.|Torsion: akuter Unterbauchschmerz.
+Uterus|Gebärmutter|Uterus|Muskuläres Hohlorgan, in dem sich die Schwangerschaft entwickelt.|Atonie nach Geburt führt zu schwerer Blutung.
+Extrauteringravidität|Schwangerschaft außerhalb der Gebärmutter|Graviditas extrauterina|Einnistung außerhalb des Uterus, meist im Eileiter.|Ruptur kann zum Schock führen.
+Ovulation|Eisprung|Ovulatio|Freisetzung der Eizelle aus dem Follikel.|Ausgelöst durch LH-Anstieg.
+@q
+? 2 Welches Hormon löst den Eisprung aus?
++ LH :: Ein steiler Anstieg führt etwa 24–36 Stunden später zum Eisprung.
+- FSH :: Es lässt Follikel heranreifen.
+- Progesteron :: Es überwiegt nach dem Eisprung.
+- Prolaktin :: Es fördert die Milchbildung.
+? 3 28-Jährige, Unterbauchschmerz rechts, Periode seit 7 Wochen ausgeblieben, RR 85/50, Puls 125. Verdacht?
++ Rupturierte Extrauteringravidität :: Ausgebliebene Periode, Schmerz und Schock gehören zusammen.
+- Unkomplizierte Blasenentzündung :: Sie erklärt keinen Schock.
+- Regelschmerzen :: Die Periode ist ausgeblieben.
+- Reizdarm :: Er verursacht keinen Schock.
+R 3 Ordne den Zyklus :: Menstruation > Follikelreifung > LH-Gipfel > Eisprung > Gelbkörperphase > Hormonabfall :: Danach beginnt die nächste Blutung.
+X 2 Die Befruchtung findet normalerweise in der Gebärmutter statt. :: Sie findet meist in der Ampulle des Eileiters statt. :: Danach wandert der Keim in den Uterus.
+
+## schwanger | Schwangerschaft und Geburt | 3 | 13 | schema:genital | - | genital.weiblich
+Der Körper stellt sich um: mehr Blut, mehr Atmung, mehr Risiko.
+@a
+**Plazenta** (_Mutterkuchen_), Nabelschnur mit zwei Arterien und einer Vene, Fruchtblase. Die Nabelvene führt sauerstoffreiches Blut zum Kind.
+@l
+Der Fundus uteri steht um die 24. Woche etwa am Nabel, um die 36. Woche am Rippenbogen.
+@f
+Schwangerschaftsdauer 40 Wochen ab letzter Regel. Umstellung der Mutter:
+- Blutvolumen steigt um etwa 40–50 %
+- Herzzeitvolumen steigt um etwa 30–50 %
+- Atemminutenvolumen steigt, paCO₂ sinkt auf etwa 30 mmHg
+- Gerinnungsneigung nimmt zu
+4|Fetaler Kreislauf: Ductus venosus, Foramen ovale und Ductus arteriosus umgehen Leber und Lunge. Nach dem ersten Atemzug fällt der Lungenwiderstand, die Kurzschlüsse schließen sich.
+@b
+A. uterina: bis zu etwa 500–750 ml/min am Termin. Blutungen sind deshalb rasch lebensbedrohlich.
+@z
+**Vena-cava-Kompressionssyndrom**: In Rückenlage drückt der Uterus die Hohlvene ab, der Blutdruck fällt.
+@k
+- **Präeklampsie**: Hypertonie ab 140/90 mmHg nach der 20. Woche mit Organbeteiligung, z. B. Eiweiß im Urin
+- **Eklampsie**: Krampfanfall
+- **HELLP-Syndrom**: Hämolyse, erhöhte Leberwerte, niedrige Thrombozyten
+- Vorzeitige Plazentalösung: Schmerz, harter Uterus; Placenta praevia: schmerzlose Blutung
+@c
+Kopfschmerz, Augenflimmern und Oberbauchschmerz in der Schwangerschaft sind Warnzeichen für Präeklampsie.
+@r
+- **Linksseitenlage** ab der zweiten Schwangerschaftshälfte
+- Bei Reanimation Uterus manuell nach links verlagern
+- Eklampsie: Magnesiumsulfat ist Mittel der Wahl (Notarzt)
+- Geburt: Wärme, Ruhe, Abnabeln nach Standard; beim Neugeborenen Atmung, Muskeltonus und Herzfrequenz beurteilen. APGAR nach 1, 5 und 10 Minuten
+@s
+- Linksseitenlage entlastet die Hohlvene.
+- Hoher Blutdruck und Kopfschmerz: Präeklampsie.
+- Schock zeigt sich spät, weil das Blutvolumen erhöht ist.
+@t
+Plazenta|Mutterkuchen|Placenta|Organ für Stoffaustausch zwischen Mutter und Kind.|Vorzeitige Lösung gefährdet beide.
+Präeklampsie|Schwangerschaftsvergiftung (veraltet)|Praeeclampsia|Neu aufgetretener Bluthochdruck mit Organbeteiligung nach der 20. Woche.|Kann in Eklampsie übergehen.
+APGAR-Score|Neugeborenenbeurteilung||Bewertung von Atmung, Puls, Grundtonus, Aussehen und Reflexen, je 0–2 Punkte.|Nach 1, 5 und 10 Minuten.
+@q
+? 2 Warum lagert man Hochschwangere mit Kreislaufproblemen links?
++ Der Uterus drückt sonst auf die V. cava inferior :: Der venöse Rückstrom sinkt in Rückenlage.
+- Das Herz liegt rechts :: Es liegt überwiegend links.
+- Die Leber würde sonst reißen :: Das ist nicht der Grund.
+- Das Kind schläft links besser :: Das ist nicht der Grund.
+? 3 34. Woche, Kopfschmerz, Augenflimmern, RR 170/110. Verdacht?
++ Schwere Präeklampsie :: Es droht ein eklamptischer Anfall.
+- Normale Schwangerschaftsbeschwerden :: Der Blutdruck ist gefährlich erhöht.
+- Vena-cava-Kompressionssyndrom :: Es führt zu niedrigem Blutdruck.
+- Hyperventilation :: Sie erklärt den Blutdruck nicht.
+L 3 Die Nabelschnur enthält zwei Arterien und eine [[Vene]]. :: Die Vene bringt sauerstoffreiches Blut zum Kind.
+X 3 Eine schmerzlose Blutung im letzten Drittel ist harmlos. :: Sie kann eine Placenta praevia anzeigen und ist ein Notfall. :: Keine vaginale Untersuchung außerhalb der Klinik.

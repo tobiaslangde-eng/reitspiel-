@@ -1,0 +1,439 @@
+# Schlüssel (BodyParts3D, engl.) | Deutsch | Latein (Terminologia Anatomica) | Versorgung | Funktion | Klinik
+# Versorgung = bei Muskeln Innervation, bei Organen arterielle Versorgung
+== skelett
+clavicle|Schlüsselbein|Clavicula||Verbindet Brustbein und Schulterblatt, hält den Arm auf Abstand zum Rumpf|Häufige Fraktur nach Sturz auf Schulter oder ausgestreckten Arm, meist im mittleren Drittel
+scapula|Schulterblatt|Scapula||Bildet mit der Cavitas glenoidalis die Gelenkpfanne des Schultergelenks|Frakturen entstehen fast nur bei hoher Gewalteinwirkung: auf Thoraxverletzungen achten
+humerus|Oberarmknochen|Humerus||Hebelarm des Oberarms, trägt Schulter- und Ellenbogengelenk|Schaftfraktur: Gefahr für den N. radialis (Fallhand)
+radius|Speiche|Radius||Daumenseitiger Unterarmknochen, dreht sich bei Pronation um die Elle|Distale Radiusfraktur ist einer der häufigsten Knochenbrüche des Erwachsenen
+ulna|Elle|Ulna||Kleinfingerseitiger Unterarmknochen, führt mit dem Olecranon das Ellenbogengelenk|Olecranonfraktur: aktive Streckung gegen Widerstand fällt aus
+femur|Oberschenkelknochen|Femur||Längster Knochen des Körpers, überträgt das Rumpfgewicht auf das Knie|Schaftfraktur: Blutverlust bis etwa 1–2 Liter in den Oberschenkel möglich
+tibia|Schienbein|Tibia||Trägt den Hauptteil der Last am Unterschenkel|Vorderkante liegt direkt unter der Haut, daher häufig offene Frakturen; Kompartmentsyndrom bedenken
+fibula|Wadenbein|Fibula||Muskelansatz und Außenknöchel, trägt nur wenig Last|Außenknöchelfraktur (Einteilung nach Weber); N. fibularis communis verläuft am Fibulakopf
+patella|Kniescheibe|Patella||Größtes Sesambein, verbessert den Hebel des M. quadriceps femoris|Patellaluxation verläuft meist nach lateral
+hip bone|Hüftbein|Os coxae||Verschmolzen aus Darmbein, Sitzbein und Schambein; bildet das Acetabulum|Instabile Beckenfraktur: lebensbedrohliche Blutung möglich, Beckenschlinge erwägen
+sacrum|Kreuzbein|Os sacrum||Fünf verschmolzene Wirbel, Teil des Beckenrings|Überträgt die Rumpflast über das Iliosakralgelenk
+atlas|Atlas (1. Halswirbel)|Atlas (C1)||Trägt den Schädel und ermöglicht die Nickbewegung|Jefferson-Fraktur durch axiale Stauchung
+axis|Axis (2. Halswirbel)|Axis (C2)||Sein Zahn (Dens axis) bildet die Drehachse des Kopfes|Densfraktur, oft beim älteren Menschen nach Sturz
+manubrium|Handgriff des Brustbeins|Manubrium sterni||Gelenk mit Schlüsselbein und 1. Rippe|Der Angulus sterni markiert den Ansatz der 2. Rippe, wichtig zum Zählen der Rippen
+body of sternum|Brustbeinkörper|Corpus sterni||Vordere Thoraxwand, Ansatz der wahren Rippen|Druckpunkt der Thoraxkompression: untere Hälfte des Brustbeins
+xiphoid process|Schwertfortsatz|Processus xiphoideus||Unteres Ende des Brustbeins|Bei der Thoraxkompression nicht direkt belasten
+frontal bone|Stirnbein|Os frontale||Bildet Stirn und Dach der Augenhöhle, enthält die Stirnhöhle|Frakturen können Stirnhöhle und Hirnhaut beteiligen
+parietal bone|Scheitelbein|Os parietale||Seitliches Schädeldach|Unter der Schläfenregion verläuft die A. meningea media
+occipital bone|Hinterhauptbein|Os occipitale||Umgibt das Foramen magnum|Verbindung zwischen Schädel und Atlas
+temporal bone|Schläfenbein|Os temporale||Enthält Mittel- und Innenohr|Felsenbeinfraktur: Blutung aus dem Ohr, retroaurikuläres Hämatom (Battle-Zeichen)
+sphenoid bone|Keilbein|Os sphenoidale||Zentraler Knochen der Schädelbasis, trägt die Sella turcica mit der Hypophyse|Wichtiger Zugangsweg der Hypophysenchirurgie
+ethmoid|Siebbein|Os ethmoidale||Dach der Nasenhöhle, Durchtritt der Riechfäden|Fraktur der Lamina cribrosa: Liquorfluss aus der Nase möglich
+maxilla|Oberkiefer|Maxilla||Trägt die oberen Zähne, enthält die Kieferhöhle|Mittelgesichtsfrakturen nach Le Fort
+mandible|Unterkiefer|Mandibula||Einziger frei beweglicher Schädelknochen|Esmarch-Handgriff (Vorschieben des Unterkiefers) hebt den Zungengrund an
+zygomatic bone|Jochbein|Os zygomaticum||Wangenkontur und seitlicher Orbitarand|Fraktur: Stufe am Orbitarand, Sensibilitätsstörung der Wange
+nasal bone|Nasenbein|Os nasale||Knöcherner Nasenrücken|Häufigste Fraktur des Gesichtsschädels
+lacrimal bone|Tränenbein|Os lacrimale||Begrenzt den Tränensack in der Augenhöhle|
+palatine bone|Gaumenbein|Os palatinum||Hinterer Teil des harten Gaumens|
+inferior nasal concha|Untere Nasenmuschel|Concha nasalis inferior||Vergrößert die Schleimhautfläche und erwärmt die Atemluft|Beim nasalen Einführen eines Tubus entlang des Nasenbodens bleiben
+vomer|Pflugscharbein|Vomer||Knöcherner Anteil der Nasenscheidewand|
+hyoid bone|Zungenbein|Os hyoideum||Muskelansatz für Zunge und Kehlkopf, ohne Gelenk zu anderen Knochen|Liegt etwa auf Höhe C3
+scaphoid|Kahnbein (Hand)|Os scaphoideum||Größter Knochen der proximalen Handwurzelreihe|Druckschmerz in der Tabatière: Fraktur mit Gefahr der Pseudarthrose
+lunate|Mondbein|Os lunatum||Zentraler Knochen der proximalen Handwurzelreihe|Luxation kann den N. medianus komprimieren
+triquetral|Dreiecksbein|Os triquetrum||Proximale Handwurzelreihe|
+pisiform|Erbsenbein|Os pisiforme||Sesambein in der Sehne des M. flexor carpi ulnaris|
+trapezium|Großes Vieleckbein|Os trapezium||Bildet mit dem 1. Mittelhandknochen das Daumensattelgelenk|Rhizarthrose = Arthrose des Daumensattelgelenks
+trapezoid|Kleines Vieleckbein|Os trapezoideum||Distale Handwurzelreihe|
+capitate|Kopfbein|Os capitatum||Größter Handwurzelknochen|
+hamate|Hakenbein|Os hamatum||Distale Handwurzelreihe, Haken begrenzt den Karpaltunnel|
+talus|Sprungbein|Talus||Verbindet Unterschenkel und Fuß, bildet das obere Sprunggelenk|Kritische Blutversorgung: Nekrosegefahr nach Talushalsfraktur
+calcaneus|Fersenbein|Calcaneus||Größter Fußknochen, Ansatz der Achillessehne|Fraktur bei Sturz aus der Höhe: Wirbelsäule mituntersuchen
+navicular bone of foot|Kahnbein (Fuß)|Os naviculare||Teil des Fußlängsgewölbes|
+cuboid bone|Würfelbein|Os cuboideum||Seitlicher Fußrand|
+medial cuneiform bone|Inneres Keilbein|Os cuneiforme mediale||Teil des Quergewölbes|
+intermediate cuneiform bone|Mittleres Keilbein|Os cuneiforme intermedium||Teil des Quergewölbes|
+lateral cuneiform bone|Äußeres Keilbein|Os cuneiforme laterale||Teil des Quergewölbes|
+sesamoid bone of foot|Sesambeine der Großzehe|Ossa sesamoidea pedis||Schützen die Beugesehne der Großzehe|
+thyroid cartilage|Schildknorpel|Cartilago thyroidea||Größter Kehlkopfknorpel (Adamsapfel)|Unterhalb liegt das Lig. cricothyroideum, der Ort der Koniotomie
+set of nasal cartilages|Nasenknorpel|Cartilagines nasi||Formen die äußere Nase|
+interosseous membrane of forearm|Zwischenknochenmembran (Unterarm)|Membrana interossea antebrachii||Verbindet Speiche und Elle|
+interosseous membrane of leg|Zwischenknochenmembran (Unterschenkel)|Membrana interossea cruris||Verbindet Schienbein und Wadenbein, Teil der Syndesmose|
+gingiva of upper jaw|Zahnfleisch (Oberkiefer)|Gingiva maxillaris||Schleimhaut um die Zahnhälse|Gingivitis und Parodontitis
+gingiva of lower jaw|Zahnfleisch (Unterkiefer)|Gingiva mandibularis||Schleimhaut um die Zahnhälse|Gingivitis und Parodontitis
+long plantar ligament|Langes Sohlenband|Ligamentum plantare longum||Stützt das Fußlängsgewölbe|
+inguinal ligament|Leistenband|Ligamentum inguinale||Grenze zwischen Bauchwand und Oberschenkel|Unterhalb liegen von innen nach außen Vene, Arterie, Nerv (IVAN: innen Vene, Arterie, Nerv)
+bp24|Rippenknorpel 8–10|Cartilagines costales VIII–X||Bilden den Rippenbogen|
+bp28|Rippenknorpel 8–10|Cartilagines costales VIII–X||Bilden den Rippenbogen|
+== muskeln
+abdominal part of pectoralis major|Großer Brustmuskel, Bauchteil|M. pectoralis major, Pars abdominalis|Nn. pectorales|Adduktion, Innenrotation und Anteversion des Arms|Atemhilfsmuskel bei aufgestütztem Arm (Kutschersitz)
+clavicular part of pectoralis major|Großer Brustmuskel, Schlüsselbeinteil|M. pectoralis major, Pars clavicularis|Nn. pectorales|Anteversion, Adduktion und Innenrotation des Arms|Atemhilfsmuskel bei aufgestütztem Arm
+sternocostal part of pectoralis major|Großer Brustmuskel, Brustbeinteil|M. pectoralis major, Pars sternocostalis|Nn. pectorales|Adduktion und Innenrotation des Arms|Atemhilfsmuskel bei aufgestütztem Arm
+pectoralis minor|Kleiner Brustmuskel|M. pectoralis minor|Nn. pectorales|Senkt das Schulterblatt nach vorn unten|Atemhilfsmuskel
+subclavius|Unterschlüsselbeinmuskel|M. subclavius|N. subclavius|Zieht das Schlüsselbein zum Brustbein|
+serratus anterior|Vorderer Sägemuskel|M. serratus anterior|N. thoracicus longus|Hält das Schulterblatt am Thorax, ermöglicht Armhebung über 90°|Lähmung führt zur Scapula alata
+acromial part of deltoid|Deltamuskel, Schulterdachteil|M. deltoideus, Pars acromialis|N. axillaris|Abduktion des Arms|Ort intramuskulärer Impfungen
+clavicular part of deltoid|Deltamuskel, Schlüsselbeinteil|M. deltoideus, Pars clavicularis|N. axillaris|Anteversion und Innenrotation des Arms|N. axillaris bei Schulterluxation gefährdet
+spinal part of deltoid|Deltamuskel, Grätenteil|M. deltoideus, Pars spinalis|N. axillaris|Retroversion und Außenrotation des Arms|N. axillaris bei Schulterluxation gefährdet
+supraspinatus|Obergrätenmuskel|M. supraspinatus|N. suprascapularis|Beginnt die Abduktion, zentriert den Humeruskopf|Am häufigsten betroffene Sehne bei Rotatorenmanschettenruptur
+infraspinatus muscle|Untergrätenmuskel|M. infraspinatus|N. suprascapularis|Kräftigster Außenrotator der Schulter|Teil der Rotatorenmanschette
+teres minor|Kleiner Rundmuskel|M. teres minor|N. axillaris|Außenrotation des Arms|Teil der Rotatorenmanschette
+teres major|Großer Rundmuskel|M. teres major|N. subscapularis inferior|Innenrotation, Adduktion, Retroversion des Arms|Gehört nicht zur Rotatorenmanschette
+subscapularis|Unterschulterblattmuskel|M. subscapularis|Nn. subscapulares|Innenrotation des Arms|Teil der Rotatorenmanschette
+latissimus dorsi|Breiter Rückenmuskel|M. latissimus dorsi|N. thoracodorsalis|Retroversion, Adduktion und Innenrotation des Arms|Unterstützt kräftige Ausatmung („Hustenmuskel“)
+ascending part of trapezius|Kapuzenmuskel, aufsteigender Teil|M. trapezius, Pars ascendens|N. accessorius (XI) und Plexus cervicalis|Zieht das Schulterblatt nach unten|
+descending part of trapezius|Kapuzenmuskel, absteigender Teil|M. trapezius, Pars descendens|N. accessorius (XI) und Plexus cervicalis|Hebt die Schulter und dreht das Schulterblatt|Schwäche bei Accessoriusparese: Schulterhochstand fehlt
+transverse part of trapezius|Kapuzenmuskel, querer Teil|M. trapezius, Pars transversa|N. accessorius (XI) und Plexus cervicalis|Zieht das Schulterblatt zur Wirbelsäule|
+rhomboid major|Großer Rautenmuskel|M. rhomboideus major|N. dorsalis scapulae|Zieht das Schulterblatt nach medial oben|
+rhomboid minor|Kleiner Rautenmuskel|M. rhomboideus minor|N. dorsalis scapulae|Zieht das Schulterblatt nach medial oben|
+levator scapulae|Schulterblattheber|M. levator scapulae|N. dorsalis scapulae|Hebt das Schulterblatt|Häufig verspannt bei Nackenschmerz
+long head of biceps brachii|Zweiköpfiger Armmuskel, langer Kopf|M. biceps brachii, Caput longum|N. musculocutaneus|Beugt den Ellenbogen, kräftigster Supinator bei gebeugtem Arm|Abriss der langen Sehne: „Popeye-Zeichen“
+short head of biceps brachii|Zweiköpfiger Armmuskel, kurzer Kopf|M. biceps brachii, Caput breve|N. musculocutaneus|Beugt den Ellenbogen und supiniert|Bizepssehnenreflex prüft vor allem C5/C6
+brachialis|Armbeuger|M. brachialis|N. musculocutaneus (kleiner Teil N. radialis)|Kräftigster Beuger im Ellenbogengelenk|
+coracobrachialis|Hakenarmmuskel|M. coracobrachialis|N. musculocutaneus|Adduktion und Anteversion des Arms|
+long head of triceps brachii|Dreiköpfiger Armmuskel, langer Kopf|M. triceps brachii, Caput longum|N. radialis|Streckt den Ellenbogen, wirkt auf die Schulter mit|Trizepssehnenreflex prüft vor allem C7
+lateral head of triceps brachii|Dreiköpfiger Armmuskel, seitlicher Kopf|M. triceps brachii, Caput laterale|N. radialis|Streckt den Ellenbogen|
+medial head of triceps brachii|Dreiköpfiger Armmuskel, mittlerer Kopf|M. triceps brachii, Caput mediale|N. radialis|Streckt den Ellenbogen|
+anconeus|Ellenbogenhöckermuskel|M. anconeus|N. radialis|Unterstützt die Streckung im Ellenbogen|
+brachioradialis|Oberarmspeichenmuskel|M. brachioradialis|N. radialis|Beugt den Ellenbogen, bringt den Unterarm in Mittelstellung|
+humeral head of pronator teres|Runder Einwärtsdreher, Oberarmkopf|M. pronator teres, Caput humerale|N. medianus|Pronation und Beugung im Ellenbogen|
+ulnar head of pronator teres|Runder Einwärtsdreher, Ellenkopf|M. pronator teres, Caput ulnare|N. medianus|Pronation|
+pronator quadratus|Quadratischer Einwärtsdreher|M. pronator quadratus|N. medianus (N. interosseus antebrachii anterior)|Pronation|
+supinator|Auswärtsdreher|M. supinator|N. radialis (R. profundus)|Supination des Unterarms|
+flexor carpi radialis|Speichenseitiger Handbeuger|M. flexor carpi radialis|N. medianus|Palmarflexion und Radialabduktion|Seine Sehne liegt medial der tastbaren A. radialis
+humeral head of extensor carpi ulnaris|Ellenseitiger Handstrecker, Oberarmkopf|M. extensor carpi ulnaris, Caput humerale|N. radialis (R. profundus)|Dorsalextension und Ulnarabduktion|
+ulnar head of extensor carpi ulnaris|Ellenseitiger Handstrecker, Ellenkopf|M. extensor carpi ulnaris, Caput ulnare|N. radialis (R. profundus)|Dorsalextension und Ulnarabduktion|
+palmaris longus|Langer Hohlhandmuskel|M. palmaris longus|N. medianus|Spannt die Palmaraponeurose|Fehlt bei etwa 10–20 % der Menschen ein- oder beidseitig
+humeral head of flexor carpi ulnaris|Ellenseitiger Handbeuger, Oberarmkopf|M. flexor carpi ulnaris, Caput humerale|N. ulnaris|Palmarflexion und Ulnarabduktion|
+ulnar head of flexor carpi ulnaris|Ellenseitiger Handbeuger, Ellenkopf|M. flexor carpi ulnaris, Caput ulnare|N. ulnaris|Palmarflexion und Ulnarabduktion|
+humeroulnar head of flexor digitorum superficialis|Oberflächlicher Fingerbeuger, Oberarm-Ellen-Kopf|M. flexor digitorum superficialis, Caput humeroulnare|N. medianus|Beugt die Fingermittelgelenke|
+radial head of flexor digitorum superficialis|Oberflächlicher Fingerbeuger, Speichenkopf|M. flexor digitorum superficialis, Caput radiale|N. medianus|Beugt die Fingermittelgelenke|
+flexor digitorum profundus|Tiefer Fingerbeuger|M. flexor digitorum profundus|N. medianus (radial) und N. ulnaris (ulnar)|Beugt die Fingerendgelenke|
+flexor pollicis longus|Langer Daumenbeuger|M. flexor pollicis longus|N. medianus (N. interosseus antebrachii anterior)|Beugt das Daumenendgelenk|
+extensor carpi radialis brevis|Kurzer speichenseitiger Handstrecker|M. extensor carpi radialis brevis|N. radialis|Dorsalextension der Hand|Ursprungsreizung: Epicondylitis lateralis („Tennisellenbogen“)
+extensor carpi radialis longus|Langer speichenseitiger Handstrecker|M. extensor carpi radialis longus|N. radialis|Dorsalextension und Radialabduktion|
+extensor digitorum|Fingerstrecker|M. extensor digitorum|N. radialis (R. profundus)|Streckt Finger und Handgelenk|Ausfall bei Radialisparese: Fallhand
+extensor digiti minimi|Kleinfingerstrecker|M. extensor digiti minimi|N. radialis (R. profundus)|Streckt den kleinen Finger|
+extensor indicis|Zeigefingerstrecker|M. extensor indicis|N. radialis (R. profundus)|Streckt den Zeigefinger|
+extensor pollicis brevis|Kurzer Daumenstrecker|M. extensor pollicis brevis|N. radialis (R. profundus)|Streckt das Daumengrundgelenk|Begrenzt die Tabatière
+extensor pollicis longus|Langer Daumenstrecker|M. extensor pollicis longus|N. radialis (R. profundus)|Streckt das Daumenendgelenk|Begrenzt die Tabatière
+abductor pollicis longus|Langer Daumenabspreizer|M. abductor pollicis longus|N. radialis (R. profundus)|Abduktion des Daumens|Tendovaginitis stenosans de Quervain
+abductor pollicis brevis|Kurzer Daumenabspreizer|M. abductor pollicis brevis|N. medianus|Abduktion des Daumens|Atrophie bei Karpaltunnelsyndrom
+opponens pollicis|Daumengegensteller|M. opponens pollicis|N. medianus|Opposition des Daumens|
+superficial head of flexor pollicis brevis|Kurzer Daumenbeuger, oberflächlicher Kopf|M. flexor pollicis brevis, Caput superficiale|N. medianus|Beugt das Daumengrundgelenk|
+deep head of flexor pollicis brevis|Kurzer Daumenbeuger, tiefer Kopf|M. flexor pollicis brevis, Caput profundum|N. ulnaris|Beugt das Daumengrundgelenk|
+oblique head of adductor pollicis|Daumenanzieher, schräger Kopf|M. adductor pollicis, Caput obliquum|N. ulnaris|Adduktion des Daumens|Froment-Zeichen bei Ulnarisparese
+transverse head of adductor pollicis|Daumenanzieher, querer Kopf|M. adductor pollicis, Caput transversum|N. ulnaris|Adduktion des Daumens|Froment-Zeichen bei Ulnarisparese
+abductor digiti minimi of hand|Kleinfingerabspreizer|M. abductor digiti minimi manus|N. ulnaris|Abduktion des kleinen Fingers|
+flexor digiti minimi brevis of hand|Kurzer Kleinfingerbeuger|M. flexor digiti minimi brevis manus|N. ulnaris|Beugt das Kleinfingergrundgelenk|
+opponens digiti minimi of hand|Kleinfingergegensteller|M. opponens digiti minimi manus|N. ulnaris|Opposition des kleinen Fingers|
+set of lumbricals of hand|Regenwurmmuskeln der Hand|Mm. lumbricales manus|N. medianus (I, II) und N. ulnaris (III, IV)|Beugen die Grund-, strecken Mittel- und Endgelenke|
+set of dorsal interossei of hand|Rückenseitige Zwischenknochenmuskeln der Hand|Mm. interossei dorsales manus|N. ulnaris|Spreizen die Finger|
+set of palmar interossei of hand|Hohlhandseitige Zwischenknochenmuskeln|Mm. interossei palmares|N. ulnaris|Führen die Finger zusammen|
+flexor retinaculum of wrist|Beugesehnen-Halteband|Retinaculum musculorum flexorum||Dach des Karpaltunnels|Spaltung bei Karpaltunnelsyndrom
+rectus abdominis|Gerader Bauchmuskel|M. rectus abdominis|Nn. intercostales (Th5–Th12)|Beugt den Rumpf, Bauchpresse|Aktive Bauchpresse bei Ausatemnot
+pyramidalis|Pyramidenmuskel|M. pyramidalis|N. subcostalis|Spannt die Linea alba|Fehlt bei einem Teil der Menschen
+external oblique|Äußerer schräger Bauchmuskel|M. obliquus externus abdominis|Nn. intercostales (Th5–Th12)|Seitneigung und Drehung zur Gegenseite|
+internal oblique|Innerer schräger Bauchmuskel|M. obliquus internus abdominis|Nn. intercostales, N. iliohypogastricus, N. ilioinguinalis|Seitneigung und Drehung zur gleichen Seite|
+transversus abdominis|Querer Bauchmuskel|M. transversus abdominis|Nn. intercostales, N. iliohypogastricus, N. ilioinguinalis|Bauchpresse, Rumpfstabilisierung|
+quadratus lumborum|Quadratischer Lendenmuskel|M. quadratus lumborum|N. subcostalis, Rr. ventrales L1–L4|Seitneigung, fixiert die 12. Rippe|
+linea alba|Weiße Linie|Linea alba||Bindegewebige Mittelnaht der Bauchwand|Ort der medianen Laparotomie; epigastrische Hernien
+aponeurosis of epicranius|Sehnenhaube|Galea aponeurotica||Verbindet Stirn- und Hinterhauptsmuskel|Kopfplatzwunden klaffen, wenn die Galea durchtrennt ist
+diaphragm|Zwerchfell|Diaphragma|N. phrenicus (C3–C5)|Wichtigster Atemmuskel, trennt Brust- und Bauchhöhle|„C3, 4, 5 keep the diaphragm alive“: hohe Querschnittlähmung bedroht die Atmung
+external intercostal muscle|Äußere Zwischenrippenmuskeln|Mm. intercostales externi|Nn. intercostales|Heben die Rippen (Einatmung)|Interkostale Einziehungen zeigen Atemnot an
+internal intercostal muscle|Innere Zwischenrippenmuskeln|Mm. intercostales interni|Nn. intercostales|Senken die Rippen (forcierte Ausatmung)|
+innermost intercostal muscle|Innerste Zwischenrippenmuskeln|Mm. intercostales intimi|Nn. intercostales|Senken die Rippen|Zwischen ihnen und den inneren verläuft das Gefäß-Nerven-Bündel
+transversus thoracis|Querer Brustkorbmuskel|M. transversus thoracis|Nn. intercostales|Ausatmung|
+serratus posterior inferior|Hinterer unterer Sägemuskel|M. serratus posterior inferior|Nn. intercostales|Zieht die unteren Rippen nach kaudal|
+serratus posterior superior|Hinterer oberer Sägemuskel|M. serratus posterior superior|Nn. intercostales|Hebt die oberen Rippen|
+sternocleidomastoid|Kopfwender|M. sternocleidomastoideus|N. accessorius (XI) und Plexus cervicalis|Dreht den Kopf zur Gegenseite, beugt beidseitig den Hals|Sichtbare Atemhilfsmuskulatur; medial davon wird die A. carotis getastet
+scalenus anterior|Vorderer Treppenmuskel|M. scalenus anterior|Rr. ventrales C5–C7|Hebt die 1. Rippe|Zwischen ihm und dem mittleren liegt die Skalenuslücke mit Plexus brachialis und A. subclavia
+scalenus medius|Mittlerer Treppenmuskel|M. scalenus medius|Rr. ventrales C3–C8|Hebt die 1. Rippe|Atemhilfsmuskel
+scalenus posterior|Hinterer Treppenmuskel|M. scalenus posterior|Rr. ventrales C5–C8|Hebt die 2. Rippe|Atemhilfsmuskel
+platysma|Hautmuskel des Halses|Platysma|N. facialis (VII)|Spannt die Halshaut|Penetrierende Verletzung durch das Platysma gilt als potenziell tief
+sternohyoid|Brustbein-Zungenbein-Muskel|M. sternohyoideus|Ansa cervicalis|Senkt das Zungenbein|
+sternothyroid|Brustbein-Schildknorpel-Muskel|M. sternothyroideus|Ansa cervicalis|Senkt den Kehlkopf|
+thyrohyoid|Schildknorpel-Zungenbein-Muskel|M. thyrohyoideus|C1 über N. hypoglossus|Hebt den Kehlkopf beim Schlucken|
+omohyoid|Schulterblatt-Zungenbein-Muskel|M. omohyoideus|Ansa cervicalis|Senkt das Zungenbein|
+stylohyoid|Griffel-Zungenbein-Muskel|M. stylohyoideus|N. facialis (VII)|Hebt das Zungenbein|
+mylohyoid|Kiefer-Zungenbein-Muskel|M. mylohyoideus|N. mylohyoideus (aus V3)|Bildet den Mundboden|
+geniohyoid|Kinn-Zungenbein-Muskel|M. geniohyoideus|C1 über N. hypoglossus|Zieht das Zungenbein nach vorn|
+anterior belly of digastric|Zweibäuchiger Muskel, vorderer Bauch|M. digastricus, Venter anterior|N. mylohyoideus (aus V3)|Öffnet den Mund, hebt das Zungenbein|
+posterior belly of digastric|Zweibäuchiger Muskel, hinterer Bauch|M. digastricus, Venter posterior|N. facialis (VII)|Hebt das Zungenbein|
+intermediate tendon|Zwischensehne des M. digastricus|Tendo intermedius musculi digastrici||Verbindet die beiden Muskelbäuche|
+longus capitis|Langer Kopfmuskel|M. longus capitis|Rr. ventrales C1–C3|Beugt den Kopf|
+inferior oblique part of longus colli|Langer Halsmuskel, unterer schräger Teil|M. longus colli, Pars obliqua inferior|Rr. ventrales C2–C6|Beugt die Halswirbelsäule|
+superior oblique part of longus colli|Langer Halsmuskel, oberer schräger Teil|M. longus colli, Pars obliqua superior|Rr. ventrales C2–C6|Beugt die Halswirbelsäule|
+vertical intermediate part of longus colli|Langer Halsmuskel, gerader Teil|M. longus colli, Pars recta|Rr. ventrales C2–C6|Beugt die Halswirbelsäule|
+rectus capitis anterior|Vorderer gerader Kopfmuskel|M. rectus capitis anterior|R. ventralis C1|Neigt den Kopf|
+rectus capitis lateralis|Seitlicher gerader Kopfmuskel|M. rectus capitis lateralis|R. ventralis C1|Neigt den Kopf zur Seite|
+rectus capitis posterior major|Großer hinterer gerader Kopfmuskel|M. rectus capitis posterior major|N. suboccipitalis (C1)|Streckt und dreht den Kopf|
+rectus capitis posterior minor|Kleiner hinterer gerader Kopfmuskel|M. rectus capitis posterior minor|N. suboccipitalis (C1)|Streckt den Kopf|
+obliquus capitis inferior|Unterer schräger Kopfmuskel|M. obliquus capitis inferior|N. suboccipitalis (C1)|Dreht den Kopf|
+obliquus capitis superior|Oberer schräger Kopfmuskel|M. obliquus capitis superior|N. suboccipitalis (C1)|Streckt und neigt den Kopf|
+splenius capitis|Riemenmuskel des Kopfes|M. splenius capitis|Rr. dorsales der Spinalnerven|Streckt und dreht den Kopf|
+splenius cervicis|Riemenmuskel des Halses|M. splenius cervicis|Rr. dorsales der Spinalnerven|Streckt und dreht die Halswirbelsäule|
+semispinalis capitis|Halbdornmuskel des Kopfes|M. semispinalis capitis|Rr. dorsales der Spinalnerven|Streckt den Kopf|
+semispinalis cervicis|Halbdornmuskel des Halses|M. semispinalis cervicis|Rr. dorsales der Spinalnerven|Streckt die Halswirbelsäule|
+semispinalis thoracis|Halbdornmuskel der Brust|M. semispinalis thoracis|Rr. dorsales der Spinalnerven|Streckt die Brustwirbelsäule|
+longissimus capitis|Längster Muskel, Kopfteil|M. longissimus capitis|Rr. dorsales der Spinalnerven|Streckt und neigt den Kopf|
+longissimus cervicis|Längster Muskel, Halsteil|M. longissimus cervicis|Rr. dorsales der Spinalnerven|Streckt die Halswirbelsäule|
+longissimus thoracis|Längster Muskel, Brustteil|M. longissimus thoracis|Rr. dorsales der Spinalnerven|Streckt die Wirbelsäule (Teil des M. erector spinae)|
+iliocostalis cervicis|Darmbein-Rippen-Muskel, Halsteil|M. iliocostalis cervicis|Rr. dorsales der Spinalnerven|Streckt und neigt die Wirbelsäule|
+iliocostalis thoracis|Darmbein-Rippen-Muskel, Brustteil|M. iliocostalis thoracis|Rr. dorsales der Spinalnerven|Streckt und neigt die Wirbelsäule|
+iliocostalis lumborum|Darmbein-Rippen-Muskel, Lendenteil|M. iliocostalis lumborum|Rr. dorsales der Spinalnerven|Streckt und neigt die Wirbelsäule|
+spinalis cervicis|Dornmuskel des Halses|M. spinalis cervicis|Rr. dorsales der Spinalnerven|Streckt die Wirbelsäule|
+spinalis thoracis|Dornmuskel der Brust|M. spinalis thoracis|Rr. dorsales der Spinalnerven|Streckt die Wirbelsäule|
+multifidus|Vielgefiederter Muskel|M. multifidus|Rr. dorsales der Spinalnerven|Stabilisiert die Wirbelsäule segmental|Atrophie bei chronischem Rückenschmerz
+cervical rotator|Drehmuskeln des Halses|Mm. rotatores cervicis|Rr. dorsales der Spinalnerven|Drehen die Wirbel|
+thoracic rotator|Drehmuskeln der Brust|Mm. rotatores thoracis|Rr. dorsales der Spinalnerven|Drehen die Wirbel|
+lumbar rotator|Drehmuskeln der Lende|Mm. rotatores lumborum|Rr. dorsales der Spinalnerven|Drehen die Wirbel|
+set of interspinales cervicis|Zwischendornmuskeln des Halses|Mm. interspinales cervicis|Rr. dorsales der Spinalnerven|Strecken die Wirbelsäule|
+set of interspinales thoracis|Zwischendornmuskeln der Brust|Mm. interspinales thoracis|Rr. dorsales der Spinalnerven|Strecken die Wirbelsäule|
+set of interspinales lumborum|Zwischendornmuskeln der Lende|Mm. interspinales lumborum|Rr. dorsales der Spinalnerven|Strecken die Wirbelsäule|
+set of anterior cervical intertransversarii|Vordere Zwischenquerfortsatzmuskeln des Halses|Mm. intertransversarii anteriores cervicis|Rr. ventrales|Seitneigung|
+set of posterior cervical intertransversarii|Hintere Zwischenquerfortsatzmuskeln des Halses|Mm. intertransversarii posteriores cervicis|Rr. dorsales|Seitneigung|
+set of lateral lumbar intertransversarius muscles|Seitliche Zwischenquerfortsatzmuskeln der Lende|Mm. intertransversarii laterales lumborum|Rr. ventrales|Seitneigung|
+set of medial lumbar intertransversarius muscles|Mediale Zwischenquerfortsatzmuskeln der Lende|Mm. intertransversarii mediales lumborum|Rr. dorsales|Seitneigung|
+set of levatores costarum breves|Kurze Rippenheber|Mm. levatores costarum breves|Rr. dorsales C8–Th11|Heben die Rippen|
+set of levatores costarum longi|Lange Rippenheber|Mm. levatores costarum longi|Rr. dorsales C8–Th11|Heben die Rippen|
+gluteus maximus|Großer Gesäßmuskel|M. gluteus maximus|N. gluteus inferior|Streckt und außenrotiert die Hüfte|Kräftigster Hüftstrecker, wichtig beim Treppensteigen
+gluteus medius|Mittlerer Gesäßmuskel|M. gluteus medius|N. gluteus superior|Abduktion, stabilisiert das Becken|Lähmung: Trendelenburg-Zeichen; ventroglutäale Injektion
+gluteus minimus|Kleiner Gesäßmuskel|M. gluteus minimus|N. gluteus superior|Abduktion der Hüfte|
+tensor fasciae latae|Schenkelbindenspanner|M. tensor fasciae latae|N. gluteus superior|Spannt die Fascia lata, beugt die Hüfte|
+iliotibial tract|Darmbein-Schienbein-Sehne|Tractus iliotibialis||Zuggurtung des Oberschenkels|„Läuferknie“ (Iliotibialband-Syndrom)
+piriformis|Birnenförmiger Muskel|M. piriformis|N. musculi piriformis (S1, S2)|Außenrotation der Hüfte|Unter ihm tritt der N. ischiadicus aus
+gemellus superior|Oberer Zwillingsmuskel|M. gemellus superior|Plexus sacralis|Außenrotation der Hüfte|
+gemellus inferior|Unterer Zwillingsmuskel|M. gemellus inferior|Plexus sacralis|Außenrotation der Hüfte|
+obturator internus|Innerer Hüftlochmuskel|M. obturatorius internus|Plexus sacralis|Außenrotation der Hüfte|
+obturator externus|Äußerer Hüftlochmuskel|M. obturatorius externus|N. obturatorius|Außenrotation und Adduktion|
+quadratus femoris|Viereckiger Schenkelmuskel|M. quadratus femoris|Plexus sacralis|Außenrotation der Hüfte|
+psoas major|Großer Lendenmuskel|M. psoas major|Plexus lumbalis|Kräftigster Hüftbeuger (mit M. iliacus)|Psoaszeichen bei Appendizitis
+iliacus|Darmbeinmuskel|M. iliacus|N. femoralis|Beugt die Hüfte|Bildet mit dem M. psoas major den M. iliopsoas
+sartorius|Schneidermuskel|M. sartorius|N. femoralis|Beugt Hüfte und Knie|Längster Muskel des Körpers
+rectus femoris|Gerader Schenkelmuskel|M. rectus femoris|N. femoralis|Streckt das Knie, beugt die Hüfte|Teil des M. quadriceps femoris; Patellarsehnenreflex L3/L4
+vastus lateralis|Äußerer Schenkelmuskel|M. vastus lateralis|N. femoralis|Streckt das Knie|Ort der i.m.-Adrenalingabe bei Anaphylaxie (Außenseite des Oberschenkels)
+vastus medialis|Innerer Schenkelmuskel|M. vastus medialis|N. femoralis|Streckt das Knie, führt die Kniescheibe|Atrophiert früh bei Kniebeschwerden
+vastus intermedius|Mittlerer Schenkelmuskel|M. vastus intermedius|N. femoralis|Streckt das Knie|
+gracilis|Schlanker Muskel|M. gracilis|N. obturatorius|Adduktion der Hüfte, Beugung des Knies|Sehne wird als Kreuzbandersatz verwendet
+pectineus|Kammmuskel|M. pectineus|N. femoralis (und N. obturatorius)|Adduktion und Beugung der Hüfte|
+adductor longus|Langer Schenkelanzieher|M. adductor longus|N. obturatorius|Adduktion der Hüfte|Häufig bei Leistenzerrung betroffen
+adductor brevis|Kurzer Schenkelanzieher|M. adductor brevis|N. obturatorius|Adduktion der Hüfte|
+adductor magnus|Großer Schenkelanzieher|M. adductor magnus|N. obturatorius und N. tibialis|Kräftigster Adduktor|Sein Sehnenschlitz (Hiatus adductorius) lässt die Femoralgefäße durch
+adductor minimus|Kleinster Schenkelanzieher|M. adductor minimus|N. obturatorius|Adduktion der Hüfte|
+long head of biceps femoris|Zweiköpfiger Schenkelmuskel, langer Kopf|M. biceps femoris, Caput longum|N. tibialis|Beugt das Knie, streckt die Hüfte|Teil der ischiokruralen Muskulatur
+short head of biceps femoris|Zweiköpfiger Schenkelmuskel, kurzer Kopf|M. biceps femoris, Caput breve|N. fibularis communis|Beugt das Knie|
+semitendinosus|Halbsehnenmuskel|M. semitendinosus|N. tibialis|Beugt das Knie, streckt die Hüfte|Sehne wird als Kreuzbandersatz verwendet
+semimembranosus|Plattsehnenmuskel|M. semimembranosus|N. tibialis|Beugt das Knie, streckt die Hüfte|
+medial head of gastrocnemius|Zwillingswadenmuskel, innerer Kopf|M. gastrocnemius, Caput mediale|N. tibialis|Plantarflexion, beugt das Knie|Teil des M. triceps surae
+lateral head of gastrocnemius|Zwillingswadenmuskel, äußerer Kopf|M. gastrocnemius, Caput laterale|N. tibialis|Plantarflexion, beugt das Knie|Teil des M. triceps surae
+soleus|Schollenmuskel|M. soleus|N. tibialis|Plantarflexion, Haltearbeit im Stehen|Wadenmuskelpumpe unterstützt den venösen Rückstrom
+plantaris|Sohlenspanner|M. plantaris|N. tibialis|Schwache Plantarflexion|
+popliteus|Kniekehlenmuskel|M. popliteus|N. tibialis|Entriegelt das gestreckte Knie|
+calcaneal tendon|Achillessehne|Tendo calcaneus||Überträgt die Kraft der Wadenmuskulatur|Ruptur: Zehenspitzenstand nicht möglich, Thompson-Test positiv; Reflex S1
+tibialis anterior|Vorderer Schienbeinmuskel|M. tibialis anterior|N. fibularis profundus|Dorsalextension und Supination des Fußes|Ausfall: Steppergang
+tibialis posterior|Hinterer Schienbeinmuskel|M. tibialis posterior|N. tibialis|Supination und Plantarflexion|
+extensor digitorum longus|Langer Zehenstrecker|M. extensor digitorum longus|N. fibularis profundus|Streckt die Zehen, hebt den Fuß|
+extensor digitorum brevis|Kurzer Zehenstrecker|M. extensor digitorum brevis|N. fibularis profundus|Streckt die Zehen|
+extensor hallucis longus|Langer Großzehenstrecker|M. extensor hallucis longus|N. fibularis profundus|Streckt die Großzehe|Kennmuskel L5; lateral seiner Sehne tastet man die A. dorsalis pedis
+extensor hallucis brevis|Kurzer Großzehenstrecker|M. extensor hallucis brevis|N. fibularis profundus|Streckt die Großzehe|
+fibularis longus|Langer Wadenbeinmuskel|M. fibularis longus|N. fibularis superficialis|Pronation und Plantarflexion|
+fibularis brevis|Kurzer Wadenbeinmuskel|M. fibularis brevis|N. fibularis superficialis|Pronation des Fußes|
+fibularis tertius|Dritter Wadenbeinmuskel|M. fibularis tertius|N. fibularis profundus|Dorsalextension und Pronation|
+flexor digitorum longus|Langer Zehenbeuger|M. flexor digitorum longus|N. tibialis|Beugt die Zehen|
+flexor hallucis longus|Langer Großzehenbeuger|M. flexor hallucis longus|N. tibialis|Beugt die Großzehe|
+flexor digitorum brevis|Kurzer Zehenbeuger|M. flexor digitorum brevis|N. plantaris medialis|Beugt die Zehen|
+flexor accessorius|Quadratischer Sohlenmuskel|M. quadratus plantae|N. plantaris lateralis|Unterstützt den langen Zehenbeuger|
+abductor hallucis|Großzehenabspreizer|M. abductor hallucis|N. plantaris medialis|Abduktion der Großzehe|
+abductor digiti minimi of foot|Kleinzehenabspreizer|M. abductor digiti minimi pedis|N. plantaris lateralis|Abduktion der Kleinzehe|
+flexor digiti minimi brevis of foot|Kurzer Kleinzehenbeuger|M. flexor digiti minimi brevis pedis|N. plantaris lateralis|Beugt die Kleinzehe|
+opponens digiti minimi of foot|Kleinzehengegensteller|M. opponens digiti minimi pedis|N. plantaris lateralis|Zieht den 5. Mittelfußknochen nach medial|
+medial head of flexor hallucis brevis|Kurzer Großzehenbeuger, innerer Kopf|M. flexor hallucis brevis, Caput mediale|N. plantaris medialis|Beugt die Großzehe|
+lateral head of flexor hallucis brevis|Kurzer Großzehenbeuger, äußerer Kopf|M. flexor hallucis brevis, Caput laterale|N. plantaris lateralis|Beugt die Großzehe|
+oblique head of adductor hallucis|Großzehenanzieher, schräger Kopf|M. adductor hallucis, Caput obliquum|N. plantaris lateralis|Adduktion der Großzehe|
+transverse head of adductor hallucis|Großzehenanzieher, querer Kopf|M. adductor hallucis, Caput transversum|N. plantaris lateralis|Stützt das Quergewölbe|
+set of dorsal interossei of foot|Rückenseitige Zwischenknochenmuskeln des Fußes|Mm. interossei dorsales pedis|N. plantaris lateralis|Spreizen die Zehen|
+pubococcygeus|Schambein-Steißbein-Muskel|M. pubococcygeus|Plexus sacralis|Teil des Beckenbodens (M. levator ani)|Beckenbodenschwäche: Inkontinenz, Senkung
+puborectalis|Schambein-Mastdarm-Schlinge|M. puborectalis|Plexus sacralis|Sichert die Stuhlkontinenz durch Abknicken des Rektums|
+iliococcygeus|Darmbein-Steißbein-Muskel|M. iliococcygeus|Plexus sacralis|Teil des Beckenbodens (M. levator ani)|
+coccygeus|Steißbeinmuskel|M. ischiococcygeus|Plexus sacralis|Teil des Beckenbodens|
+tendinous arch of levator ani|Sehnenbogen des Afterhebers|Arcus tendineus musculi levatoris ani||Ursprung des M. levator ani|
+external anal sphincter|Äußerer Afterschließmuskel|M. sphincter ani externus|N. pudendus|Willkürliche Stuhlkontinenz|
+temporalis|Schläfenmuskel|M. temporalis|N. mandibularis (V3)|Schließt den Kiefer|
+superficial part of masseter|Kaumuskel, oberflächlicher Teil|M. masseter, Pars superficialis|N. mandibularis (V3)|Schließt den Kiefer|Trismus (Kiefersperre) bei Tetanus oder Krampfanfall
+deep part of masseter|Kaumuskel, tiefer Teil|M. masseter, Pars profunda|N. mandibularis (V3)|Schließt den Kiefer|
+medial pterygoid|Innerer Flügelmuskel|M. pterygoideus medialis|N. mandibularis (V3)|Schließt den Kiefer|
+upper head of lateral pterygoid|Äußerer Flügelmuskel, oberer Kopf|M. pterygoideus lateralis, Caput superius|N. mandibularis (V3)|Führt den Discus des Kiefergelenks|
+lower head of lateral pterygoid|Äußerer Flügelmuskel, unterer Kopf|M. pterygoideus lateralis, Caput inferius|N. mandibularis (V3)|Leitet die Mundöffnung ein|
+frontalis|Stirnmuskel|M. occipitofrontalis, Venter frontalis|N. facialis (VII)|Runzelt die Stirn|Bei zentraler Fazialisparese bleibt das Stirnrunzeln erhalten, bei peripherer fällt es aus
+occipitalis|Hinterhauptsmuskel|M. occipitofrontalis, Venter occipitalis|N. facialis (VII)|Spannt die Galea|
+temporoparietalis|Schläfen-Scheitel-Muskel|M. temporoparietalis|N. facialis (VII)|Spannt die Kopfhaut|
+orbital part of orbicularis oculi|Augenringmuskel, Orbitateil|M. orbicularis oculi, Pars orbitalis|N. facialis (VII)|Festes Zukneifen der Augen|
+palpebral part of orbicularis oculi|Augenringmuskel, Lidteil|M. orbicularis oculi, Pars palpebralis|N. facialis (VII)|Lidschlag|Lagophthalmus bei peripherer Fazialisparese
+orbicularis oris|Mundringmuskel|M. orbicularis oris|N. facialis (VII)|Schließt und spitzt den Mund|Hängender Mundwinkel bei Fazialisparese (FAST)
+labial part of mouth|Lippen|Labia oris||Mundschluss, Lautbildung|Zentrale Zyanose ist an Lippen und Zunge sichtbar
+buccinator|Wangenmuskel|M. buccinator|N. facialis (VII)|Spannt die Wange|
+corrugator supercilii|Augenbrauenrunzler|M. corrugator supercilii|N. facialis (VII)|Zieht die Brauen zusammen|
+procerus|Nasenwurzelmuskel|M. procerus|N. facialis (VII)|Querfalten der Nasenwurzel|
+nasalis|Nasenmuskel|M. nasalis|N. facialis (VII)|Bewegt die Nasenflügel|Nasenflügeln als Zeichen der Atemnot, besonders bei Kindern
+depressor septi nasi|Nasenscheidewandsenker|M. depressor septi nasi|N. facialis (VII)|Senkt die Nasenspitze|
+depressor anguli oris|Mundwinkelsenker|M. depressor anguli oris|N. facialis (VII)|Senkt den Mundwinkel|
+depressor labii inferioris|Unterlippensenker|M. depressor labii inferioris|N. facialis (VII)|Senkt die Unterlippe|
+levator anguli oris|Mundwinkelheber|M. levator anguli oris|N. facialis (VII)|Hebt den Mundwinkel|
+levator labii superioris|Oberlippenheber|M. levator labii superioris|N. facialis (VII)|Hebt die Oberlippe|
+levator labii superioris alaeque nasi|Oberlippen- und Nasenflügelheber|M. levator labii superioris alaeque nasi|N. facialis (VII)|Hebt Oberlippe und Nasenflügel|
+zygomaticus major|Großer Jochbeinmuskel|M. zygomaticus major|N. facialis (VII)|Lachmuskel, hebt den Mundwinkel|
+zygomaticus minor|Kleiner Jochbeinmuskel|M. zygomaticus minor|N. facialis (VII)|Hebt die Oberlippe|
+risorius|Lächelmuskel|M. risorius|N. facialis (VII)|Zieht den Mundwinkel zur Seite|
+mentalis|Kinnmuskel|M. mentalis|N. facialis (VII)|Runzelt das Kinn|
+== organe
+wall of heart|Herz|Cor|Aa. coronariae|Pumpt das Blut durch Lungen- und Körperkreislauf|Herzinfarkt, Herzinsuffizienz, Herzrhythmusstörungen
+mitral valve|Mitralklappe|Valva mitralis (Valva atrioventricularis sinistra)||Ventil zwischen linkem Vorhof und linker Kammer|Mitralinsuffizienz: systolisches Geräusch über der Herzspitze
+tricuspid valve|Trikuspidalklappe|Valva tricuspidalis (Valva atrioventricularis dextra)||Ventil zwischen rechtem Vorhof und rechter Kammer|Häufig bei Endokarditis durch i.v.-Drogenkonsum betroffen
+pulmonary valve|Pulmonalklappe|Valva trunci pulmonalis||Ventil zwischen rechter Kammer und Truncus pulmonalis|
+anterior papillary muscle of ventricle|Vorderer Papillarmuskel|M. papillaris anterior|Aa. coronariae|Verhindert über Sehnenfäden das Durchschlagen der Segelklappen|
+posterior papillary muscle of ventricle|Hinterer Papillarmuskel|M. papillaris posterior|Aa. coronariae|Verhindert über Sehnenfäden das Durchschlagen der Segelklappen|Papillarmuskelabriss nach Infarkt: akute Mitralinsuffizienz
+septal papillary muscle of ventricle|Septaler Papillarmuskel|M. papillaris septalis|Aa. coronariae|Hält die Segel der Trikuspidalklappe|
+papillary muscle of ventricle|Vorderer Papillarmuskel|M. papillaris anterior|Aa. coronariae|Verhindert über Sehnenfäden das Durchschlagen der Mitralklappe|
+trachea|Luftröhre|Trachea|Äste der A. thyroidea inferior|Leitet, reinigt, erwärmt und befeuchtet die Atemluft|Verlagerung zur Gegenseite ist ein spätes Zeichen des Spannungspneumothorax
+bronchus|Bronchialbaum|Arbor bronchialis|Rr. bronchiales der Aorta|Verteilt die Atemluft auf die Lungenabschnitte|Aspiration meist rechts: der rechte Hauptbronchus ist weiter und steiler
+upper lobe of lung|Lunge, Oberlappen|Pulmo, Lobus superior|Rr. bronchiales; funktionell Aa. pulmonales|Gasaustausch|Tuberkulose bevorzugt die gut belüfteten Oberlappen
+middle lobe of lung|Lunge, Mittellappen|Pulmo dexter, Lobus medius|Rr. bronchiales; funktionell Aa. pulmonales|Gasaustausch, nur rechts vorhanden|Auskultation von vorn auf Höhe der 4.–6. Rippe
+lower lobe of lung|Lunge, Unterlappen|Pulmo, Lobus inferior|Rr. bronchiales; funktionell Aa. pulmonales|Gasaustausch, stärker durchblutet als der Oberlappen|Aspirationspneumonie bevorzugt rechts basal
+esophagus|Speiseröhre|Oesophagus|Aorta, A. thyroidea inferior, A. gastrica sinistra|Transportiert den Speisebrei peristaltisch zum Magen|Ösophagusvarizenblutung bei Pfortaderhochdruck
+stomach|Magen|Gaster (Ventriculus)|Äste des Truncus coeliacus|Speichert, durchmischt und säuert den Speisebrei an|Ulkus, obere gastrointestinale Blutung (Hämatemesis, Teerstuhl)
+duodenum|Zwölffingerdarm|Duodenum|A. gastroduodenalis, A. mesenterica superior|Neutralisiert den Speisebrei, nimmt Galle und Pankreassaft auf|Ulcus duodeni kann in die A. gastroduodenalis einbluten
+jejunum|Leerdarm|Jejunum|A. mesenterica superior|Hauptort der Nährstoffresorption|
+ileum|Krummdarm|Ileum|A. mesenterica superior|Resorbiert Vitamin B12 und Gallensäuren|Morbus Crohn betrifft oft das terminale Ileum
+colon|Dickdarm|Colon|A. mesenterica superior und inferior|Dickt den Stuhl ein, Resorption von Wasser und Elektrolyten|Divertikulitis meist im Colon sigmoideum
+free taenia|Freie Tänie|Taenia libera||Gebündelte Längsmuskulatur des Dickdarms|
+mesocolic taenia|Mesokolische Tänie|Taenia mesocolica||Gebündelte Längsmuskulatur des Dickdarms|
+omental taenia|Netztänie|Taenia omentalis||Gebündelte Längsmuskulatur des Dickdarms|
+appendix|Wurmfortsatz|Appendix vermiformis|A. appendicularis|Lymphatisches Gewebe|Appendizitis: Druckschmerz am McBurney-Punkt
+rectum|Mastdarm|Rectum|Aa. rectales|Speichert den Stuhl bis zur Entleerung|Untere gastrointestinale Blutung
+liver|Leber|Hepar|A. hepatica propria (ca. 25 %) und V. portae (ca. 75 %)|Zentrales Stoffwechselorgan: Synthese, Speicherung, Entgiftung, Galle|Leberruptur nach stumpfem Bauchtrauma: hämorrhagischer Schock
+gallbladder|Gallenblase|Vesica biliaris (Vesica fellea)|A. cystica|Speichert und konzentriert die Galle|Cholezystitis: Murphy-Zeichen
+pancreas|Bauchspeicheldrüse|Pancreas|A. splenica, Aa. pancreaticoduodenales|Bildet Verdauungsenzyme sowie Insulin und Glukagon|Akute Pankreatitis: gürtelförmiger Oberbauchschmerz
+pancreatic duct|Bauchspeicheldrüsengang|Ductus pancreaticus||Leitet Pankreassaft ins Duodenum|Verlegung durch Gallenstein löst biliäre Pankreatitis aus
+spleen|Milz|Splen (Lien)|A. splenica|Immunabwehr, Abbau alter Erythrozyten|Milzruptur, auch zweizeitig nach stumpfem Trauma der linken Flanke
+kidney|Niere|Ren|A. renalis|Filtration des Blutes, Regulation von Wasser-, Elektrolyt- und Säure-Basen-Haushalt|Nierenkolik, akute Nierenschädigung
+adrenal gland|Nebenniere|Glandula suprarenalis|Aa. suprarenales|Rinde: Aldosteron, Cortisol, Androgene; Mark: Adrenalin, Noradrenalin|Addison-Krise, Phäochromozytom
+ureter|Harnleiter|Ureter|Rr. ureterici|Transportiert Harn peristaltisch zur Blase|Drei physiologische Engen, an denen Steine stecken bleiben
+urinary bladder|Harnblase|Vesica urinaria|Aa. vesicales|Speichert Harn, Harndrang ab etwa 150–300 ml|Harnverhalt, Verletzung bei Beckenfraktur
+urethra|Harnröhre|Urethra||Leitet den Harn nach außen|Verletzung bei Beckenfraktur: Blut am Meatus, kein Katheter
+prostate|Vorsteherdrüse|Prostata|A. vesicalis inferior|Bildet einen Teil des Spermas|Benigne Hyperplasie: Harnverhalt
+testis|Hoden|Testis|A. testicularis (direkt aus der Aorta)|Bildet Spermien und Testosteron|Hodentorsion: Notfall mit engem Zeitfenster von wenigen Stunden
+epididymis|Nebenhoden|Epididymis|A. testicularis|Reifung und Speicherung der Spermien|Epididymitis
+deferent duct|Samenleiter|Ductus deferens|A. ductus deferentis|Transportiert Spermien|Durchtrennung bei Vasektomie
+seminal vesicle|Bläschendrüse|Glandula vesiculosa|A. vesicalis inferior|Bildet fruktosereiches Sekret|
+corpus cavernosum of penis|Penisschwellkörper|Corpus cavernosum penis|A. profunda penis|Erektion durch Blutfüllung|Priapismus ist ein urologischer Notfall
+corpus spongiosum of penis|Harnröhrenschwellkörper|Corpus spongiosum penis|A. bulbi penis|Umgibt die Harnröhre|
+glans penis|Eichel|Glans penis|A. dorsalis penis|Ende des Corpus spongiosum|
+lobe of thymus|Thymuslappen|Lobus thymi|Rr. thymici|Reifung der T-Lymphozyten, bildet sich nach der Pubertät zurück|
+eyeball|Augapfel|Bulbus oculi|A. ophthalmica|Bildet die Umwelt auf der Netzhaut ab|Pupillenkontrolle: Weite, Seitengleichheit, Lichtreaktion
+ear|Äußeres Ohr|Auris externa|A. carotis externa|Sammelt und leitet den Schall|
+== gefaesse
+ascending aorta|Aufsteigende Hauptschlagader|Aorta ascendens||Nimmt das Blut der linken Kammer auf, gibt die Koronararterien ab|Aortendissektion Typ Stanford A
+arch of aorta|Aortenbogen|Arcus aortae||Gibt die Arterien für Kopf und Arme ab, enthält Pressorezeptoren|
+descending aorta|Absteigende Hauptschlagader|Aorta descendens||Versorgt Rumpf, Bauchorgane und Beine|Bauchaortenaneurysma: Schmerz, pulsierender Tumor, Schock
+brachiocephalic artery|Arm-Kopf-Schlagader|Truncus brachiocephalicus||Teilt sich in rechte A. subclavia und A. carotis communis|
+common carotid artery|Gemeinsame Halsschlagader|A. carotis communis||Versorgt Kopf und Hals|Pulskontrolle beim Bewusstlosen; nie beidseits gleichzeitig drücken
+subclavian artery|Schlüsselbeinschlagader|A. subclavia||Versorgt Arm und über die A. vertebralis Teile des Gehirns|
+trunk of coronary artery|Rechte Herzkranzarterie|A. coronaria dextra (RCA)||Versorgt rechte Kammer, Hinterwand und meist Sinus- und AV-Knoten|Hinterwandinfarkt: Bradykardie und AV-Block möglich
+stem of coronary artery|Linker Hauptstamm|A. coronaria sinistra||Teilt sich in RIVA und RCX|Hauptstammstenose ist besonders gefährlich
+anterior interventricular branch of coronary artery|Vorderer Zwischenkammerast (RIVA/LAD)|R. interventricularis anterior||Versorgt Vorderwand und größten Teil des Septums|Verschluss: Vorderwandinfarkt (V1–V4)
+circumflex branch of coronary artery|Umschlingender Ast (RCX)|R. circumflexus||Versorgt die Seitenwand der linken Kammer|Seitenwandinfarkt (I, aVL, V5–V6)
+marginal branch of coronary artery|Rechter Randast|R. marginalis dexter||Versorgt die Vorderseite der rechten Kammer|
+posterior interventricular branch of coronary artery|Hinterer Zwischenkammerast|R. interventricularis posterior||Versorgt Hinterwand und hinteres Septum|
+posterolateral branch of coronary artery|Posterolateraler Ast|R. posterolateralis dexter||Versorgt die Hinterwand der linken Kammer|
+set of interventricular septal branches of coronary artery|Septumäste|Rr. interventriculares septales||Versorgen die Kammerscheidewand|
+coronary sinus|Herzkranzbucht|Sinus coronarius||Sammelt das venöse Herzblut und mündet in den rechten Vorhof|
+great cardiac vein|Große Herzvene|V. cardiaca magna||Venöser Abfluss der Vorderwand|
+middle cardiac vein|Mittlere Herzvene|V. cardiaca media||Venöser Abfluss der Hinterwand|
+set of anterior cardiac veins|Vordere Herzvenen|Vv. cardiacae anteriores||Münden direkt in den rechten Vorhof|
+set of posterior veins of ventricle|Hintere Kammervenen|Vv. ventriculi sinistri posteriores||Venöser Abfluss der linken Kammer|
+pulmonary artery|Lungenarterien|Truncus pulmonalis und Aa. pulmonales||Führen sauerstoffarmes Blut zur Lunge|Lungenembolie: Verlegung durch Thrombus
+pulmonary vein|Lungenvenen|Vv. pulmonales||Führen sauerstoffreiches Blut zum linken Vorhof|Ausgangspunkt vieler Episoden von Vorhofflimmern
+superior vena cava|Obere Hohlvene|V. cava superior||Sammelt Blut aus Kopf, Hals und Armen|Obere Einflussstauung
+inferior vena cava|Untere Hohlvene|V. cava inferior||Sammelt Blut aus Bauch, Becken und Beinen|Vena-cava-Kompressionssyndrom in der Spätschwangerschaft: Linksseitenlage
+brachiocephalic vein|Arm-Kopf-Vene|V. brachiocephalica||Vereinigung von V. jugularis interna und V. subclavia|
+internal jugular vein|Innere Drosselvene|V. jugularis interna||Leitet Blut aus dem Gehirn ab|Gestaute Halsvenen: Hinweis auf obstruktiven oder kardiogenen Schock
+subclavian vein|Schlüsselbeinvene|V. subclavia||Leitet Blut aus dem Arm ab|
+celiac artery|Eingeweidearterienstamm|Truncus coeliacus||Versorgt Magen, Leber, Milz|
+common hepatic artery|Gemeinsame Leberarterie|A. hepatica communis||Versorgt Leber und Teile von Magen und Duodenum|
+gastric artery|Linke Magenarterie|A. gastrica sinistra||Versorgt die kleine Kurvatur|
+splenic artery|Milzarterie|A. splenica (A. lienalis)||Versorgt Milz und Pankreas|
+splenic vein|Milzvene|V. splenica||Vereinigt sich mit der V. mesenterica superior zur Pfortader|
+superior mesenteric artery|Obere Eingeweidearterie|A. mesenterica superior||Versorgt Dünndarm und Colon bis nahe der linken Flexur|Mesenterialischämie: starker Schmerz bei anfangs weichem Bauch
+superior mesenteric vein|Obere Eingeweidevene|V. mesenterica superior||Führt nährstoffreiches Blut zur Pfortader|
+inferior mesenteric artery|Untere Eingeweidearterie|A. mesenterica inferior||Versorgt linkes Colon und oberes Rektum|
+renal artery|Nierenarterie|A. renalis||Versorgt die Niere mit etwa 20 % des Herzzeitvolumens (beide zusammen)|Stenose: renovaskuläre Hypertonie
+renal vein|Nierenvene|V. renalis||Venöser Abfluss der Niere|
+common iliac artery|Gemeinsame Beckenarterie|A. iliaca communis||Teilt sich in äußere und innere Beckenarterie|
+external iliac artery|Äußere Beckenarterie|A. iliaca externa||Wird unter dem Leistenband zur A. femoralis|
+internal iliac artery|Innere Beckenarterie|A. iliaca interna||Versorgt die Beckenorgane|Blutungsquelle bei Beckenfrakturen
+common iliac vein|Gemeinsame Beckenvene|V. iliaca communis||Vereinigt sich rechts mit links zur V. cava inferior|
+external iliac vein|Äußere Beckenvene|V. iliaca externa||Fortsetzung der V. femoralis|Beckenvenenthrombose
+internal iliac vein|Innere Beckenvene|V. iliaca interna||Venöser Abfluss der Beckenorgane|
+== nerven
+white matter structure of cerebral hemisphere|Großhirnmark|Substantia alba hemispherii cerebri|A. carotis interna, A. vertebralis|Faserbahnen verbinden Hirnareale|Lakunäre Infarkte, Multiple Sklerose
+cerebellum|Kleinhirn|Cerebellum|Aa. cerebelli|Koordination, Gleichgewicht, Feinabstimmung der Bewegung|Ataxie, Dysmetrie, Nystagmus
+medulla oblongata|Verlängertes Mark|Medulla oblongata|A. vertebralis, A. spinalis anterior|Atem- und Kreislaufzentrum|Einklemmung: Atemstillstand
+pons|Brücke|Pons|A. basilaris|Verschaltung zwischen Großhirn und Kleinhirn, Hirnnervenkerne|Basilaristhrombose: Locked-in-Syndrom
+midbrain|Mittelhirn|Mesencephalon|A. cerebri posterior|Augenmotorik, Pupillenreflex, Substantia nigra|Weite lichtstarre Pupille bei Druck auf den N. oculomotorius
+peduncle of midbrain|Hirnschenkel|Pedunculus cerebri|A. cerebri posterior|Führt die Pyramidenbahn|
+corpus callosum|Balken|Corpus callosum|A. cerebri anterior|Verbindet beide Großhirnhemisphären|
+thalamus|Thalamus|Thalamus|A. cerebri posterior|„Tor zum Bewusstsein“, Umschaltstation der Sinnesbahnen|
+hypothalamus|Hypothalamus|Hypothalamus|Circulus arteriosus cerebri|Steuert Temperatur, Hunger, Durst und Hypophyse|
+pituitary gland|Hirnanhangsdrüse|Hypophysis (Glandula pituitaria)|Aa. hypophysiales|Übergeordnete Hormondrüse|Hypophysenadenom: Gesichtsfeldausfall durch Druck auf das Chiasma
+pineal body|Zirbeldrüse|Glandula pinealis|A. cerebri posterior|Bildet Melatonin, Schlaf-Wach-Rhythmus|
+hippocampus|Hippocampus|Hippocampus|A. choroidea anterior, A. cerebri posterior|Gedächtnisbildung|Sehr hypoxieempfindlich; früh betroffen bei Alzheimer-Demenz
+amygdala|Mandelkern|Corpus amygdaloideum|A. choroidea anterior|Emotionale Bewertung, Angst|
+caudate nucleus|Schweifkern|Nucleus caudatus|A. cerebri media|Teil der Basalganglien, Bewegungsplanung|
+putamen|Schalenkern|Putamen|A. cerebri media|Teil der Basalganglien|Häufiger Ort hypertensiver Hirnblutungen
+globus pallidus|Bleicher Kern|Globus pallidus|A. choroidea anterior|Teil der Basalganglien|Empfindlich bei CO-Vergiftung
+anterior limb of internal capsule|Innere Kapsel, vorderer Schenkel|Crus anterius capsulae internae|A. cerebri media|Projektionsfasern des Großhirns|
+insula|Insel|Insula|A. cerebri media|Verarbeitung innerer Körperwahrnehmung|
+precentral gyrus|Vordere Zentralwindung|Gyrus precentralis|A. cerebri media und anterior|Primär motorische Rinde|Ausfall: Lähmung der Gegenseite
+postcentral gyrus|Hintere Zentralwindung|Gyrus postcentralis|A. cerebri media und anterior|Primär somatosensorische Rinde|Ausfall: Gefühlsstörung der Gegenseite
+superior frontal gyrus|Obere Stirnwindung|Gyrus frontalis superior|A. cerebri anterior|Planung, Antrieb|
+middle frontal gyrus|Mittlere Stirnwindung|Gyrus frontalis medius|A. cerebri media|Willkürliche Blickwendung, Arbeitsgedächtnis|
+bp51|Untere und orbitale Stirnwindungen|Gyri orbitales|A. cerebri media und anterior|Verhaltenskontrolle, Bewertung|Kontusionsort bei frontalem Schädel-Hirn-Trauma
+bp49|Oberer Scheitellappen und Precuneus|Lobulus parietalis superior et Precuneus|A. cerebri anterior und posterior|Räumliche Orientierung|
+bp50|Oberer Scheitellappen und Precuneus|Lobulus parietalis superior et Precuneus|A. cerebri anterior und posterior|Räumliche Orientierung|
+supramarginal gyrus|Gyrus supramarginalis|Gyrus supramarginalis|A. cerebri media|Sprachverarbeitung, Handlungsplanung|
+angular gyrus|Gyrus angularis|Gyrus angularis|A. cerebri media|Lesen, Schreiben, Rechnen|
+anterior part of superior temporal gyrus|Obere Schläfenwindung, vorderer Teil|Gyrus temporalis superior, Pars anterior|A. cerebri media|Hören|
+posterior part of superior temporal gyrus|Obere Schläfenwindung, hinterer Teil|Gyrus temporalis superior, Pars posterior|A. cerebri media|Wernicke-Areal (dominante Seite): Sprachverständnis|Wernicke-Aphasie
+middle temporal gyrus|Mittlere Schläfenwindung|Gyrus temporalis medius|A. cerebri media|Objekterkennung, Wortbedeutung|
+inferior temporal gyrus|Untere Schläfenwindung|Gyrus temporalis inferior|A. cerebri posterior|Visuelle Objekterkennung|
+fusiform gyrus|Spindelförmige Windung|Gyrus occipitotemporalis lateralis|A. cerebri posterior|Gesichtserkennung|
+parahippocampal gyrus|Gyrus parahippocampalis|Gyrus parahippocampalis|A. cerebri posterior|Gedächtnis|Einklemmung des Uncus am Tentorium
+cingulate gyrus|Gürtelwindung|Gyrus cinguli|A. cerebri anterior|Limbisches System, Aufmerksamkeit|
+accessory short gyrus|Akzessorische Inselwindung|Gyrus insulae accessorius|A. cerebri media|Teil der Insel|
+occipital lobe|Hinterhauptslappen|Lobus occipitalis|A. cerebri posterior|Sehrinde|Infarkt: Gesichtsfeldausfall der Gegenseite
+fornix of forebrain|Gewölbe|Fornix|A. cerebri anterior|Verbindet Hippocampus und Mammillarkörper|
+commissure of fornix of forebrain|Fornixkommissur|Commissura fornicis||Verbindet beide Hippocampi|
+anterior commissure|Vordere Kommissur|Commissura anterior||Verbindet die Schläfenlappen|
+posterior commissure|Hintere Kommissur|Commissura posterior||Teil der Pupillenreflexbahn|
+habenula|Zügel|Habenula||Teil des Epithalamus|
+stria medullaris of thalamus|Markstreifen des Thalamus|Stria medullaris thalami||Faserzug zur Habenula|
+stria terminalis|Grenzstreifen|Stria terminalis||Verbindet Mandelkern und Hypothalamus|
+septum pellucidum|Durchsichtige Scheidewand|Septum pellucidum||Trennt die Vorderhörner der Seitenventrikel|
+lamina terminalis|Endplatte|Lamina terminalis||Vorderwand des 3. Ventrikels|
+mammillary body|Mammillarkörper|Corpus mammillare||Teil des Gedächtnissystems|Schädigung bei Wernicke-Korsakow-Syndrom (Thiaminmangel)
+tuber cinereum|Grauer Höcker|Tuber cinereum||Teil des Hypothalamus|
+interpeduncular fossa|Zwischenschenkelgrube|Fossa interpeduncularis||Austritt des N. oculomotorius|
+superior colliculus|Oberer Hügel|Colliculus superior||Blickreflexe|
+inferior colliculus|Unterer Hügel|Colliculus inferior||Umschaltstation der Hörbahn|
+brachium of superior colliculus|Arm des oberen Hügels|Brachium colliculi superioris||Sehbahnfasern|
+brachium of inferior colliculus|Arm des unteren Hügels|Brachium colliculi inferioris||Hörbahnfasern|
+lateral geniculate body|Seitlicher Kniehöcker|Corpus geniculatum laterale||Umschaltstation der Sehbahn|
+medial geniculate body|Innerer Kniehöcker|Corpus geniculatum mediale||Umschaltstation der Hörbahn|
+optic nerve|Sehnerv|N. opticus (II)|A. ophthalmica|Leitet Sehinformationen von der Netzhaut|Afferenter Schenkel des Pupillenreflexes
+optic chiasm|Sehnervenkreuzung|Chiasma opticum||Kreuzung der nasalen Fasern|Druck: bitemporale Hemianopsie
+optic tract|Sehtrakt|Tractus opticus||Leitet Sehinformationen zum Corpus geniculatum laterale|
+lateral ventricle|Seitenventrikel|Ventriculus lateralis||Enthält Liquor cerebrospinalis|Hydrozephalus
+third ventricle|Dritter Ventrikel|Ventriculus tertius||Enthält Liquor|
+fourth ventricle|Vierter Ventrikel|Ventriculus quartus||Enthält Liquor, Verbindung zum Subarachnoidalraum|
+cerebral aqueduct|Aquädukt|Aqueductus mesencephali||Verbindet 3. und 4. Ventrikel|Verschluss: Hydrocephalus occlusus
+interventricular foramen|Zwischenkammerloch|Foramen interventriculare||Verbindet Seitenventrikel und 3. Ventrikel|
+choroid plexus of cerebral hemisphere|Adergeflecht|Plexus choroideus||Bildet etwa 500 ml Liquor pro Tag|
+central canal of spinal cord|Zentralkanal des Rückenmarks|Canalis centralis||Liquorraum im Rückenmark|Syringomyelie
+== haut
+skin|Haut|Cutis||Schutz, Temperaturregulation, Sinnesorgan|Verbrennung, Dekubitus, Beurteilung von Farbe, Temperatur, Feuchte
+set of head hairs|Kopfhaar|Capilli||Wärme- und Sonnenschutz|
+set of eyebrows|Augenbrauen|Supercilia||Schutz des Auges vor Schweiß|

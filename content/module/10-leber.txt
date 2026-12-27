@@ -1,0 +1,146 @@
+# leber | Leber, Galle und Bauchspeicheldrüse | Hepar, systema biliare, pancreas | leber | Organsysteme | verdauung | prometheus,physio,herold,nfs
+Das Labor des Körpers, sein Speicher für Galle und eine Drüse mit doppelter Aufgabe.
+
+## leber | Leber | 2 | 12 | leber | liver,portae,common hepatic | verdauung.duenndarm
+Die Leber ist die größte Drüse und die zentrale Stoffwechselstation.
+@a
+Rechter und linker Lappen, dazu Lobus caudatus und quadratus. Funktionell acht Segmente (Couinaud). Baueinheit ist das Leberläppchen mit **Hepatozyten**, Sinusoiden und Zentralvene.
+N Gewicht etwa 1,4–1,8 kg beim Erwachsenen.
+@l
+Rechter Oberbauch unter dem Zwerchfell, größtenteils von Rippen bedeckt.
+@f
+- Speicherung von Glykogen, Vitamin A, D, B12, Eisen
+- Synthese von Albumin und Gerinnungsfaktoren
+- Abbau von Medikamenten, Alkohol und Ammoniak (Harnstoffzyklus)
+- Bildung von Galle
+- Bereitstellung von Glukose (Glykogenolyse, Glukoneogenese)
+4|Zonierung im Läppchen: Zone 1 (periportal) sauerstoffreich, Zone 3 (perizentral) sauerstoffarm und reich an CYP-Enzymen. Deshalb trifft eine Paracetamolvergiftung vor allem Zone 3 (toxischer Metabolit NAPQI, Gegenmittel N-Acetylcystein).
+@b
+**Doppelte Versorgung**: Pfortader (etwa 75 %, nährstoffreich) und A. hepatica propria (etwa 25 %, sauerstoffreich). Abfluss über Lebervenen in die V. cava inferior.
+@n
+Vegetative Fasern des Plexus coeliacus. Schmerz entsteht durch Dehnung der **Kapsel**, nicht im Gewebe.
+@z
+Alles, was der Darm aufnimmt (außer langkettigen Fetten), passiert zuerst die Leber: **First-Pass-Effekt**.
+@k
+- **Leberzirrhose**: Vernarbung, Pfortaderhochdruck
+- Hepatitis
+- Fettlebererkrankung
+@c
+Folgen der Zirrhose: Aszites, Ösophagusvarizen, Gerinnungsstörung, hepatische Enzephalopathie (Verwirrtheit, Flattertremor), Ikterus.
+@r
+Stumpfes Bauchtrauma rechts oder Fraktur der unteren rechten Rippen: an Leberruptur und Verblutung denken. Bei verwirrten Patienten mit Lebererkrankung immer auch den Blutzucker messen.
+@s
+- Die Leber speichert, baut und entgiftet.
+- Pfortader liefert Nährstoffe, Arterie Sauerstoff.
+- Zirrhose macht Blutungen gefährlich.
+@t
+Hepatozyt|Leberzelle|Hepatocytus|Stoffwechselzelle der Leber.|Schädigung erhöht ALT und AST.
+Ikterus|Gelbsucht|Icterus|Gelbfärbung durch erhöhtes Bilirubin (Skleren etwa ab 2 mg/dl).|Prä-, intra- oder posthepatisch.
+Aszites|Bauchwasser|Ascites|Freie Flüssigkeit in der Bauchhöhle.|Häufig bei Leberzirrhose.
+Pfortader|Pfortader|Vena portae hepatis|Sammelt Blut aus Magen, Darm, Milz und Pankreas zur Leber.|Hochdruck führt zu Umgehungskreisläufen.
+@q
+? 2 Welches Gefäß liefert der Leber das meiste Blut?
++ Pfortader :: Sie bringt etwa drei Viertel des Blutes.
+- A. hepatica propria :: Sie liefert etwa ein Viertel, aber sauerstoffreich.
+- V. cava inferior :: Sie nimmt Blut auf.
+- A. cystica :: Sie versorgt die Gallenblase.
+? 3 Warum bluten Menschen mit Leberzirrhose leichter?
++ Die Leber bildet weniger Gerinnungsfaktoren :: Dazu kommen Varizen und oft wenig Thrombozyten.
+- Sie haben zu viel Vitamin K :: Vitamin K fördert die Bildung.
+- Ihr Blutdruck ist immer erhöht :: Er ist oft eher niedrig.
+- Albumin löst Gerinnsel auf :: Albumin ist ein Transportprotein.
+L 3 Der Abbau eines Wirkstoffs vor Erreichen des Körperkreislaufs heißt [[First-Pass]]-Effekt. :: Er wird bei sublingualer oder intravenöser Gabe umgangen.
+X 2 Lebergewebe selbst ist sehr schmerzempfindlich. :: Schmerzempfindlich ist die Leberkapsel. :: Deshalb bleiben viele Lebererkrankungen lange unbemerkt.
+
+## galle | Galle und Gallenwege | 2 | 10 | leber | gallbladder,liver,pancreatic duct | leber.leber
+Galle macht Fett verdaulich und entsorgt Bilirubin.
+@a
+Ductus hepaticus communis und Ductus cysticus vereinigen sich zum **Ductus choledochus**. Er mündet meist gemeinsam mit dem Pankreasgang an der **Papilla duodeni major** (Vater).
+@l
+Die Gallenblase (_Vesica biliaris_) liegt an der Unterseite der Leber, etwa dort, wo die rechte Medioklavikularlinie den Rippenbogen kreuzt.
+@f
+Die Leber bildet etwa 600–1000 ml Galle pro Tag. Gallensäuren emulgieren Fette. **Cholezystokinin (CCK)** lässt die Gallenblase nach fettreicher Mahlzeit kontrahieren.
+@b
+A. cystica, meist aus dem rechten Ast der A. hepatica propria.
+@n
+Vagus fördert die Kontraktion. Schmerzfasern über N. phrenicus erklären die Ausstrahlung in die rechte Schulter.
+@z
+**Bilirubin** stammt aus dem Abbau von Hämoglobin. Die Leber koppelt es an Glucuronsäure und macht es wasserlöslich.
+4|Enterohepatischer Kreislauf: Rund 95 % der Gallensäuren werden im terminalen Ileum zurückgewonnen.
+@k
+- **Cholelithiasis**: Gallensteine
+- **Cholezystitis**: Entzündung der Gallenblase
+- **Cholangitis**: Entzündung der Gallenwege
+@c
+- Kolik: krampfartig, Minuten bis Stunden
+- Cholezystitis: anhaltender Schmerz, Fieber, **Murphy-Zeichen**
+- Cholangitis: **Charcot-Trias** aus Fieber, Ikterus und Schmerz rechts oben
+@r
+Koliken: Patient bewegt sich unruhig. Peritonitis: Patient liegt still. Fieber und Ikterus zusammen erhöhen das Sepsisrisiko.
+@s
+- Galle emulgiert, sie enthält keine Fettenzyme.
+- CCK entleert die Gallenblase.
+- Schmerz, Fieber, Ikterus: Cholangitis.
+@t
+Cholezystitis|Gallenblasenentzündung|Cholecystitis|Entzündung der Gallenblase, meist durch Steine.|Murphy-Zeichen positiv.
+Bilirubin|Gallenfarbstoff|Bilirubinum|Abbauprodukt des Hämoglobins.|Anstieg führt zum Ikterus.
+Papilla Vateri|gemeinsame Mündung|Papilla duodeni major|Mündung von Gallen- und Pankreasgang im Duodenum.|Steineinklemmung löst Pankreatitis aus.
+@q
+? 2 Welche Aufgabe haben Gallensäuren?
++ Sie emulgieren Fette :: So können Lipasen besser angreifen.
+- Sie spalten Eiweiß :: Das tun Proteasen.
+- Sie neutralisieren Insulin :: Das ist keine Funktion der Galle.
+- Sie bilden Vitamin K :: Das bilden Pflanzen und Darmbakterien.
+? 3 Schmerz rechts oben, Fieber, Ikterus: Welche Diagnose liegt nahe?
++ Cholangitis :: Das ist die Charcot-Trias.
+- Unkomplizierte Gallenkolik :: Dabei fehlen Fieber und Ikterus.
+- Refluxkrankheit :: Sie verursacht Sodbrennen.
+- Appendizitis :: Der Schmerz liegt meist rechts unten.
+L 2 Das Hormon, das die Gallenblase kontrahieren lässt, heißt [[Cholezystokinin/CCK]]. :: Es fördert auch die Enzymsekretion des Pankreas.
+R 4 Ordne den Weg des Bilirubins :: Abbau von Hämoglobin in der Milz > Transport an Albumin gebunden > Aufnahme in die Leberzelle > Kopplung an Glucuronsäure > Ausscheidung in die Galle > Umwandlung im Darm :: Eine Störung vor, in oder hinter der Leber führt zu unterschiedlichen Ikterusformen.
+
+## pankreas | Bauchspeicheldrüse | 2 | 11 | magen | pancrea,duodenum,spleen | leber.galle
+Eine Drüse, zwei Aufgaben: Verdauung und Blutzucker.
+@a
+Kopf (_Caput_), Körper (_Corpus_), Schwanz (_Cauda_). Azinuszellen bilden Enzyme. **Langerhans-Inseln** bilden Hormone: β-Zellen Insulin, α-Zellen Glukagon, δ-Zellen Somatostatin.
+@l
+Quer im Oberbauch, retroperitoneal, auf Höhe L1/L2. Der Kopf liegt in der C-Schlinge des Duodenums, der Schwanz reicht zum Milzhilum.
+@f
+Etwa 1–2 l Pankreassaft pro Tag mit Bicarbonat, Amylase, Lipase und Vorstufen der Proteasen (Trypsinogen). Die Aktivierung erfolgt erst im Duodenum durch Enteropeptidase.
+4|Sekretin steigert Bicarbonat, CCK steigert Enzyme. Aktiviert sich Trypsin schon in der Drüse, verdaut sie sich selbst.
+@b
+A. splenica, Aa. pancreaticoduodenales superior und inferior.
+@n
+N. vagus fördert die Sekretion. Schmerzfasern über Nn. splanchnici.
+@z
+Bicarbonat schützt das Duodenum vor Magensäure. Insulin und Glukagon steuern Leber, Muskel und Fettgewebe.
+@k
+- **Akute Pankreatitis**: meist durch Gallensteine oder Alkohol
+- Chronische Pankreatitis
+- Pankreaskarzinom: schmerzloser Ikterus möglich
+- Diabetes mellitus
+@c
+Akute Pankreatitis: gürtelförmiger Oberbauchschmerz, Erbrechen, „Gummibauch“. Diagnose, wenn zwei von drei Kriterien erfüllt sind: typischer Schmerz, Lipase mindestens dreifach erhöht, passende Bildgebung.
+@r
+Schwere Verläufe verlieren viel Flüssigkeit ins Gewebe: Schock möglich. Vitalwerte engmaschig, Analgesie und Volumen nach Freigabe, EKG zur Abgrenzung des Infarkts.
+@s
+- Exokrin Enzyme, endokrin Hormone.
+- Gallensteine und Alkohol sind Hauptursachen.
+- Pankreatitis kann zum Schock führen.
+@t
+Pankreatitis|Bauchspeicheldrüsenentzündung|Pancreatitis|Entzündung mit Selbstverdauung der Drüse.|Lipase erhöht, gürtelförmiger Schmerz.
+Lipase|fettspaltendes Enzym||Enzym, das Triglyzeride spaltet.|Laborwert für Pankreatitis.
+Langerhans-Inseln|Inselzellen|Insulae pancreaticae|Hormonbildende Zellgruppen des Pankreas.|Zerstörung der β-Zellen bei Diabetes Typ 1.
+@q
+? 2 Welche Zellen bilden Insulin?
++ β-Zellen :: Sie sitzen in den Langerhans-Inseln.
+- α-Zellen :: Sie bilden Glukagon.
+- Azinuszellen :: Sie bilden Verdauungsenzyme.
+- Hepatozyten :: Das sind Leberzellen.
+? 3 Häufige Ursachen der akuten Pankreatitis sind
++ Gallensteine und Alkohol :: Sie verursachen die Mehrzahl der Fälle.
+- Bluthochdruck und Rauchen :: Rauchen ist ein Risikofaktor, aber nicht die Hauptursache des akuten Schubs.
+- Vitamin-C-Mangel und Kälte :: Sie sind keine typischen Ursachen.
+- Harnsteine :: Sie betreffen die Harnwege.
+L 2 Trypsinogen wird erst im [[Duodenum/Zwölffingerdarm]] aktiviert. :: So schützt sich die Drüse vor Selbstverdauung.
+X 2 Das Pankreas bildet nur Verdauungsenzyme. :: Es bildet auch Hormone wie Insulin und Glukagon. :: Es ist exokrine und endokrine Drüse.

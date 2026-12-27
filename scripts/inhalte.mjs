@@ -1,0 +1,55 @@
+// Übersetzt content/module/*.txt in validierte JSON-Daten unter public/daten. Format: siehe README.
+import fs from 'node:fs'; import path from 'node:path';
+const STAND = '2026-12-27';
+const TEILE = { a: 'aufbau', l: 'lage', f: 'funktion', b: 'blut', n: 'nerv', z: 'zusammenhang', k: 'krank', c: 'klinik', r: 'rettung', s: 'fazit' };
+const fehler = []; const slug = (s) => s.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const zwei = (s, ort) => { const i = s.indexOf(' :: '); if (i < 0) { fehler.push(`${ort}: „::“ fehlt in „${s.slice(0, 60)}“`); return [s, '']; } return [s.slice(0, i).trim(), s.slice(i + 4).trim()]; };
+const quellen = Object.fromEntries(fs.readFileSync('content/quellen.txt', 'utf8').split('\n').filter((l) => l && l[0] !== '#').map((l) => { const [k, t, u] = l.split('|').map((x) => x.trim()); return [k, { t, ...(u ? { u } : {}) }]; }));
+const module = [], lektionen = [], begriffe = [];
+for (const datei of fs.readdirSync('content/module').filter((f) => f.endsWith('.txt')).sort()) {
+  let mod = null, L = null, teil = null, frage = null, n = 0;
+  for (const roh of fs.readFileSync(path.join('content/module', datei), 'utf8').split('\n')) {
+    n++; const z = roh.trimEnd(), ort = `${datei}:${n}`; if (!z.trim()) continue;
+    if (z.startsWith('# ')) { const [id, titel, lat, bild, gruppe, vor, q] = z.slice(2).split('|').map((x) => x.trim()); mod = { id, titel, lat, bild, gruppe, vor: vor === '-' ? [] : vor.split(','), quellen: q.split(','), intro: '', lektionen: [], nf: 0 }; q.split(',').forEach((k) => quellen[k] || fehler.push(`${ort}: Quelle ${k} unbekannt`)); module.push(mod); L = null; continue; }
+    if (z.startsWith('## ')) { const [id, titel, st, min, bild, modell, vor] = z.slice(3).split('|').map((x) => x.trim()); L = { id: `${mod.id}-${id}`, m: mod.id, titel, st: +st, min: +min, bild, modell: modell === '-' ? '' : modell, vor: !vor || vor === '-' ? [] : vor.split(',').map((v) => v.trim().replace('.', '-')), intro: '', teile: {}, fragen: [], begriffe: [] }; lektionen.push(L); teil = null; continue; }
+    if (!L) { mod.intro += (mod.intro ? ' ' : '') + z; continue; }
+    if (/^@[a-z]$/.test(z)) { teil = z[1]; if (!TEILE[teil] && !'tq'.includes(teil)) fehler.push(`${ort}: Abschnitt ${z}`); continue; }
+    if (!teil) { L.intro += (L.intro ? ' ' : '') + z; continue; }
+    if (teil === 't') { const p = z.split('|'); if (p.length !== 5) { fehler.push(`${ort}: Begriff braucht 5 Felder`); continue; } const b = { id: slug(p[0]), fach: p[0], de: p[1], lat: p[2], def: p[3], klinik: p[4], l: L.id, m: mod.id }; if (begriffe.some((x) => x.id === b.id)) fehler.push(`${ort}: Begriff doppelt: ${p[0]}`); begriffe.push(b); L.begriffe.push(b); continue; }
+    if (teil === 'q') {
+      let m;
+      if ((m = z.match(/^([+-]) (.*)$/))) { const [t, e] = zwei(m[2], ort); frage.a.push({ t, r: m[1] === '+', e }); continue; }
+      if (!(m = z.match(/^([?LRXO]) ([1-5]) (.*)$/))) { fehler.push(`${ort}: Frage nicht lesbar`); continue; }
+      frage = { id: `${L.id}-${L.fragen.length + 1}`, m: mod.id, l: L.id, st: +m[2] };
+      const p = m[3].split(' :: ').map((x) => x.trim());
+      if (m[1] === '?') Object.assign(frage, { art: 'mc', q: m[3], a: [], e: '' });
+      if (m[1] === 'L') { const l = p[0].match(/\[\[(.+?)\]\]/); if (!l || p.length !== 2) fehler.push(`${ort}: Lücke/Erklärung fehlt`); else Object.assign(frage, { art: 'luecke', q: p[0].replace(/\[\[.+?\]\]/, '____'), loesung: l[1].split('/').map((x) => x.trim()), e: p[1] }); }
+      if (m[1] === 'R') { if (p.length !== 3) fehler.push(`${ort}: Reihenfolge braucht 3 Teile`); else Object.assign(frage, { art: 'reihe', q: p[0], reihe: p[1].split(' > ').map((x) => x.trim()), e: p[2] }); }
+      if (m[1] === 'X') { if (p.length !== 3) fehler.push(`${ort}: Fehlersuche braucht 3 Teile`); else Object.assign(frage, { art: 'fehler', wahr: false, q: p[0], korrekt: p[1], e: p[2] }); }
+      if (m[1] === 'O') Object.assign(frage, { art: 'fehler', wahr: true, q: p[0], e: p[1] ?? '' });
+      L.fragen.push(frage); continue;
+    }
+    let st = 0, t = z; const m = t.match(/^([2-5])\|(.*)$/); if (m) { st = +m[1]; t = m[2]; }
+    const art = t.startsWith('- ') ? 'li' : t.startsWith('! ') ? 'warn' : t.startsWith('N ') ? 'norm' : 'p';
+    (L.teile[TEILE[teil]] ??= []).push({ st, art, t: art === 'p' ? t : t.slice(2) });
+  }
+}
+const ids = new Set(lektionen.map((l) => l.id)), bilder = new Set(fs.readdirSync('public/bilder').map((f) => f.replace('.webp', '')));
+const schemata = new Set([...fs.readFileSync('src/schemata.tsx', 'utf8').matchAll(/^  (\w+): \{ titel/gm)].map((m) => m[1]));
+const pruefeBild = (b, o) => { if (b.startsWith('schema:') ? !schemata.has(b.slice(7)) : !bilder.has(b)) fehler.push(`${o}: Bild ${b} fehlt`); };
+module.forEach((m) => { pruefeBild(m.bild, m.id); m.vor.forEach((v) => module.some((x) => x.id === v) || fehler.push(`${m.id}: Voraussetzung ${v}`)); });
+for (const l of lektionen) {
+  pruefeBild(l.bild, l.id); l.vor.forEach((v) => ids.has(v) || fehler.push(`${l.id}: Voraussetzung ${v} unbekannt`));
+  for (const t of ['aufbau', 'klinik', 'rettung', 'fazit']) if (!l.teile[t] && !(t === 'aufbau' && l.teile.funktion)) fehler.push(`${l.id}: Abschnitt ${t} fehlt`);
+  if (l.fragen.length < 4) fehler.push(`${l.id}: nur ${l.fragen.length} Fragen`); if (l.begriffe.length < 2) fehler.push(`${l.id}: zu wenige Begriffe`);
+  for (const f of l.fragen) if (f.art === 'mc' && (f.a.length !== 4 || f.a.filter((a) => a.r).length !== 1 || f.a.some((a) => !a.e))) fehler.push(`${f.id}: MC unvollständig`);
+}
+// Verwandte Begriffe: gegenseitige Erwähnung, danach gleiche Lektion
+for (const b of begriffe) { const text = `${b.def} ${b.klinik} ${b.de}`.toLowerCase(); const nenn = begriffe.filter((x) => x !== b && x.fach.length > 3 && (text.includes(x.fach.toLowerCase()) || `${x.def} ${x.klinik}`.toLowerCase().includes(b.fach.toLowerCase()) && b.fach.length > 3)); b.verw = [...new Set([...nenn, ...begriffe.filter((x) => x !== b && x.l === b.l)].map((x) => x.id))].slice(0, 6); }
+if (fehler.length) { console.error(fehler.join('\n')); process.exit(1); }
+for (const m of module) { m.lektionen = lektionen.filter((l) => l.m === m.id).map(({ id, m, titel, st, min, bild, modell, intro, fragen }) => ({ id, m, titel, st, min, bild, modell, intro, nf: fragen.length })); m.nf = m.lektionen.reduce((a, l) => a + l.nf, 0); }
+fs.mkdirSync('public/daten/module', { recursive: true });
+fs.writeFileSync('public/daten/index.json', JSON.stringify({ stand: STAND, quellen, module }));
+for (const m of module) fs.writeFileSync(`public/daten/module/${m.id}.json`, JSON.stringify(lektionen.filter((l) => l.m === m.id)));
+fs.writeFileSync('public/daten/lexikon.json', JSON.stringify(begriffe));
+console.log(`${module.length} Module, ${lektionen.length} Lektionen, ${lektionen.reduce((a, l) => a + l.fragen.length, 0)} Aufgaben, ${begriffe.length} Lexikonbegriffe`);

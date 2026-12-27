@@ -1,0 +1,138 @@
+# blut | Blut und Blutgerinnung | Sanguis et haemostasis | gefaesse | Organsysteme | zelle | physio,herold,histo,polytrauma,nfs
+Blut transportiert, verteidigt und dichtet sich selbst ab.
+
+## zusammensetzung | Zusammensetzung und Aufgaben des Blutes | 1 | 11 | gefaesse | gefaesse | zelle.gewebe
+Gut die Hälfte des Blutes ist Flüssigkeit, der Rest sind Zellen.
+@a
+- **Blutplasma** (etwa 55 %): Wasser, Elektrolyte, Albumin, Globuline, Gerinnungsfaktoren
+- **Erythrozyten**: Sauerstofftransport
+- **Leukozyten**: Abwehr
+- **Thrombozyten**: Blutstillung
+N Blutvolumen etwa 70 ml/kg beim Erwachsenen (7–8 % des Körpergewichts), beim Neugeborenen etwa 80–90 ml/kg. Hämatokrit Frauen etwa 37–45 %, Männer etwa 40–50 % (laborabhängig).
+@l
+Blutzellen entstehen im roten Knochenmark (_Medulla ossium rubra_), beim Erwachsenen vor allem in Becken, Brustbein, Wirbeln und Rippen.
+@f
+- Transport von O₂, CO₂, Nährstoffen, Hormonen und Wärme
+- Abwehr
+- Pufferung des pH-Werts
+- Blutstillung
+4|Albumin trägt den größten Teil des kolloidosmotischen Drucks (etwa 25 mmHg). Fällt es ab (Leberzirrhose, nephrotisches Syndrom), entstehen Ödeme.
+@z
+Die Niere bildet bei Hypoxie **Erythropoetin** und regt damit die Bildung roter Blutkörperchen an. Die Milz baut alte Erythrozyten nach etwa 120 Tagen ab.
+@k
+- **Anämie**: Hämoglobin nach WHO unter 12 g/dl (nicht schwangere Frauen) bzw. 13 g/dl (Männer)
+- **Leukämie**: unkontrollierte Vermehrung weißer Blutzellen
+- **Thrombozytopenie**: Blutungsneigung, Petechien
+@c
+Bei akuter Blutung ist der Hb-Wert anfangs **normal**, weil Zellen und Plasma gemeinsam verloren gehen. Er fällt erst durch Verdünnung.
+@r
+Schock wird klinisch erkannt, nicht am Hb-Wert: Tachykardie, kalte Peripherie, verlängerte Rekapillarisierungszeit, Unruhe.
+@s
+- 55 % Plasma, 45 % Zellen (gerundet).
+- Bildung im roten Knochenmark.
+- Normaler Hb schließt eine frische Blutung nicht aus.
+@t
+Erythrozyt|rotes Blutkörperchen|Erythrocytus|Kernlose Zelle mit Hämoglobin, Lebensdauer etwa 120 Tage.|Mangel oder Funktionsstörung führt zur Anämie.
+Hämatokrit|Zellanteil des Blutes||Volumenanteil der Blutzellen, vor allem der Erythrozyten.|Erhöht bei Austrocknung.
+Anämie|Blutarmut|Anaemia|Verminderte Hämoglobinkonzentration.|Blässe, Belastungsdyspnoe, Tachykardie.
+Albumin|häufigstes Plasmaeiweiß|Albuminum|In der Leber gebildetes Transport- und Druckprotein.|Mangel führt zu Ödemen und Aszites.
+@q
+? 1 Welche Zellen transportieren Sauerstoff?
++ Erythrozyten :: Ihr Hämoglobin bindet Sauerstoff.
+- Leukozyten :: Sie dienen der Abwehr.
+- Thrombozyten :: Sie dienen der Blutstillung.
+- Osteozyten :: Das sind Knochenzellen.
+? 3 Warum ist der Hb-Wert direkt nach starker Blutung oft normal?
++ Zellen und Plasma gehen im gleichen Verhältnis verloren :: Erst einströmende Flüssigkeit verdünnt das Blut.
+- Das Knochenmark ersetzt die Zellen in Minuten :: Die Nachbildung dauert Tage.
+- Die Milz bildet sofort neues Hämoglobin :: Sie speichert und baut ab, bildet beim Erwachsenen normalerweise kein Blut.
+- Das Messgerät misst nur Plasma :: Gemessen wird das Hämoglobin im Vollblut.
+L 1 Rote Blutkörperchen heißen fachsprachlich [[Erythrozyten]]. :: Griechisch erythros = rot.
+X 2 Ein 70 kg schwerer Erwachsener hat etwa 2 Liter Blut. :: Es sind etwa 5 Liter. :: 70 kg × 70 ml/kg = 4,9 l.
+
+## gerinnung | Blutstillung und Gerinnung | 3 | 13 | schema:gerinnung | - | blut.zusammensetzung
+In Sekunden entsteht ein Pfropf, in Minuten ein stabiles Netz.
+@a
+- **Primäre Hämostase**: Gefäß zieht sich zusammen, Thrombozyten haften und verklumpen
+- **Sekundäre Hämostase**: Gerinnungskaskade bildet Fibrin
+- **Fibrinolyse**: Plasmin löst das Gerinnsel wieder auf
+@l
+Die Leber bildet fast alle Gerinnungsfaktoren. Die Faktoren II, VII, IX und X sowie Protein C und S benötigen **Vitamin K**.
+@f
+Verletztes Gewebe setzt _Tissue Factor_ frei. Mit Faktor VIIa startet die Kaskade. Am Ende spaltet **Thrombin** Fibrinogen zu **Fibrin**, Faktor XIII vernetzt es. Calcium wird an mehreren Stellen gebraucht.
+4|Zellbasiertes Modell: Initiation an der Tissue-Factor-tragenden Zelle, Amplifikation auf dem Thrombozyten, Propagation mit großem Thrombinschub. Quick/INR prüft vor allem den extrinsischen Weg (VII), aPTT den intrinsischen (VIII, IX, XI, XII).
+@z
+Gerinnung braucht Wärme, neutralen pH und Calcium.
+@k
+- **Hämophilie A** (Faktor VIII) und **B** (Faktor IX), X-chromosomal rezessiv
+- **Von-Willebrand-Syndrom**: häufigste angeborene Blutungsneigung
+- **Thrombose**: Virchow-Trias aus Gefäßwandschaden, verlangsamtem Blutfluss, erhöhter Gerinnbarkeit
+- **Disseminierte intravasale Gerinnung (DIC)**: gleichzeitig Thromben und Blutung
+@c
+Medikamente: ASS hemmt Thrombozyten (COX-1). Heparin verstärkt Antithrombin. Vitamin-K-Antagonisten hemmen die Faktorbildung. DOAK hemmen Faktor Xa oder Thrombin direkt.
+@r
+**Letale Trias** beim Trauma: Hypothermie, Azidose, Koagulopathie; Hypokalzämie verschärft sie. Deshalb Blutung stoppen, Wärme erhalten, Tranexamsäure früh erwägen (Erhalt nach Freigabe). Immer nach Blutverdünnern fragen.
+@s
+- Erst Thrombozytenpfropf, dann Fibrinnetz.
+- Vitamin K: Faktoren II, VII, IX, X.
+- Wärmeerhalt ist Gerinnungstherapie.
+@t
+Thrombozyt|Blutplättchen|Thrombocytus|Kernloses Zellfragment, Träger der primären Blutstillung.|Normbereich etwa 150–400 G/l.
+Fibrin|Gerinnungsfaserstoff|Fibrinum|Vernetztes Protein, das den Thrombus stabilisiert.|Abbauprodukte sind D-Dimere.
+Thrombose|Gefäßverschluss durch Gerinnsel|Thrombosis|Bildung eines Gerinnsels in einem Gefäß.|Tiefe Beinvenenthrombose kann Lungenembolie auslösen.
+Hämophilie|Bluterkrankheit|Haemophilia|Angeborener Mangel an Faktor VIII oder IX.|Gelenkeinblutungen.
+@q
+R 3 Ordne die Blutstillung :: Gefäßverletzung > Vasokonstriktion > Thrombozytenadhäsion > Thrombozytenaggregation > Thrombinbildung > Fibrinnetz > Fibrinolyse :: Primäre und sekundäre Hämostase überlappen in Wirklichkeit.
+? 3 Welche drei Faktoren bilden die letale Trias beim Trauma?
++ Hypothermie, Azidose, Koagulopathie :: Sie verstärken sich gegenseitig.
+- Hypertonie, Bradykardie, Atemstörung :: Das ist die Cushing-Trias bei Hirndruck.
+- Hypotonie, gestaute Halsvenen, leise Herztöne :: Das ist die Beck-Trias.
+- Stase, Endothelschaden, Hyperkoagulabilität :: Das ist die Virchow-Trias.
+? 4 Welche Faktoren sind Vitamin-K-abhängig?
++ II, VII, IX, X :: Auch Protein C und S gehören dazu.
+- I, V, VIII, XIII :: Sie werden ohne Vitamin K gebildet.
+- Nur VIII und IX :: VIII ist nicht Vitamin-K-abhängig.
+- XI und XII :: Sie sind nicht Vitamin-K-abhängig.
+X 3 Acetylsalicylsäure hemmt die Bildung der Gerinnungsfaktoren in der Leber. :: ASS hemmt die Thrombozytenaggregation über COX-1. :: Die Faktorbildung hemmen Vitamin-K-Antagonisten.
+
+## blutgruppen | Blutgruppen und Transfusion | 3 | 10 | gefaesse | - | blut.zusammensetzung
+Falsches Blut kann töten. Das Prinzip dahinter ist einfach.
+@a
+AB0-Merkmale sind Zuckerstrukturen auf Erythrozyten. Das Plasma enthält Antikörper gegen die fehlenden Merkmale.
+- Gruppe **A**: Antigen A, Antikörper Anti-B
+- Gruppe **B**: Antigen B, Antikörper Anti-A
+- Gruppe **AB**: beide Antigene, keine Antikörper
+- Gruppe **0**: kein Antigen, Anti-A und Anti-B
+**Rhesus D** ist vorhanden (positiv) oder fehlt (negativ).
+@f
+AB0-Antikörper (überwiegend IgM) entstehen ohne Transfusion im ersten Lebensjahr. Rhesus-Antikörper (IgG) entstehen erst nach Kontakt mit Rh-positivem Blut.
+@z
+IgG ist plazentagängig: Anti-D einer rh-negativen Mutter kann das Kind schädigen (Morbus haemolyticus neonatorum).
+@k
+**Hämolytische Transfusionsreaktion**: Fieber, Schüttelfrost, Rückenschmerz, dunkler Urin, Schock.
+@c
+Erythrozytenkonzentrat der Gruppe 0 Rh-negativ gilt als universell für den Notfall. Universalplasma ist AB. Vor jeder Transfusion ist der Bedside-Test Pflicht der transfundierenden Ärztin oder des Arztes.
+4|Die Anti-D-Prophylaxe erhalten rh-negative Schwangere in der 28.–30. Woche und nach Geburt eines Rh-positiven Kindes.
+@r
+Einige Rettungsmittel führen Blutprodukte mit. Bei Verdacht auf Transfusionsreaktion: Transfusion sofort stoppen, Zugang belassen, Beutel aufheben, Notarzt.
+@s
+- Antikörper richten sich gegen das Antigen, das fehlt.
+- 0 negativ ist Notfallblut, AB Universalplasma.
+- Rhesus-Antikörper entstehen erst nach Kontakt.
+@t
+Agglutination|Verklumpung|Agglutinatio|Verklumpung von Zellen durch Antikörper.|Grundlage der Blutgruppenbestimmung.
+Hämolyse|Auflösung roter Blutkörperchen|Haemolysis|Zerstörung von Erythrozyten mit Freisetzung von Hämoglobin.|Ikterus, dunkler Urin, Hyperkaliämie.
+Rhesusfaktor|Merkmal D auf Erythrozyten||Blutgruppenmerkmal, etwa 85 % der Menschen in Mitteleuropa sind positiv.|Wichtig in der Schwangerschaft.
+@q
+? 3 Welche Antikörper hat ein Mensch der Blutgruppe A?
++ Anti-B :: Antikörper richten sich gegen das fehlende Antigen.
+- Anti-A :: Das würde die eigenen Zellen zerstören.
+- Anti-A und Anti-B :: Das trifft auf Gruppe 0 zu.
+- Keine :: Das trifft auf Gruppe AB zu.
+? 3 Welches Erythrozytenkonzentrat ist im Notfall ohne bekannte Blutgruppe geeignet?
++ 0 Rh-negativ :: Es trägt weder A, B noch D.
+- AB Rh-positiv :: Es trägt alle Antigene und passt nur zu wenigen.
+- A Rh-negativ :: Empfänger mit Anti-A würden reagieren.
+- B Rh-positiv :: Empfänger mit Anti-B würden reagieren.
+L 3 Menschen der Blutgruppe [[AB]] besitzen keine AB0-Antikörper. :: Sie tragen beide Antigene.
+X 4 Rhesus-Antikörper sind wie AB0-Antikörper von Geburt an vorhanden. :: Sie entstehen erst nach Kontakt mit Rh-positivem Blut. :: Deshalb ist meist erst die zweite Schwangerschaft gefährdet.

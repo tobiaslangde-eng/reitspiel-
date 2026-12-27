@@ -1,0 +1,185 @@
+# notfall | Notfallmedizin und medizinische Grundlagen | Medicina emergentiae | schema:abcde | Klinik | orientierung | erc,polytrauma,dgn_se,ssc,anaphylaxie,nfs
+Struktur schlägt Hektik. Dieses Modul bereitet auf den Patientensimulator vor.
+
+## abcde | Systematische Untersuchung: ABCDE und SAMPLER | 2 | 14 | schema:abcde | lung,wall of heart | atmung.atemwege
+Erst suchen, was am schnellsten tötet. Dann behandeln, dann weiter.
+@a
+- **A** Airway: Atemweg frei?
+- **B** Breathing: Atemfrequenz, SpO₂, Atemgeräusch, Atemarbeit
+- **C** Circulation: Blutung, Puls, Rekapillarisierungszeit, Blutdruck, EKG
+- **D** Disability: AVPU/GCS, Pupillen, Blutzucker, Motorik
+- **E** Exposure/Environment: Entkleiden, Verletzungen, Temperatur
+Bei Trauma steht **c** (kritische äußere Blutung) voran: **cABCDE**.
+@f
+**Treat first what kills first**: Ein Problem wird behandelt, bevor man zum nächsten Buchstaben geht. Nach jeder Maßnahme und jeder Verschlechterung beginnt man neu bei A.
+Vorher: Eigenschutz, Ersteindruck, Szene, Anzahl Betroffener, Nachforderung.
+@z
+**SAMPLER**: Symptome, Allergien, Medikamente, Patientenvorgeschichte, Letzte Mahlzeit (und Letzte Ausscheidung, Regel), Ereignis, Risikofaktoren.
+**OPQRST** (Schmerz): Onset (Beginn), Provocation/Palliation, Quality, Radiation/Region, Severity (0–10), Time.
+@c
+N Orientierungswerte Erwachsene in Ruhe: AF 12–20/min, SpO₂ 95–99 % (Raumluft), HF 60–100/min, Rekapillarisierungszeit ≤ 2 s, BZ 70–140 mg/dl je nach Nahrungsaufnahme. Kinder, Hochbetagte, Sportler und chronisch Kranke weichen ab: immer mit dem individuellen Normalwert vergleichen.
+@r
+**„kritisch oder nicht kritisch?“** früh entscheiden und laut aussprechen. Übergabe strukturiert, zum Beispiel nach **SINNHAFT** oder ISBAR.
+@s
+- Reihenfolge nach Lebensgefahr.
+- Behandeln, bevor man weitergeht.
+- Immer wieder neu bei A beginnen.
+@t
+ABCDE-Schema|Untersuchungsreihenfolge||Prioritätenorientierte Untersuchung kritisch Kranker.|Gilt bei Erkrankung und Verletzung.
+SAMPLER|Anamneseschema||Merkhilfe für die Fremd- und Eigenanamnese.|
+Rekapillarisierungszeit|Wiederfüllungszeit der Kapillaren||Zeit, bis das Nagelbett nach Druck wieder rosig ist.|Normal bis 2 Sekunden, kälteabhängig.
+@q
+R 2 Ordne das Schema bei Trauma :: Kritische Blutung > Atemweg > Belüftung > Kreislauf > Neurologie > Entkleiden und Temperatur :: c vor A gilt nur bei lebensbedrohlicher äußerer Blutung.
+? 2 Bei B fällt ein lebensbedrohliches Problem auf. Was tust du?
++ Sofort behandeln, dann weiter mit C :: Treat first what kills first.
+- Erst das Schema bis E abschließen :: Das kostet Zeit und kann tödlich sein.
+- Zuerst die Anamnese erheben :: Sie kommt nach oder parallel zur Lebensrettung.
+- Den Patienten sofort transportieren :: Ohne Behandlung kann er unterwegs versterben.
+? 1 Wofür steht das „M“ in SAMPLER?
++ Medikamente :: Blutverdünner, Insulin und Betablocker sind besonders wichtig.
+- Mobilität :: Das gehört nicht dazu.
+- Mahlzeit :: Sie steckt im „L“ für letzte Mahlzeit.
+- Monitoring :: Es ist eine Maßnahme, keine Frage.
+L 2 Die Blutzuckermessung gehört im ABCDE-Schema zum Buchstaben [[D]]. :: D steht für Disability, also Neurologie.
+
+## reanimation | Reanimation des Erwachsenen | 1 | 13 | herz | wall of heart,sternum,lung | herz.aufbau
+Früh drücken, früh schocken, wenig Pausen.
+@a
+Überlebenskette: Erkennen und Notruf **112** → sofortige Herzdruckmassage → frühe Defibrillation → erweiterte Maßnahmen und Nachsorge.
+@l
+Druckpunkt: Mitte des Brustkorbs, untere Hälfte des Brustbeins.
+@f
+- Drucktiefe **5–6 cm** (Erwachsene)
+- Frequenz **100–120/min**
+- Vollständige Entlastung nach jeder Kompression
+- Verhältnis **30 : 2**
+- Helferwechsel alle 2 Minuten
+- Pausen unter 10 Sekunden
+Die Kompression erzeugt höchstens etwa ein Viertel bis ein Drittel des normalen Herzzeitvolumens. Jede Pause lässt den Koronardruck zusammenbrechen.
+@z
+Gasping (Schnappatmung) ist in den ersten Minuten häufig und **keine** normale Atmung.
+@k
+**Schockbar**: Kammerflimmern, pulslose ventrikuläre Tachykardie. **Nicht schockbar**: Asystolie, PEA.
+4|Reversible Ursachen, **4 H**: Hypoxie, Hypovolämie, Hypo-/Hyperkaliämie und metabolische Störungen, Hypo-/Hyperthermie. **HITS**: Herzbeuteltamponade, Intoxikation, Thrombose (koronar oder pulmonal), Spannungspneumothorax.
+@c
+etCO₂ zeigt Qualität der Kompression und einen plötzlichen Anstieg bei Rückkehr des Kreislaufs (ROSC).
+@r
+AED einschalten und Anweisungen folgen. Kinder: 5 Initialbeatmungen, dann 15 : 2 durch professionelle Helfer; Laien ohne Kindertraining dürfen 30 : 2 verwenden. Drucktiefe beim Kind mindestens ein Drittel des Brustkorbs. Beatmung ist bei Kindern und Ertrinken besonders wichtig.
+@s
+- Prüfen, rufen, drücken.
+- 5–6 cm tief, 100–120/min, 30 : 2.
+- Schnappatmung bedeutet Kreislaufstillstand.
+@t
+Kammerflimmern|ungeordnete Kammererregung|Fibrillatio ventriculorum|Chaotische Erregung ohne Auswurf.|Schockbarer Rhythmus.
+Asystolie|elektrischer Stillstand|Asystolia|Keine elektrische Aktivität der Kammern.|Nicht schockbar.
+ROSC|Rückkehr des Kreislaufs||Return of spontaneous circulation: wieder tastbarer Puls.|Danach ABCDE und Ursachenklärung.
+AED|automatisierter externer Defibrillator||Gerät, das schockbare Rhythmen erkennt und Schock empfiehlt.|Auch für Laien.
+@q
+? 1 Welche Drucktiefe gilt beim Erwachsenen?
++ 5–6 cm :: Weniger ist unwirksam, mehr erhöht das Verletzungsrisiko.
+- 2–3 cm :: Das ist zu flach.
+- 8–10 cm :: Das ist zu tief.
+- 1/10 des Brustkorbs :: Das wäre zu flach.
+? 1 Eine Person reagiert nicht und schnappt vereinzelt nach Luft. Was tust du?
++ Notruf und sofort Herzdruckmassage :: Schnappatmung ist keine normale Atmung.
+- Stabile Seitenlage :: Sie gilt nur bei normaler Atmung.
+- Abwarten, sie atmet ja :: So vergehen lebenswichtige Minuten.
+- Wasser geben :: Bewusstlose aspirieren.
+? 3 Welcher Rhythmus ist schockbar?
++ Pulslose ventrikuläre Tachykardie :: Ebenso Kammerflimmern.
+- Asystolie :: Hier gibt es nichts zu ordnen.
+- PEA :: Die elektrische Aktivität ist geordnet, die Pumpe steht.
+- Sinusrhythmus mit Puls :: Hier liegt kein Kreislaufstillstand vor.
+R 1 Ordne die Basismaßnahmen :: Eigenschutz prüfen > Ansprechen und schütteln > Um Hilfe rufen > Atemweg öffnen und Atmung prüfen > Notruf 112 > 30 Kompressionen > 2 Beatmungen :: Ein AED wird eingesetzt, sobald er da ist. Seit ERC 2025 soll der Notruf bei nicht ansprechbarer Person früh erfolgen, auch schon während der Atemkontrolle.
+X 1 Während der Analyse des AED drückt man weiter. :: Während der Analyse darf niemand den Patienten berühren. :: Direkt nach dem Schock wird sofort weitergedrückt.
+
+## bewusstsein | Bewusstseinsstörungen, GCS und Krampfanfall | 2 | 13 | gehirn | nerven | nerven.gehirn,notfall.abcde
+Ein bewusstloser Mensch verliert seine Schutzreflexe.
+@a
+**AVPU**: Alert, Verbal, Pain, Unresponsive.
+**Glasgow Coma Scale** (3–15):
+- Augen: spontan 4, auf Ansprache 3, auf Schmerz/Druck 2, keine 1
+- Verbal: orientiert 5, verwirrt 4, Wörter 3, Laute 2, keine 1
+- Motorik: befolgt Aufforderung 6, gezielte Abwehr 5, ungezielte Abwehr 4, Beugesynergismen 3, Strecksynergismen 2, keine 1
+@f
+Es zählt die **beste** Reaktion, dokumentiert als Einzelwerte, z. B. E3 V4 M6 = 13.
+@z
+Ursachen merken mit **AEIOU-TIPS**: Alkohol, Epilepsie, Insulin (Zucker), Overdose, Urämie; Trauma, Infektion, Psyche, Schlaganfall/Schock.
+@k
+- **Krampfanfall**: tonisch-klonisch, meist unter 2 Minuten, danach Nachschlafphase
+- **Status epilepticus**: Anfall über 5 Minuten oder wiederholt ohne Erholung
+- **Schädel-Hirn-Trauma**: leicht GCS 13–15, mittelschwer 9–12, schwer 3–8
+@c
+GCS unter 9 bedeutet meist fehlende Schutzreflexe. Der Atemweg braucht dann gesicherte Überwachung oder Sicherung, entschieden nach Gesamtbild.
+4|Ziele beim schweren SHT: SpO₂ über 90 % (besser ≥ 94 %), systolischer Blutdruck mindestens 100–110 mmHg je nach Alter, Normokapnie. Hyperventilation nur bei Einklemmungszeichen.
+@r
+- Bewusstlos mit normaler Atmung: stabile Seitenlage, Atmung laufend prüfen
+- Krampfanfall: Umgebung sichern, nicht festhalten, **nichts zwischen die Zähne**, Zeit stoppen
+- Status: Benzodiazepin nach Freigabe (z. B. Midazolam 10 mg i.m. oder nasal bei Erwachsenen über 40 kg nach DGN)
+- Immer Blutzucker messen
+@s
+- GCS reicht von 3 bis 15.
+- Anfall länger als 5 Minuten ist ein Status.
+- Bewusstseinsstörung heißt Blutzucker messen.
+@t
+GCS|Glasgow Coma Scale||Punktwert für Bewusstsein von 3 bis 15.|Schweres SHT: 3–8.
+AVPU|Bewusstseinsschema||Schnelle Einteilung: wach, Ansprache, Schmerz, keine Reaktion.|Für den Erstcheck.
+Status epilepticus|anhaltender Krampfanfall|Status epilepticus|Anfall über 5 Minuten oder Serie ohne Erholung.|Benzodiazepine sind erste Wahl.
+Synkope|kurze Ohnmacht|Syncope|Kurzer Bewusstseinsverlust durch Minderdurchblutung des Gehirns.|Ursachen: vasovagal, kardial, orthostatisch.
+@q
+? 2 Augen öffnen auf Ansprache, verwirrte Antworten, befolgt Aufforderungen. GCS?
++ 13 :: E3 + V4 + M6.
+- 15 :: Dafür müsste alles unauffällig sein.
+- 11 :: Es wurden zwei Punkte zu wenig vergeben.
+- 9 :: Das wäre deutlich schwerer beeinträchtigt.
+? 1 Was ist bei einem Krampfanfall falsch?
++ Einen Gegenstand zwischen die Zähne schieben :: Es drohen Zahnschäden und Atemwegsverlegung.
+- Zeit messen :: Sie entscheidet über das weitere Vorgehen.
+- Gefährliche Gegenstände entfernen :: Das schützt vor Verletzung.
+- Nach dem Anfall in Seitenlage bringen :: Das schützt den Atemweg.
+L 2 Der niedrigste mögliche Wert der Glasgow Coma Scale ist [[3/drei]]. :: Jede Kategorie zählt mindestens einen Punkt.
+X 2 Ein tief bewusstloser Patient hat 0 Punkte auf der GCS. :: Er hat mindestens 3 Punkte. :: Null Punkte sind nicht vorgesehen.
+
+## trauma | Trauma und Blutstillung | 2 | 12 | skelett | skelett | notfall.abcde,skelett.knochen
+Verbluten ist die häufigste vermeidbare Todesursache nach Unfällen.
+@a
+Unfallmechanismus lesen: Sturz aus über 3 m, Verkehrsunfall mit Herausschleudern, Verschüttung, penetrierende Verletzung an Rumpf oder Hals sprechen für schwere Verletzung.
+@f
+Stufen der Blutstillung:
+- Direkter Druck
+- Druckverband, Tamponade tiefer Wunden (Hämostyptikum)
+- **Tourniquet** an Gliedmaßen, proximal der Wunde, Zeit notieren
+- Beckenschlinge bei Verdacht auf Beckenfraktur
+@z
+**Letale Trias**: Hypothermie, Azidose, Koagulopathie. Wärmeerhalt beginnt mit der ersten Minute.
+@k
+Sofort lebensbedrohlich am Thorax: Spannungspneumothorax, offener Pneumothorax, massiver Hämatothorax, Perikardtamponade, instabiler Thorax.
+@c
+„Blood on the floor and four more“: außen, Thorax, Abdomen, Becken/Retroperitoneum, Oberschenkel.
+@r
+- Zeit am Einsatzort kurz halten (Ziel etwa 10 Minuten bei kritischen Patienten)
+- Offene Thoraxwunde: unbeklebt lassen oder belüftetes Pflaster (Chest Seal) verwenden, Verschlechterung beobachten
+- Eingedrungene Gegenstände belassen und fixieren
+- Amputat trocken in sterile Kompresse, in Beutel, diesen in Beutel mit Eiswasser; kein direkter Eiskontakt
+4|Tranexamsäure möglichst früh, in den ersten 3 Stunden nach Trauma. Nach mehr als 3 Stunden überwiegt eher der Schaden (CRASH-2).
+@s
+- Blutung stoppen hat bei c höchste Priorität.
+- Warm halten hilft der Gerinnung.
+- Kritische Traumapatienten schnell in das Traumazentrum.
+@t
+Tourniquet|Abbindesystem||Schlauch- oder Gurtsystem zum Abbinden einer Gliedmaße.|Bei lebensbedrohlicher Blutung, Uhrzeit notieren.
+Polytrauma|Mehrfachverletzung|Polytrauma|Gleichzeitige Verletzungen, von denen eine oder deren Kombination lebensbedrohlich ist.|Traumazentrum.
+Hämostyptikum|blutstillendes Mittel||Verbandstoff, der die Gerinnung fördert.|Für tiefe Wunden an Leiste, Achsel, Hals.
+@q
+? 2 Spritzende Blutung am Oberschenkel, direkter Druck genügt nicht. Nächste Maßnahme?
++ Tourniquet proximal der Wunde :: Die Uhrzeit wird notiert.
+- Tourniquet distal der Wunde :: Es muss rumpfnah liegen.
+- Zuerst Blutdruck messen :: Die Blutstillung hat Vorrang.
+- Wunde mit Wasser spülen :: Das stoppt die Blutung nicht.
+? 1 Ein Messer steckt im Bauch. Was ist richtig?
++ Belassen und fixieren :: Es kann ein Gefäß abdichten.
+- Vorsichtig herausziehen :: Das kann eine schwere Blutung auslösen.
+- Tiefer drücken :: Das verletzt weitere Organe.
+- Abbrechen, damit es nicht stört :: Jede Bewegung schadet.
+L 2 Kälte, Azidose und Gerinnungsstörung bilden die letale [[Trias]]. :: Sie verstärken sich gegenseitig.
+X 2 Ein Amputat wird direkt auf Eis gelegt. :: Es wird trocken und steril verpackt und nur indirekt gekühlt. :: Direkter Kontakt verursacht Erfrierungen.

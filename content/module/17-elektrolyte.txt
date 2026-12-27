@@ -1,0 +1,89 @@
+# elektrolyte | Wasser- und Elektrolythaushalt | Homoeostasis aquae et electrolytorum | schema:membran | Physiologie | niere | physio,patho,herold,ern_hyponatriaemie,nfs
+Wasser folgt Salz. Kleine Verschiebungen verändern Gehirn und Herz.
+
+## wasser | Flüssigkeitsräume und Volumenstatus | 2 | 11 | niere | kidney | zelle.membran,niere.aufbau
+Mehr als die Hälfte des Körpers ist Wasser, verteilt auf getrennte Räume.
+@a
+- **Intrazellulärraum**: etwa zwei Drittel des Körperwassers, Hauptkation Kalium
+- **Extrazellulärraum**: etwa ein Drittel, Hauptkation Natrium; davon etwa drei Viertel im Zwischengewebe und ein Viertel im Plasma
+N Anteil Körperwasser: Männer etwa 60 %, Frauen etwa 50 %, Neugeborene etwa 75 %, im Alter weniger.
+@f
+**Starling-Kräfte** an der Kapillare: Der hydrostatische Druck presst Flüssigkeit hinaus, der kolloidosmotische Druck hält sie zurück. Der Rest wird über die Lymphe abtransportiert.
+4|Neuere Sicht (revidiertes Starling-Prinzip): Die Glykokalyx bestimmt die Filtration, in den meisten Geweben gibt es im Gleichgewicht keine dauerhafte Rückresorption am venösen Ende.
+@z
+Durst, **ADH**, **RAAS** und natriuretische Peptide regeln Wasser und Salz.
+@k
+- **Dehydratation**: Durst, trockene Schleimhäute, stehende Hautfalten, Tachykardie, wenig Urin
+- **Hyperhydratation**: Ödeme, Atemnot
+- Ödemursachen: Rechtsherzschwäche, Albuminmangel, Lymphabflussstörung, Entzündung
+@c
+Hautfalten sind beim alten Menschen unzuverlässig. Säuglinge und Hochbetagte trocknen schnell aus.
+@r
+Volumenmangel erkennen: Rekapillarisierungszeit über 2 Sekunden, kühle Haut, Tachykardie, Orthostase. Balancierte Vollelektrolytlösung in Portionen geben und Wirkung prüfen (Freigabe nötig). Vorsicht bei Herz- und Dialysepatienten.
+@s
+- Zwei Drittel innen, ein Drittel außen.
+- Außen Natrium, innen Kalium.
+- Volumengabe immer mit Verlaufskontrolle.
+@t
+Extrazellulärraum|Raum außerhalb der Zellen||Plasma und Zwischengewebsflüssigkeit.|Natrium bestimmt sein Volumen.
+Ödem|Flüssigkeitseinlagerung|Oedema|Vermehrte Flüssigkeit im Zwischengewebe.|Lagerungsabhängig bei Herzinsuffizienz.
+Dehydratation|Austrocknung|Dehydratatio|Mangel an Körperwasser.|Häufig bei alten Menschen und Säuglingen.
+@q
+? 2 Wo befindet sich der größte Teil des Körperwassers?
++ In den Zellen :: Etwa zwei Drittel.
+- Im Blutplasma :: Es sind nur etwa 5 % des Körpergewichts.
+- Im Zwischengewebe :: Etwa ein Viertel des Körperwassers.
+- Im Liquor :: Etwa 150 ml.
+? 3 Warum entstehen Ödeme bei Albuminmangel?
++ Der kolloidosmotische Druck sinkt :: Wasser wird im Gefäß schlechter gehalten.
+- Der Blutdruck steigt immer stark an :: Er kann normal sein.
+- Die Lymphe fließt schneller :: Das würde Ödeme eher verhindern.
+- Natrium verlässt den Körper :: Es wird oft sogar zurückgehalten.
+L 1 Das wichtigste Kation außerhalb der Zellen ist [[Natrium]]. :: Innerhalb der Zellen ist es Kalium.
+X 3 Stehende Hautfalten beweisen bei alten Menschen eine Austrocknung. :: Sie sind im Alter unzuverlässig, weil die Haut an Spannkraft verliert. :: Schleimhäute, Urin und Kreislauf mitbeurteilen.
+
+## ionen | Natrium, Kalium, Calcium und Magnesium | 3 | 13 | schema:ekg | wall of heart | elektrolyte.wasser,herz.ekg
+Vier Ionen, die über Bewusstsein, Muskelkraft und Herzrhythmus entscheiden.
+@a
+N Referenzbereiche Erwachsene (laborabhängig): Natrium 135–145 mmol/l, Kalium 3,5–5,0 mmol/l, Calcium gesamt 2,2–2,6 mmol/l, Magnesium etwa 0,7–1,0 mmol/l.
+@l
+98 % des Kaliums liegen in den Zellen, 99 % des Calciums im Knochen.
+@f
+- **Natrium**: Osmolalität und Extrazellulärvolumen
+- **Kalium**: Ruhemembranpotenzial
+- **Calcium**: Muskelkontraktion, Gerinnung, Transmitterfreisetzung
+- **Magnesium**: Stabilisierung von Membranen, Cofaktor von ATP
+@z
+Insulin, β₂-Mimetika und Alkalose schieben Kalium in die Zellen, Azidose und Zellzerfall heraus.
+@k
+- **Hyponatriämie**: Übelkeit, Kopfschmerz, Verwirrtheit, Krampfanfall
+- **Hypernatriämie**: Durst, Unruhe, Koma
+- **Hypokaliämie**: Muskelschwäche, Extrasystolen, flache T-Wellen, U-Wellen
+- **Hyperkaliämie**: Schwäche, spitze T-Wellen, breiter QRS, Asystolie
+- **Hypokalzämie**: Krämpfe, Pfötchenstellung, QT-Verlängerung
+- **Hyperkalzämie**: „Steine, Bein, Magenpein“, Polyurie, QT-Verkürzung
+@c
+4|Chronische Hyponatriämie langsam ausgleichen (Grenze meist höchstens 8–10 mmol/l in 24 h), sonst droht ein **osmotisches Demyelinisierungssyndrom**. Bei schweren akuten Symptomen dagegen initial rasch hypertone NaCl-Lösung unter ärztlicher Führung.
+@r
+Hyperkaliämie mit EKG-Veränderung ist lebensbedrohlich. Bausteine der Therapie: **Calcium** schützt das Herz (senkt Kalium nicht), **Insulin mit Glukose** und **β₂-Mimetika** verschieben, **Dialyse** entfernt. Risikogruppen: Niereninsuffizienz, ACE-Hemmer, Spironolacton, Crush, Verbrennung.
+@s
+- Natrium betrifft das Gehirn, Kalium das Herz.
+- Spitze T-Wellen: Hyperkaliämie.
+- Calcium stabilisiert, senkt Kalium aber nicht.
+@t
+Hyperkaliämie|erhöhtes Kalium|Hyperkaliaemia|Serumkalium über 5,0 mmol/l.|Lebensgefährliche Rhythmusstörungen, oft ab etwa 6,5 mmol/l.
+Hyponatriämie|erniedrigtes Natrium|Hyponatriaemia|Serumnatrium unter 135 mmol/l.|Verwirrtheit und Krampfanfälle.
+Tetanie|Krampfneigung|Tetania|Übererregbarkeit der Muskeln, oft durch niedriges ionisiertes Calcium.|Pfötchenstellung.
+@q
+? 3 Welche Maßnahme senkt das Kalium nicht, schützt aber das Herz?
++ Calciumgabe :: Sie stabilisiert das Membranpotenzial des Myokards.
+- Insulin mit Glukose :: Es verschiebt Kalium in die Zelle.
+- Salbutamol :: Es verschiebt Kalium in die Zelle.
+- Dialyse :: Sie entfernt Kalium.
+? 2 Krampfanfall nach exzessivem Trinken von Wasser beim Marathon: Ursache?
++ Hyponatriämie :: Verdünnung führt zu Hirnschwellung.
+- Hypernatriämie :: Sie entsteht eher bei Wassermangel.
+- Hyperkalzämie :: Sie ist hier nicht zu erwarten.
+- Hypermagnesiämie :: Sie entsteht eher bei Nierenversagen oder Überdosierung.
+L 3 Hohe, spitze T-Wellen im EKG sprechen für eine [[Hyperkaliämie]]. :: Bei Hypokaliämie sind T-Wellen flach.
+X 4 Eine chronische Hyponatriämie soll so schnell wie möglich vollständig ausgeglichen werden. :: Sie soll langsam ausgeglichen werden. :: Zu schneller Anstieg kann Myelin im Hirnstamm schädigen.

@@ -1,0 +1,145 @@
+# niere | Niere und Harnsystem | Systema urinarium | niere | Organsysteme | herz | prometheus,physio,herold,kdigo,nfs
+Zwei Filter reinigen das gesamte Blutplasma etwa sechzigmal am Tag.
+
+## aufbau | Aufbau und Lage der Nieren | 1 | 10 | niere | kidney,adrenal,ureter,renal,urinary bladder | orientierung.regionen
+Bohnenförmig, retroperitoneal und außergewöhnlich gut durchblutet.
+@a
+**Nierenrinde** (_Cortex renalis_), **Nierenmark** (_Medulla renalis_) mit Pyramiden, **Nierenbecken** (_Pelvis renalis_). Jede Niere enthält im Mittel etwa eine Million **Nephrone** (große individuelle Spannweite).
+N Länge etwa 10–12 cm, Gewicht etwa 120–200 g beim Erwachsenen.
+@l
+Retroperitoneal zwischen Th12 und L3, rechte Niere wegen der Leber etwas tiefer. Obenauf sitzt die Nebenniere.
+@f
+- Ausscheidung von Harnstoff, Kreatinin, Medikamenten
+- Regulation von Wasser, Elektrolyten, pH und Blutdruck
+- Bildung von **Erythropoetin**, **Renin** und aktivem **Vitamin D**
+@b
+A. renalis direkt aus der Aorta. Beide Nieren erhalten etwa **20 %** des Herzzeitvolumens, rund 1–1,2 l/min.
+@n
+Sympathisch (Th10–L1). Schmerz entsteht durch Dehnung von Kapsel oder Nierenbecken.
+@z
+Sinkt der Blutdruck, sinkt die Urinmenge. Urinausscheidung ist deshalb ein Fenster zur Organdurchblutung.
+@k
+- **Akute Nierenschädigung (AKI)**: prärenal, intrarenal, postrenal
+- Chronische Nierenkrankheit
+- Pyelonephritis
+4|KDIGO-Kriterien (2012) der AKI: Kreatininanstieg ≥ 0,3 mg/dl in 48 h oder auf ≥ 1,5-Faches in 7 Tagen oder Urin < 0,5 ml/kg/h über mindestens 6 h.
+@c
+Nierenlagerklopfschmerz mit Fieber und Schüttelfrost spricht für Pyelonephritis.
+@r
+Dialysepatienten: Shuntarm **nicht** für Blutdruckmessung oder Zugang nutzen. An Hyperkaliämie, Überwässerung und Blutungsneigung denken. Letzte Dialyse erfragen.
+@s
+- Die Niere reguliert, sie filtert nicht nur.
+- Ein Fünftel des Herzzeitvolumens fließt durch sie.
+- Shuntarm schonen.
+@t
+Nephron|Funktionseinheit der Niere|Nephronum|Glomerulus mit zugehörigem Tubulussystem.|Verlust ist nicht ersetzbar.
+Kreatinin|Abbauprodukt des Muskelstoffwechsels||Wird überwiegend filtriert und dient als Nierenwert.|Steigt erst bei deutlichem Funktionsverlust.
+Pyelonephritis|Nierenbeckenentzündung|Pyelonephritis|Bakterielle Entzündung von Nierenbecken und -gewebe.|Kann in Sepsis übergehen.
+@q
+? 1 Welche Aufgabe hat die Niere nicht?
++ Bildung von Insulin :: Das übernimmt das Pankreas.
+- Regulation des Blutdrucks :: Sie wirkt über Volumen und Renin.
+- Bildung von Erythropoetin :: Es regt die Blutbildung an.
+- Ausscheidung von Harnstoff :: Das ist eine Kernaufgabe.
+? 3 Ein Dialysepatient wird schwach, im EKG zeigen sich spitze T-Wellen. Verdacht?
++ Hyperkaliämie :: Die Niere scheidet Kalium nicht ausreichend aus.
+- Hypokaliämie :: Sie zeigt flache T- und U-Wellen.
+- Hypoglykämie :: Sie zeigt keine typischen T-Wellen dieser Art.
+- Lungenembolie :: Sie zeigt eher Tachykardie und Rechtsbelastung.
+L 1 Die Funktionseinheit der Niere heißt [[Nephron]]. :: Jede Niere besitzt im Mittel etwa eine Million.
+X 2 Die Nieren erhalten nur etwa 2 % des Herzzeitvolumens. :: Sie erhalten etwa 20 %. :: Die hohe Durchblutung dient der Filtration.
+
+## nephron | Nephron und Harnbildung | 3 | 14 | schema:nephron | kidney | niere.aufbau,zelle.membran
+Aus 180 Litern Primärharn werden etwa 1,5 Liter Urin.
+@a
+**Glomerulus** mit Bowman-Kapsel → proximaler Tubulus → **Henle-Schleife** → distaler Tubulus → Sammelrohr. Der Filter besteht aus gefenstertem Endothel, Basalmembran und Podozyten.
+@l
+Glomeruli liegen in der Rinde, die Henle-Schleifen reichen in das Mark.
+@f
+- **Filtration** im Glomerulus
+- **Rückresorption**: proximal etwa 65 % von Natrium und Wasser, praktisch die gesamte Glukose
+- **Sekretion**: Säuren, Kalium, Medikamente
+- **Konzentrierung** im Mark durch Gegenstromprinzip
+N GFR junger Erwachsener etwa 90–120 ml/min/1,73 m²; nimmt mit dem Alter ab. Urin etwa 1–2 l/Tag, mindestens 0,5 ml/kg/h.
+4|Die Nierenschwelle für Glukose liegt bei etwa 180 mg/dl (10 mmol/l), individuell verschieden. Darüber ist SGLT2 gesättigt, Glukose zieht Wasser mit: osmotische Diurese. SGLT2-Hemmer nutzen das therapeutisch.
+@b
+Zwei Kapillargebiete hintereinander: Vas afferens → Glomerulus → Vas efferens → peritubuläre Kapillaren.
+@n
+Starker Sympathikusreiz verengt das Vas afferens und senkt die Filtration.
+@z
+**ADH** (Hypophyse) baut Aquaporine ein und spart Wasser. **Aldosteron** (Nebennierenrinde) hält Natrium zurück und scheidet Kalium aus.
+@k
+- Diabetische Nephropathie
+- Glomerulonephritis: Blut und Eiweiß im Urin
+- Diabetes insipidus: ADH fehlt oder wirkt nicht
+@c
+Wirkorte der Diuretika: Schleifendiuretika am dicken aufsteigenden Teil der Henle-Schleife, Thiazide am distalen Tubulus, Spironolacton am Sammelrohr.
+@r
+Hyperglykämie mit großer Urinmenge führt zu Volumenmangel und Elektrolytverlust. Trockene Schleimhäute, stehende Hautfalten und Tachykardie beachten.
+@s
+- Filtern, zurückholen, ausscheiden, konzentrieren.
+- ADH spart Wasser, Aldosteron spart Salz.
+- Über der Nierenschwelle erscheint Glukose im Urin.
+@t
+Glomerulus|Nierenkörperchenknäuel|Glomerulus|Kapillarknäuel, in dem Blut filtriert wird.|Entzündung: Glomerulonephritis.
+GFR|glomeruläre Filtrationsrate||Pro Minute filtrierte Flüssigkeitsmenge.|Grundlage der Stadien chronischer Nierenkrankheit.
+ADH|antidiuretisches Hormon (Vasopressin)||Hormon, das Wasser im Sammelrohr zurückhält.|Mangel: Diabetes insipidus.
+Aldosteron|Salzhormon||Hormon der Nebennierenrinde, hält Natrium, scheidet Kalium aus.|Hemmung durch Spironolacton.
+@q
+R 3 Ordne den Weg durch das Nephron :: Glomerulus > Bowman-Kapsel > Proximaler Tubulus > Henle-Schleife > Distaler Tubulus > Sammelrohr > Nierenbecken :: Dahinter folgen Harnleiter, Blase und Harnröhre.
+? 3 Welche Wirkung hat ADH?
++ Es steigert die Wasserrückresorption im Sammelrohr :: Aquaporine werden eingebaut, der Urin wird konzentriert.
+- Es steigert die Natriumausscheidung direkt :: Das ist nicht die Hauptwirkung.
+- Es senkt den Blutdruck stark :: Es wirkt in hoher Dosis gefäßverengend.
+- Es bildet Glukose :: Das tun Leber und Niere über andere Wege.
+? 4 Warum scheiden Menschen mit starker Hyperglykämie viel Urin aus?
++ Überschüssige Glukose im Tubulus hält Wasser zurück :: Das ist die osmotische Diurese.
+- Die GFR verdoppelt sich dauerhaft :: Das erklärt die Menge nicht.
+- ADH wird vollständig gestoppt :: ADH steigt bei Wassermangel sogar an.
+- Glukose wird aktiv sezerniert :: Sie wird filtriert und nicht vollständig zurückgeholt.
+L 3 Aldosteron hält Natrium zurück und fördert die Ausscheidung von [[Kalium]]. :: Bei Aldosteronmangel droht Hyperkaliämie.
+X 3 Etwa 180 Liter Urin werden täglich ausgeschieden. :: Etwa 180 Liter werden filtriert, nur etwa 1 bis 2 Liter ausgeschieden. :: Rund 99 % werden zurückgewonnen.
+
+## harnwege | Harnwege und Blutdruckregulation | 3 | 11 | niere | ureter,urinary bladder,urethra,kidney | niere.nephron
+Vom Nierenbecken zur Harnröhre, und zurück zum Blutdruck.
+@a
+Harnleiter (_Ureter_, etwa 25–30 cm), Harnblase (_Vesica urinaria_), Harnröhre (_Urethra_): bei Frauen etwa 3–5 cm, bei Männern etwa 20 cm. Schleimhaut: Urothel.
+@l
+Drei Engstellen des Ureters: Abgang aus dem Nierenbecken, Kreuzung der Beckengefäße, Eintritt in die Blasenwand.
+@f
+Miktion: Der M. detrusor kontrahiert (Parasympathikus S2–S4), die Schließmuskeln erschlaffen. Harndrang ab etwa 150–300 ml.
+**RAAS**: Druckabfall → **Renin** → Angiotensin I → **ACE** → **Angiotensin II** → Gefäßverengung und **Aldosteron** → Blutdruck steigt.
+@b
+Aa. vesicales aus der A. iliaca interna.
+@n
+Sympathikus (Th10–L2) speichert, Parasympathikus (S2–S4) entleert, N. pudendus schließt willkürlich.
+@z
+ACE-Hemmer und Sartane greifen in das RAAS ein. ACE-Hemmer verursachen durch Bradykinin manchmal Husten oder ein Angioödem.
+4|ANP und BNP wirken entgegengesetzt: Vorhof- und Kammerdehnung fördert Natriumausscheidung und Gefäßerweiterung. NT-proBNP dient als Marker der Herzinsuffizienz.
+@k
+- **Nephrolithiasis / Urolithiasis**: Kolik
+- Zystitis
+- Harnverhalt
+- Urosepsis
+@c
+Nierenkolik: wellenförmiger Flankenschmerz mit Ausstrahlung in Leiste oder Genitale, Unruhe, Übelkeit, oft Blut im Urin. Fieber mit Stau ist ein urologischer Notfall.
+@r
+Bei Menschen über etwa 50 Jahren mit erstem „Kolikschmerz“ immer an ein **Bauchaortenaneurysma** denken. Analgesie nach Freigabe.
+@s
+- Drei Engen, an denen Steine hängen bleiben.
+- RAAS hebt den Blutdruck.
+- Flankenschmerz im Alter: Aorta ausschließen.
+@t
+Renin|Blutdruckenzym||Enzym der Niere, startet das RAAS.|Vermehrt bei Nierenarterienstenose.
+Miktion|Wasserlassen|Mictio|Entleerung der Harnblase.|Schmerzhaft (Dysurie) bei Zystitis.
+Urolithiasis|Harnsteinleiden|Urolithiasis|Steinbildung in den ableitenden Harnwegen.|Kolikschmerz.
+Hämaturie|Blut im Urin|Haematuria|Sichtbare oder mikroskopische Blutbeimengung im Urin.|Abklärung immer nötig.
+@q
+R 4 Ordne das Renin-Angiotensin-Aldosteron-System :: Blutdruckabfall in der Niere > Reninfreisetzung > Bildung von Angiotensin I > Umwandlung durch ACE > Angiotensin II > Aldosteronausschüttung > Rückhalt von Natrium und Wasser :: Der Blutdruck steigt, die Reninausschüttung sinkt wieder.
+? 3 72-Jähriger, erstmals starker Flankenschmerz links, blass, RR 95/60. Woran musst du denken?
++ Rupturiertes Bauchaortenaneurysma :: Alter, Erstereignis und Kreislaufzeichen sind Warnsignale.
+- Nur an eine Nierenkolik :: Sie ist möglich, erklärt aber die Kreislaufinstabilität nicht.
+- Muskelkater :: Er erklärt weder Blässe noch Hypotonie.
+- Reizblase :: Sie macht keinen starken Flankenschmerz.
+L 4 ACE wandelt Angiotensin I in Angiotensin [[II/2]] um. :: Angiotensin II verengt Gefäße.
+X 2 Die Blasenentleerung wird durch den Sympathikus ausgelöst. :: Sie wird durch den Parasympathikus ausgelöst. :: Er aktiviert den M. detrusor vesicae.

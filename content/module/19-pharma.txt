@@ -1,0 +1,132 @@
+# pharma | Grundlagen der Pharmakologie | Pharmacologia | schema:pharma | Klinik | zelle,leber | pharma,erc,anaphylaxie,nfs
+Was der Körper mit dem Medikament macht, und was das Medikament mit dem Körper macht.
+
+## kinetik | Pharmakokinetik | 3 | 12 | schema:pharma | liver,kidney | leber.leber,niere.aufbau
+Aufnahme, Verteilung, Abbau und Ausscheidung bestimmen, ob ein Wirkstoff ankommt.
+@a
+**LADME**: Freisetzung (_Liberation_), Aufnahme (_Absorption_), Verteilung (_Distribution_), Verstoffwechselung (_Metabolismus_), Ausscheidung (_Exkretion_).
+@f
+- **Bioverfügbarkeit**: Anteil, der unverändert im Kreislauf ankommt; i.v. gleich 100 %
+- **Halbwertszeit**: Zeit bis zur Halbierung der Plasmakonzentration. Nach etwa 4–5 Halbwertszeiten ist der Stoff weitgehend eliminiert
+- **Therapeutische Breite**: Abstand zwischen wirksamer und giftiger Dosis
+- Wege und ungefährer Wirkeintritt: i.v. und i.o. unter einer Minute, inhalativ Minuten, nasal und i.m. etwa 5–15 Minuten, oral 30–60 Minuten
+4|Verteilungsvolumen = Dosis / Plasmakonzentration. Fettlösliche Stoffe haben ein großes Verteilungsvolumen. Kinetik 1. Ordnung: konstanter Anteil pro Zeit; 0. Ordnung: konstante Menge (Alkohol, etwa 0,1–0,2 ‰ pro Stunde).
+@z
+Leber (CYP-Enzyme) und Niere entscheiden über die Dosis. Im Alter und bei Organschwäche wirken viele Mittel stärker und länger.
+@k
+- Paracetamolvergiftung: anfangs beschwerdearm, Leberschaden nach 1–3 Tagen
+- Digitalisvergiftung bei Niereninsuffizienz
+@c
+Im Schock ist die Durchblutung von Haut und Muskel vermindert. Subkutane und intramuskuläre Mittel werden langsam und unberechenbar aufgenommen.
+@r
+**6-R-Regel**: richtiger Patient, richtiges Medikament, richtige Dosis, richtige Applikation, richtiger Zeitpunkt, richtige Dokumentation. Vor jeder Gabe Allergien und Kontraindikationen erfragen, im Team laut wiederholen.
+@s
+- i.v. umgeht den First-Pass-Effekt.
+- Nach 4–5 Halbwertszeiten ist ein Stoff fast weg.
+- 6-R-Regel bei jeder Gabe.
+@t
+Halbwertszeit|Zeit bis zur Hälfte||Zeit, in der die Plasmakonzentration auf die Hälfte sinkt.|Naloxon wirkt kürzer als viele Opioide.
+Bioverfügbarkeit|verfügbarer Anteil||Anteil der Dosis, der den Kreislauf unverändert erreicht.|Oral oft durch First-Pass vermindert.
+Therapeutische Breite|Sicherheitsabstand||Abstand zwischen wirksamer und toxischer Konzentration.|Gering bei Digoxin und Lithium.
+@q
+? 3 Ein Stoff hat 4 Stunden Halbwertszeit. Wie viel ist nach 12 Stunden noch vorhanden?
++ 12,5 % :: Drei Halbwertszeiten: 50, 25, 12,5 %.
+- 25 % :: Das gilt nach 8 Stunden.
+- 33 % :: Der Abbau verläuft nicht linear.
+- 0 % :: Ein Rest bleibt messbar.
+? 2 Bei welcher Gabe beträgt die Bioverfügbarkeit 100 %?
++ Intravenös :: Der Wirkstoff gelangt direkt in den Kreislauf.
+- Oral :: Verluste durch Aufnahme und First-Pass-Effekt.
+- Rektal :: Aufnahme ist unvollständig und schwankt.
+- Subkutan :: Die Aufnahme ist meist hoch, aber nicht definitionsgemäß 100 %.
+R 3 Ordne LADME :: Freisetzung > Aufnahme > Verteilung > Verstoffwechselung > Ausscheidung :: Die Vorgänge laufen teilweise gleichzeitig.
+X 3 Im Schock ist die subkutane Gabe besonders zuverlässig. :: Sie ist unzuverlässig, weil die Haut schlecht durchblutet ist. :: Bevorzugt wird i.v. oder i.o.
+
+## dynamik | Pharmakodynamik und Rezeptoren | 3 | 12 | schema:pharma | - | pharma.kinetik,nerven.vegetativ
+Medikamente passen wie Schlüssel in körpereigene Schlösser.
+@a
+Angriffspunkte: **Rezeptoren**, **Ionenkanäle**, **Enzyme**, **Transporter**.
+@f
+- **Agonist**: aktiviert den Rezeptor (Salbutamol an β₂)
+- **Antagonist**: blockiert ihn (Naloxon am Opioidrezeptor)
+- **Partieller Agonist**: aktiviert nur teilweise (Buprenorphin)
+- **Kompetitiv**: durch mehr Agonist überwindbar; **nichtkompetitiv**: nicht überwindbar
+4|Potenz (EC₅₀) beschreibt die nötige Dosis, Wirksamkeit (Emax) den maximalen Effekt. Ein kompetitiver Antagonist verschiebt die Kurve nach rechts, ein nichtkompetitiver senkt das Maximum.
+@z
+Vegetative Rezeptoren erklären viele Notfallmedikamente: α₁ verengt Gefäße, β₁ treibt das Herz, β₂ erweitert Bronchien, M₂ bremst das Herz.
+@k
+**Toxidrome**: Muster bei Vergiftungen
+- Opioid: Koma, Atemdepression, Miosis
+- Cholinerg: Speichel, Schwitzen, Bradykardie, Miosis
+- Anticholinerg: trockene, rote, heiße Haut, weite Pupillen, Verwirrtheit
+- Sympathomimetisch: Unruhe, Tachykardie, Hypertonie, weite Pupillen, Schwitzen
+@c
+Betablocker können bei Asthma Bronchospasmus auslösen und Warnzeichen der Hypoglykämie verdecken.
+@r
+Naloxon hebt die Opioidwirkung auf, wirkt aber oft kürzer als das Opioid: Atemdepression kann zurückkehren. Zuerst beatmen, dann vorsichtig antagonisieren, danach überwachen.
+@s
+- Agonist aktiviert, Antagonist blockiert.
+- Toxidrome liefern schnelle Hinweise.
+- Naloxon braucht Nachbeobachtung.
+@t
+Agonist|Aktivator||Stoff, der einen Rezeptor bindet und aktiviert.|Salbutamol ist ein β₂-Agonist.
+Antagonist|Blocker||Stoff, der einen Rezeptor besetzt, ohne ihn zu aktivieren.|Naloxon antagonisiert Opioide.
+Toxidrom|Vergiftungsmuster|Toxidromus|Typische Kombination von Symptomen bei einer Giftgruppe.|Hilft bei unklarer Intoxikation.
+@q
+? 3 Trockene, heiße, rote Haut, weite Pupillen, Verwirrtheit: Welches Toxidrom?
++ Anticholinerg :: Typisch zum Beispiel bei Tollkirsche.
+- Cholinerg :: Die Haut wäre feucht, Pupillen eng.
+- Opioid :: Pupillen wären eng, der Patient ruhig.
+- Sympathomimetisch :: Ähnlich, aber der Patient schwitzt.
+? 3 Warum muss man nach Naloxon weiter überwachen?
++ Die Wirkung lässt oft früher nach als die des Opioids :: Es droht erneute Atemdepression.
+- Naloxon verursacht Hyperglykämie :: Das ist nicht typisch.
+- Naloxon wirkt erst nach Stunden :: I.v. wirkt es in wenigen Minuten.
+- Naloxon ist selbst ein starkes Opioid :: Es ist ein Antagonist.
+L 3 Ein Stoff, der einen Rezeptor blockiert, heißt [[Antagonist]]. :: Der aktivierende Gegenspieler ist der Agonist.
+X 2 β₁-Rezeptoren sitzen vor allem an den Bronchien. :: β₁-Rezeptoren sitzen vor allem am Herzen, β₂ an den Bronchien. :: Merkhilfe: ein Herz, zwei Lungen.
+
+## notfallmedikamente | Wichtige Notfallmedikamente verstehen | 4 | 14 | schema:pharma | - | pharma.dynamik
+Nicht auswendig dosieren, sondern Wirkung und Gefahr begreifen.
+@a
+- **Adrenalin**: α und β, bei Kreislaufstillstand und Anaphylaxie
+- **Atropin**: blockiert M₂, bei symptomatischer Bradykardie
+- **Amiodaron**: hemmt mehrere Kanäle, bei therapierefraktärem Kammerflimmern
+- **Salbutamol**, **Ipratropium**: erweitern Bronchien
+- **Acetylsalicylsäure**, **Heparin**: gegen Thrombusbildung
+- **Glyceroltrinitrat**: senkt Vorlast
+- **Midazolam**, **Lorazepam**: beenden Krampfanfälle
+- **Esketamin**, **Morphin**, **Fentanyl**: Analgesie
+@f
+Adrenalin bei Reanimation: α-Wirkung erhöht den Druck in der Aorta und damit die Koronardurchblutung.
+@z
+Viele Mittel wirken auf mehrere Systeme. Nitrat senkt den Blutdruck, Benzodiazepine dämpfen die Atmung, Salbutamol beschleunigt das Herz.
+@k
+- **Status epilepticus**: Benzodiazepin nach 5 Minuten Anfallsdauer
+- **Opioidüberdosierung**: Naloxon
+@c
+Wichtige Kontraindikationen: Nitrat bei Hypotonie, Rechtsherzinfarkt, PDE-5-Hemmern; Acetylsalicylsäure bei aktiver Blutung oder Allergie; Amiodaron bei Schwangerschaft nur im Ausnahmefall.
+4|ERC 2025: Adrenalin 1 mg i.v./i.o. alle 3–5 Minuten; bei nicht schockbarem Rhythmus so früh wie möglich, bei schockbarem nach dem 3. Schock. Amiodaron 300 mg nach dem 3. Schock, 150 mg nach dem 5. Schock.
+@r
+! In Deutschland dürfen Notfallsanitäterinnen und Notfallsanitäter invasive und medikamentöse Maßnahmen unter Voraussetzungen anwenden (§ 2a und § 4 NotSanG, lokale Standardarbeitsanweisungen). Für Rettungssanitäter und Sanitätshelfer gelten engere Grenzen. Maßgeblich sind immer die Vorgaben vor Ort.
+@s
+- Wirkung, Nebenwirkung und Kontraindikation kennen.
+- Adrenalin ist Mittel der Wahl bei Anaphylaxie und Reanimation.
+- Rechtlicher Rahmen gehört zur Behandlung.
+@t
+Kontraindikation|Gegenanzeige|Contraindicatio|Umstand, der eine Maßnahme verbietet oder stark einschränkt.|PDE-5-Hemmer bei Nitratgabe.
+Katecholamin|Kreislaufhormon||Adrenalin, Noradrenalin, Dopamin und verwandte Stoffe.|Steigern Herzleistung und Gefäßtonus.
+Benzodiazepin|Beruhigungs- und Krampfmittel||Verstärkt GABA-Wirkung.|Gefahr der Atemdepression.
+@q
+? 4 Wann wird Adrenalin bei Kammerflimmern erstmals gegeben (ERC 2025)?
++ Nach dem dritten Schock :: Frühe Defibrillation und Kompression haben Vorrang.
+- Vor dem ersten Schock :: Defibrillation ist die wichtigste Maßnahme.
+- Nie :: Es gehört zum Algorithmus.
+- Erst nach 30 Minuten :: Das wäre zu spät.
+? 4 Welche Angabe verbietet Nitroglycerin?
++ Einnahme von Sildenafil am Vorabend :: Es droht ein schwerer Blutdruckabfall.
+- Hoher Blutdruck :: Er ist oft gerade ein Grund für die Gabe.
+- Kopfschmerz in der Vorgeschichte :: Er ist eine häufige Nebenwirkung, keine absolute Gegenanzeige.
+- Alter über 60 :: Es ist keine Gegenanzeige.
+L 4 Benzodiazepine verstärken die Wirkung des Transmitters [[GABA]]. :: GABA hemmt Nervenzellen.
+X 3 Adrenalin hilft bei der Reanimation vor allem, weil es das Herz beruhigt. :: Es verengt Gefäße und verbessert die Durchblutung der Koronararterien. :: Entscheidend ist die α-Wirkung.

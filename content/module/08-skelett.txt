@@ -1,0 +1,194 @@
+# skelett | Skelett und Gelenke | Systema skeletale et articulationes | skelett | Bewegungsapparat | orientierung | prometheus,ta2,histo,polytrauma,nfs
+206 Knochen beim typischen Erwachsenen: Gerüst, Schutz, Mineralspeicher und Blutfabrik.
+
+## knochen | Aufbau und Heilung von Knochen | 1 | 11 | skelett | skelett | zelle.gewebe
+Knochen ist lebendes, gut durchblutetes Gewebe, das sich ständig erneuert.
+@a
+- **Knochenhaut** (_Periosteum_): gefäß- und schmerzempfindlich
+- **Kompakta**: dichte Außenschicht
+- **Spongiosa**: schwammartiges Innere
+- **Knochenmark**: rot (Blutbildung), gelb (Fett)
+Ein Röhrenknochen besteht aus Schaft (_Diaphyse_), Übergangszone (_Metaphyse_) und Enden (_Epiphysen_).
+@l
+Kinder haben Wachstumsfugen (_Epiphysenfugen_) zwischen Meta- und Epiphyse. Sie schließen sich meist zwischen dem 14. und 20. Lebensjahr.
+@f
+Stütze, Schutz, Bewegung, Calcium- und Phosphatspeicher, Blutbildung. **Osteoblasten** bauen auf, **Osteoklasten** bauen ab, **Osteozyten** erhalten.
+4|Osteone (Havers-Systeme) sind die Baueinheiten des Lamellenknochens. RANKL aktiviert, Osteoprotegerin hemmt die Bildung von Osteoklasten.
+@b
+_Aa. nutriciae_ und Gefäße des Periosts.
+@n
+Vor allem das Periost ist dicht innerviert. Deshalb schmerzen Frakturen stark.
+@z
+Parathormon setzt Calcium frei, Vitamin D fördert die Aufnahme im Darm.
+@k
+- **Osteoporose**: verminderte Knochendichte und Struktur
+- **Osteomyelitis**
+- **Grünholzfraktur** beim Kind
+@c
+Sichere Frakturzeichen: Fehlstellung, abnorme Beweglichkeit, Krepitation, sichtbare Knochenteile. Unsichere: Schmerz, Schwellung, Hämatom, eingeschränkte Funktion.
+@r
+N Geschätzte Blutverluste geschlossener Frakturen (Erwachsene): Becken 2–5 l, Oberschenkel 1–2 l, Unterschenkel 0,5–1 l, Oberarm 0,3–0,8 l.
+Immobilisation: benachbarte Gelenke einbeziehen, DMS vor und nach der Maßnahme prüfen, offene Frakturen steril abdecken.
+@s
+- Osteoblasten bauen, Osteoklasten klauen.
+- Das Periost macht den Schmerz.
+- Femur und Becken können zum Verbluten führen.
+@t
+Periost|Knochenhaut|Periosteum|Bindegewebshülle des Knochens mit Nerven und Gefäßen.|Schmerzquelle bei Fraktur.
+Osteoporose|Knochenschwund|Osteoporosis|Verlust an Knochenmasse und -struktur.|Typisch: Schenkelhals, Wirbelkörper, distaler Radius.
+Fraktur|Knochenbruch|Fractura|Unterbrechung der Kontinuität eines Knochens.|Geschlossen oder offen.
+Epiphyse|Knochenende|Epiphysis|Gelenknahes Ende eines Röhrenknochens.|Verletzung der Wachstumsfuge kann Wachstum stören.
+@q
+? 1 Welches ist ein sicheres Frakturzeichen?
++ Abnorme Beweglichkeit :: Dort, wo kein Gelenk ist, darf sich nichts bewegen.
+- Schwellung :: Sie kommt auch bei Prellung vor.
+- Schmerz :: Er ist unspezifisch.
+- Hämatom :: Es entsteht auch ohne Fraktur.
+? 2 Welche Zellen bauen Knochen ab?
++ Osteoklasten :: Sie lösen Mineral und Matrix auf.
+- Osteoblasten :: Sie bauen auf.
+- Osteozyten :: Sie erhalten die Matrix.
+- Chondrozyten :: Sie bilden Knorpel.
+R 3 Ordne die Knochenheilung :: Frakturhämatom > Entzündung > Weicher Kallus > Harter Kallus > Umbau :: Der Umbau kann Monate bis Jahre dauern.
+X 2 Knochen ist totes Stützmaterial ohne Durchblutung. :: Knochen ist lebendes, gut durchblutetes Gewebe. :: Darum blutet eine Fraktur.
+
+## schaedel | Schädel | 2 | 10 | schaedel | frontal bone,parietal bone,occipital bone,temporal bone,mandible,maxilla,zygomatic bone,sphenoid,nasal bone | skelett.knochen
+Der Schädel schützt das Gehirn, lässt ihm aber keinen Platz zum Schwellen.
+@a
+**Hirnschädel**: Os frontale, zwei Ossa parietalia, zwei Ossa temporalia, Os occipitale, Os sphenoidale, Os ethmoidale. **Gesichtsschädel**: u. a. Maxilla, Mandibula, Os zygomaticum, Os nasale. Nähte (_Suturae_) verbinden die platten Knochen.
+@l
+Vordere, mittlere und hintere Schädelgrube. Durch das **Foramen magnum** tritt der Hirnstamm in das Rückenmark über.
+@f
+**Monro-Kellie-Prinzip**: Gehirn, Blut und Liquor teilen sich ein festes Volumen. Nimmt eines zu, müssen die anderen weichen, sonst steigt der Druck.
+@b
+A. meningea media verläuft unter dem dünnen Os temporale.
+@n
+Harte Hirnhaut: überwiegend N. trigeminus.
+@z
+Beim Säugling sind die **Fontanellen** offen. Eingesunken weist auf Austrocknung, vorgewölbt auf Hirndruck hin. Die große Fontanelle schließt meist zwischen dem 9. und 18. bis 24. Monat.
+@k
+- Schädelbasisfraktur
+- Epidurales Hämatom
+- Mittelgesichtsfrakturen (Le Fort I–III)
+@c
+Hinweise auf Schädelbasisfraktur: **Brillenhämatom**, **Battle-Zeichen**, Blut oder Liquor aus Nase oder Ohr. Hämatome erscheinen oft erst nach Stunden.
+@r
+Bei Verdacht auf Schädelbasisfraktur oder schwere Mittelgesichtsverletzung keine nasalen Tuben oder Sonden. Ausfließenden Liquor nicht tamponieren, nur locker abdecken.
+@s
+- Der Schädel ist ein geschlossener Raum.
+- Brillenhämatom und Battle-Zeichen sind Warnzeichen.
+- Fontanellen zeigen beim Säugling Flüssigkeit und Druck.
+@t
+Fontanelle|Knochenlücke beim Säugling|Fonticulus|Bindegewebig verschlossene Lücke zwischen Schädelknochen.|Vorwölbung: erhöhter Hirndruck.
+Foramen magnum|großes Hinterhauptsloch|Foramen magnum|Öffnung in der Schädelbasis.|Einklemmung des Hirnstamms bei Hirndruck.
+Battle-Zeichen|Bluterguss hinter dem Ohr||Hämatom über dem Warzenfortsatz.|Hinweis auf Felsenbeinfraktur.
+@q
+? 3 Welche Zeichen passen zur Schädelbasisfraktur?
++ Brillenhämatom und Liquorfluss :: Beide entstehen durch Verletzung der Schädelbasis.
+- Beidseits enge Pupillen :: Sie sprechen eher für Opioide oder eine Ponsschädigung.
+- Bauchschmerz :: Er weist nicht auf den Schädel.
+- Fieber über 40 °C :: Es ist kein typisches Frühzeichen.
+? 2 Welche Aussage folgt aus dem Monro-Kellie-Prinzip?
++ Eine Blutung im Schädel erhöht nach Ausschöpfung der Reserve den Hirndruck :: Liquor und Blut können nur begrenzt ausweichen.
+- Der Schädel dehnt sich beim Erwachsenen aus :: Die Nähte sind verknöchert.
+- Der Hirndruck ist unabhängig vom Volumen :: Er hängt direkt davon ab.
+- Liquor wird bei Blutung vermehrt gebildet :: Er wird verdrängt.
+L 2 Der Unterkiefer heißt lateinisch [[Mandibula]]. :: Er ist der einzige frei bewegliche Schädelknochen.
+X 3 Bei Verdacht auf Schädelbasisfraktur ist ein Wendl-Tubus erste Wahl. :: Nasale Atemwegshilfen sollen dabei vermieden werden. :: Sie könnten durch die Fraktur in den Schädel gelangen.
+
+## wirbelsaeule | Wirbelsäule, Thorax und Becken | 2 | 12 | wirbelsaeule | vertebra,disk,sacrum,atlas,axis,hip bone | skelett.knochen
+Eine bewegliche Säule trägt den Körper und schützt das Rückenmark.
+@a
+7 Halswirbel, 12 Brustwirbel, 5 Lendenwirbel, 5 verschmolzene Kreuzbein- und meist 4 Steißwirbel. Zwischen den Wirbelkörpern liegen **Bandscheiben** aus Faserring (_Anulus fibrosus_) und Gallertkern (_Nucleus pulposus_). Zwischen Atlas und Axis gibt es keine Bandscheibe.
+Der Thorax hat 12 Rippenpaare: 7 wahre, 3 falsche, 2 freie. Das Becken besteht aus zwei Hüftbeinen und dem Kreuzbein.
+@l
+Physiologische Krümmungen: Lordose an Hals und Lende, Kyphose an Brust und Kreuzbein.
+@f
+Tragen, bewegen, schützen. Atlas und Axis ermöglichen Nicken und Drehen des Kopfes.
+@b
+Segmentale Äste der Aorta; Hals: A. vertebralis.
+@n
+Aus jedem Zwischenwirbelloch (_Foramen intervertebrale_) tritt ein Spinalnerv aus.
+@z
+Im Becken liegen Blase, Rektum, Geschlechtsorgane und kräftige Gefäße.
+@k
+- Bandscheibenvorfall, vor allem L4/L5 und L5/S1
+- Osteoporotische Wirbelfraktur
+- **Beckenringfraktur**
+4|Beckenverletzungen nach Tile/AO: Typ A stabil, Typ B rotationsinstabil, Typ C rotations- und vertikal instabil.
+@c
+Lateraler Vorfall L4/L5 trifft meist die Wurzel **L5**: Schwäche beim Heben der Großzehe.
+@r
+Beckenschlinge auf Höhe der **Trochanteren**, nicht am Beckenkamm. Kein wiederholtes Stabilitätsprüfen, es kann Blutungen verstärken. Wirbelsäulenimmobilisation nach Schema (z. B. NEXUS, Canadian C-Spine Rule) und Patientenzustand.
+@s
+- 7–12–5–5–4 sind die Wirbelzahlen.
+- Beckenschlinge auf die Trochanteren.
+- L4/L5 trifft meist L5.
+@t
+Discus intervertebralis|Bandscheibe|Discus intervertebralis|Faserknorpeliger Stoßdämpfer zwischen Wirbelkörpern.|Vorfall kann Nervenwurzeln reizen.
+Lordose|Krümmung nach vorn|Lordosis|Nach vorn konvexe Krümmung der Wirbelsäule.|
+Kyphose|Krümmung nach hinten|Kyphosis|Nach hinten konvexe Krümmung der Wirbelsäule.|Verstärkt bei Osteoporose.
+Os coxae|Hüftbein|Os coxae|Verschmolzen aus Os ilium, Os ischii und Os pubis.|Beckenringfraktur mit hohem Blutverlust.
+@q
+? 1 Wie viele Halswirbel hat der Mensch?
++ 7 :: Es gibt aber 8 zervikale Spinalnerven.
+- 5 :: So viele Lendenwirbel gibt es.
+- 12 :: So viele Brustwirbel gibt es.
+- 8 :: Das ist die Zahl der zervikalen Spinalnerven.
+? 3 Wo wird eine Beckenschlinge angelegt?
++ Auf Höhe der Trochantera majora :: Dort wirkt der Druck auf den Beckenring.
+- Auf dem Beckenkamm :: Zu hoch, der Ring wird nicht geschlossen.
+- Um die Taille :: Dort liegt Bauch, nicht Becken.
+- In der Mitte der Oberschenkel :: Zu tief für wirksame Kompression.
+R 1 Ordne die Wirbelsäulenabschnitte von kranial nach kaudal :: Halswirbelsäule > Brustwirbelsäule > Lendenwirbelsäule > Kreuzbein > Steißbein :: C, Th, L, S, Co.
+X 2 Zwischen Atlas und Axis liegt die größte Bandscheibe. :: Zwischen Atlas und Axis liegt keine Bandscheibe. :: Sie sind über mehrere Gelenke verbunden.
+L 2 Der zweite Halswirbel heißt [[Axis]]. :: Sein Zahn heißt Dens axis.
+
+## gelenke | Gelenke und Bänder | 2 | 11 | knie | femur,tibia,fibula,patella | skelett.knochen
+Gelenke verbinden Beweglichkeit mit Stabilität.
+@a
+Ein echtes Gelenk (_Diarthrose_) besitzt Gelenkknorpel, Gelenkspalt, Kapsel mit Innenhaut (_Membrana synovialis_) und Gelenkflüssigkeit (_Synovia_). Bänder, Menisken oder Disken ergänzen.
+@l
+- **Kugelgelenk**: Schulter, Hüfte
+- **Scharniergelenk**: Oberarm-Ellen-Gelenk, Fingermittelgelenke
+- **Sattelgelenk**: Daumensattelgelenk
+- **Zapfen- / Radgelenk**: Atlas–Dens axis, Speiche–Elle
+@f
+Synovia schmiert und ernährt den Knorpel. Vier Hauptbänder sichern das Knie: vorderes und hinteres Kreuzband, Innen- und Außenband. Zwei Menisken verteilen den Druck.
+@b
+Gefäßnetze um das Gelenk. Der Knorpel selbst ist gefäßfrei. Der Hüftkopf wird vor allem über die A. circumflexa femoris medialis versorgt.
+@n
+Die Kapsel ist dicht innerviert und meldet Stellung und Schmerz.
+@z
+Das Schultergelenk ist sehr beweglich, aber vor allem muskulär gesichert. Darum luxiert es am häufigsten.
+@k
+- **Arthrose**: Verschleiß, Anlauf- und Belastungsschmerz
+- **Rheumatoide Arthritis**: Autoimmunentzündung der Synovialis, Morgensteifigkeit
+- **Luxation**: Verrenkung
+4|„Unhappy triad“: Kombinationsverletzung aus vorderem Kreuzband, Innenband und Meniskus.
+@c
+Septische Arthritis: heißes, geschwollenes, stark schmerzhaftes Gelenk mit Fieber ist ein Notfall.
+@r
+Luxation in der vorgefundenen Stellung ruhigstellen, DMS prüfen. Reposition nur durch dafür Qualifizierte. Knieluxation gefährdet die A. poplitea.
+@s
+- Kugelgelenke sind am beweglichsten.
+- Arthrose ist Verschleiß, Arthritis Entzündung.
+- Bei jeder Luxation Gefäße und Nerven prüfen.
+@t
+Synovia|Gelenkflüssigkeit|Synovia|Zähe Flüssigkeit, die Gelenkflächen schmiert.|Vermehrt bei Gelenkerguss.
+Luxation|Verrenkung|Luxatio|Vollständiger Kontaktverlust der Gelenkflächen.|Schulter am häufigsten.
+Arthrose|Gelenkverschleiß|Arthrosis|Degenerative Gelenkerkrankung.|Anlaufschmerz.
+Meniskus|Halbmondknorpel|Meniscus|Faserknorpelscheibe im Kniegelenk.|Innenmeniskus häufiger verletzt.
+@q
+? 1 Welches Gelenk ist ein Kugelgelenk?
++ Hüftgelenk :: Es erlaubt Bewegung um drei Achsen.
+- Daumensattelgelenk :: Es ist ein Sattelgelenk.
+- Fingermittelgelenk :: Es ist ein Scharniergelenk.
+- Atlas-Dens-Gelenk :: Es ist ein Zapfengelenk.
+? 2 Warum luxiert die Schulter besonders häufig?
++ Kleine Pfanne und vor allem muskuläre Sicherung :: Beweglichkeit geht hier auf Kosten der Stabilität.
+- Sie hat keine Kapsel :: Sie besitzt eine weite Kapsel.
+- Sie trägt das Körpergewicht :: Das tun Hüfte und Knie.
+- Sie ist ein Scharniergelenk :: Sie ist ein Kugelgelenk.
+L 1 Die Gelenkflüssigkeit heißt [[Synovia]]. :: Sie wird von der Gelenkinnenhaut gebildet.
+X 2 Arthrose ist eine Infektion des Gelenks. :: Arthrose ist eine degenerative Erkrankung. :: Eine Infektion wäre eine septische Arthritis.

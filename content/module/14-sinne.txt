@@ -1,0 +1,148 @@
+# sinne | Haut und Sinnesorgane | Integumentum commune et organa sensuum | auge | Organsysteme | zelle | prometheus,physio,histo,verbrennung,nfs
+Haut, Auge und Ohr verbinden uns mit der Welt.
+
+## haut | Haut | 1 | 12 | schema:haut | skin,hair | zelle.gewebe
+Rund 1,5 bis 2 m² Schutzhülle, Klimaanlage und Sinnesorgan.
+@a
+- **Oberhaut** (_Epidermis_): verhorntes Plattenepithel, gefäßfrei, mit Keratinozyten und Melanozyten
+- **Lederhaut** (_Dermis_): Kollagen, Gefäße, Nerven, Drüsen, Haarfollikel
+- **Unterhaut** (_Subcutis_): Fett und Bindegewebe
+@l
+Am dicksten an Handflächen und Fußsohlen, am dünnsten an den Augenlidern.
+@f
+Schutz vor Austrocknung, Erregern und UV-Licht; Temperaturregulation; Sinneswahrnehmung; Vitamin-D-Bildung.
+5|Schichten der Epidermis von innen nach außen: Stratum basale, spinosum, granulosum, lucidum (nur Leistenhaut), corneum. Erneuerung in etwa vier Wochen.
+@b
+Zwei Gefäßnetze in der Dermis. Erweiterung gibt Wärme ab, Verengung spart Wärme.
+@n
+Merkel- (Druck), Meissner- (Berührung), Ruffini- (Dehnung) und Vater-Pacini-Körperchen (Vibration), freie Nervenendigungen (Schmerz, Temperatur).
+@z
+Hautfarbe, Temperatur und Feuchtigkeit spiegeln den Kreislauf. Bei dunkler Haut Schleimhäute, Bindehaut und Nagelbett beurteilen.
+@k
+- **Verbrennung**: Grad 1 Rötung; 2a Blasen, feucht, stark schmerzhaft; 2b Blasen, blasser Grund, weniger schmerzhaft; 3 trocken, weiß oder braun, kaum Schmerz; 4 Verkohlung
+- Erysipel, Phlegmone
+- Melanom (ABCDE-Regel)
+@c
+**Neunerregel nach Wallace** (Erwachsene): Kopf 9 %, Arm je 9 %, Bein je 18 %, Rumpf vorn und hinten je 18 %, Genitale 1 %. Die Handfläche mit Fingern des Patienten entspricht etwa 1 %. Bei Kindern ist der Kopfanteil größer. Grad 1 wird nicht mitgerechnet.
+@r
+Brennen stoppen, Kleidung und Schmuck entfernen (Verklebtes belassen), kleine Flächen mit handwarmem bis kühlem Wasser kurz kühlen, bei großen Flächen, Säuglingen oder Bewusstlosigkeit nicht kühlen. Wärmeerhalt, sterile Abdeckung, Atemweg prüfen.
+@s
+- Drei Schichten: Epidermis, Dermis, Subkutis.
+- Tiefe Verbrennungen schmerzen weniger.
+- Unterkühlung ist bei Verbrennung gefährlich.
+@t
+Epidermis|Oberhaut|Epidermis|Äußere, gefäßfreie Schicht der Haut.|Verbrennung Grad 1 betrifft nur sie.
+Dermis|Lederhaut|Dermis (Corium)|Bindegewebige Schicht mit Gefäßen und Nerven.|Betroffen ab Verbrennung Grad 2.
+Subkutis|Unterhaut|Tela subcutanea|Fett- und Bindegewebe unter der Dermis.|Ort subkutaner Injektionen, z. B. Insulin.
+@q
+? 1 Welche Hautschicht enthält Blutgefäße?
++ Dermis :: Von dort wird die Epidermis durch Diffusion versorgt.
+- Epidermis :: Sie ist gefäßfrei.
+- Hornschicht :: Sie besteht aus toten Zellen.
+- Keine :: Dermis und Subkutis sind durchblutet.
+? 3 Verbrennung beider Beine beim Erwachsenen (Grad 2–3). Wie viel Körperoberfläche?
++ 36 % :: Jedes Bein zählt 18 %.
+- 18 % :: Das entspricht nur einem Bein.
+- 9 % :: Das entspricht einem Arm.
+- 27 % :: Das entspräche einem Bein und einem Arm.
+X 2 Je tiefer die Verbrennung, desto stärker der Schmerz. :: Drittgradige Verbrennungen schmerzen oft kaum. :: Die Nervenendigungen sind zerstört.
+L 1 Die Oberhaut heißt [[Epidermis]]. :: Darunter liegt die Dermis.
+
+## auge | Auge und Sehen | 2 | 11 | auge | eyeball,optic | nerven.gehirn
+Licht wird gebündelt, in Nervenimpulse übersetzt und im Hinterkopf zum Bild.
+@a
+- **Hornhaut** (_Cornea_) und **Linse** brechen das Licht
+- **Iris** bildet die Pupille
+- **Netzhaut** (_Retina_) mit Stäbchen (Dämmerung) und Zapfen (Farbe)
+- **Makula** mit _Fovea centralis_: schärfstes Sehen
+- **Glaskörper** füllt den Augapfel
+@l
+In der knöchernen Augenhöhle (_Orbita_), bewegt von sechs äußeren Augenmuskeln.
+@f
+Akkommodation: Der Ziliarmuskel spannt sich, die Linse wird runder, Nahes wird scharf. Sehbahn: Retina → N. opticus → Chiasma → Tractus opticus → Corpus geniculatum laterale → Sehrinde.
+4|Läsionen: N. opticus einseitige Blindheit; Chiasma bitemporale Hemianopsie; Tractus opticus homonyme Hemianopsie der Gegenseite.
+@b
+A. ophthalmica aus der A. carotis interna; A. centralis retinae ist eine Endarterie.
+@n
+Sehen: II. Bewegung: III, IV, VI. Hornhautgefühl: V1. Lidschluss: VII. Lidhebung: III.
+@z
+Bei Karotisstenose kann vorübergehende einseitige Blindheit auftreten (**Amaurosis fugax**), ein Warnzeichen für Schlaganfall.
+@k
+- **Akuter Glaukomanfall**: rotes, hartes Auge, starke Schmerzen, Übelkeit, mittelweite starre Pupille
+- Netzhautablösung: Lichtblitze, Rußregen, Schatten
+- Katarakt
+@c
+Starker Kopfschmerz mit Erbrechen und rotem Auge: an Glaukom denken, nicht nur an Migräne.
+@r
+- Verätzung: sofort und lange spülen, von innen nach außen, Lider offen halten
+- Penetrierender Fremdkörper: belassen, beide Augen locker abdecken, kein Druck
+@s
+- Zapfen Farbe, Stäbchen Dämmerung.
+- Verätzung: spülen hat Vorrang.
+- Fremdkörper im Auge nie entfernen.
+@t
+Retina|Netzhaut|Retina|Lichtempfindliche Schicht des Auges.|Ablösung ist ein Augennotfall.
+Cornea|Hornhaut|Cornea|Durchsichtige Vorderfläche des Auges.|Sehr schmerzempfindlich (V1).
+Glaukom|grüner Star|Glaucoma|Sehnervenschädigung, oft mit erhöhtem Augeninnendruck.|Akuter Anfall: Erblindungsgefahr.
+Isokorie|gleich weite Pupillen|Isocoria|Beide Pupillen sind gleich weit.|Ungleich weit: Anisokorie.
+@q
+? 2 Welche Sinneszellen ermöglichen Farbsehen?
++ Zapfen :: Es gibt drei Typen mit unterschiedlicher Empfindlichkeit.
+- Stäbchen :: Sie dienen dem Dämmerungssehen.
+- Haarzellen :: Sie liegen im Innenohr.
+- Merkel-Zellen :: Sie liegen in der Haut.
+? 2 Spritzer von Rohrreiniger im Auge: erste Maßnahme?
++ Sofort ausgiebig spülen :: Laugen dringen tief ein, jede Sekunde zählt.
+- Auge trocken verbinden :: Das hält die Lauge im Auge.
+- Mit Essig neutralisieren :: Es entsteht zusätzliche Schädigung.
+- Abwarten bis zur Klinik :: Der Schaden schreitet fort.
+R 3 Ordne die Sehbahn :: Retina > N. opticus > Chiasma opticum > Tractus opticus > Corpus geniculatum laterale > Sehrinde :: Im Chiasma kreuzen nur die nasalen Fasern.
+L 3 Vorübergehende einseitige Blindheit heißt Amaurosis [[fugax]]. :: Sie ist eine Warnung vor einem Schlaganfall.
+
+## ohr | Ohr, Gleichgewicht, Riechen und Schmecken | 2 | 11 | schaedel | ear,temporal bone | nerven.hirnnerven
+Das Innenohr hört und misst Beschleunigung.
+@a
+- **Außenohr**: Ohrmuschel, Gehörgang bis Trommelfell
+- **Mittelohr**: Paukenhöhle mit Hammer (_Malleus_), Amboss (_Incus_), Steigbügel (_Stapes_)
+- **Innenohr**: Schnecke (_Cochlea_) und Gleichgewichtsorgan (Bogengänge, Utriculus, Sacculus)
+@l
+Mittel- und Innenohr liegen im Felsenbein des Os temporale. Die **Tuba auditiva** verbindet Mittelohr und Rachen.
+@f
+Schall → Trommelfell → Gehörknöchelchen → ovales Fenster → Flüssigkeitswelle → **Haarzellen** → N. vestibulocochlearis. Bogengänge messen Drehung, Utriculus und Sacculus lineare Beschleunigung und Schwerkraft.
+4|Tonotopie: hohe Töne an der Basis, tiefe an der Spitze der Schnecke. Weber- und Rinne-Versuch unterscheiden Schallleitungs- von Schallempfindungsstörung.
+@b
+A. labyrinthi, meist aus der A. inferior anterior cerebelli.
+@n
+N. vestibulocochlearis (VIII). Geschmack: VII, IX, X. Riechen: I.
+@z
+Gleichgewicht entsteht aus Innenohr, Augen und Tiefensensibilität. Die Verrechnung leistet das Kleinhirn.
+@k
+- Otitis media
+- Hörsturz
+- **Benigner paroxysmaler Lagerungsschwindel**: Sekunden, durch Kopfbewegung
+- Morbus Menière: Drehschwindel, Tinnitus, Hörminderung
+@c
+Akuter Schwindel: Ein **zentrales** Geschehen (Kleinhirn-, Hirnstamminfarkt) ist möglich bei Doppelbildern, Schluck- oder Sprechstörung, Ataxie, Kopfschmerz.
+@r
+Schwindel ist kein harmloses Symptom: BE-FAST prüfen (B Balance, E Eyes, F Face, A Arms, S Speech, T Time), Blutzucker messen, EKG schreiben.
+@s
+- Drei Knöchelchen verstärken den Schall.
+- Bogengänge messen Drehung.
+- Schwindel mit neurologischen Zeichen gilt als Schlaganfall, bis das Gegenteil bewiesen ist.
+@t
+Cochlea|Hörschnecke|Cochlea|Flüssigkeitsgefüllter Teil des Innenohrs mit Haarzellen.|Lärm zerstört Haarzellen dauerhaft.
+Vertigo|Schwindel|Vertigo|Täuschung von Bewegung oder Unsicherheit im Raum.|Peripher oder zentral.
+Tuba auditiva|Ohrtrompete|Tuba auditiva (Eustachii)|Verbindung zwischen Mittelohr und Rachen, gleicht den Druck aus.|Bei Kindern kurz: häufig Mittelohrentzündung.
+@q
+? 2 Welche Struktur misst Drehbewegungen?
++ Bogengänge :: Drei Bogengänge stehen in drei Raumebenen.
+- Cochlea :: Sie dient dem Hören.
+- Trommelfell :: Es überträgt Schall.
+- Steigbügel :: Er überträgt Schall auf das ovale Fenster.
+R 2 Ordne den Hörvorgang :: Gehörgang > Trommelfell > Hammer > Amboss > Steigbügel > Ovales Fenster > Cochlea > Hörnerv :: Anschließend läuft das Signal über den Hirnstamm zur Hörrinde.
+? 3 Plötzlicher Schwindel mit Doppelbildern und Gangunsicherheit: wichtigste Verdachtsdiagnose?
++ Schlaganfall im hinteren Stromgebiet :: Doppelbilder und Ataxie sind zentrale Zeichen.
+- Gutartiger Lagerungsschwindel :: Er dauert Sekunden und macht keine Doppelbilder.
+- Mittelohrentzündung :: Sie macht Ohrschmerz.
+- Niedriger Blutzucker ist ausgeschlossen :: Er muss gemessen, nicht ausgeschlossen werden.
+L 1 Das kleinste Gehörknöchelchen ist der [[Steigbügel/Stapes]]. :: Er ist auch der kleinste Knochen des Körpers.

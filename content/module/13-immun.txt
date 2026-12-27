@@ -1,0 +1,133 @@
+# immun | Immunsystem und Lymphsystem | Systema lymphoideum | immun | Organsysteme | blut | physio,herold,prometheus,anaphylaxie,ssc,nfs
+Ein Heer aus Zellen und Molekülen unterscheidet eigen und fremd.
+
+## angeboren | Angeborene Abwehr und Entzündung | 2 | 11 | immun | - | blut.zusammensetzung
+Die erste Verteidigungslinie reagiert in Minuten, immer nach demselben Muster.
+@a
+- **Barrieren**: Haut, Schleimhaut, Magensäure, normale Bakterienflora
+- **Zellen**: neutrophile Granulozyten, Makrophagen, dendritische Zellen, natürliche Killerzellen, Mastzellen
+- **Moleküle**: Komplementsystem, Zytokine, Lysozym
+@l
+Mastzellen sitzen vor allem dort, wo der Körper an die Umwelt grenzt: Haut, Atemwege, Darm.
+@f
+Makrophagen erkennen typische Muster von Erregern, fressen sie und rufen über Zytokine Verstärkung. Die fünf Entzündungszeichen: **Rubor** (Rötung), **Calor** (Wärme), **Tumor** (Schwellung), **Dolor** (Schmerz), **Functio laesa** (gestörte Funktion).
+4|Mustererkennungsrezeptoren wie Toll-like-Rezeptoren binden PAMPs (z. B. Lipopolysaccharid). IL-1, IL-6 und TNF-α lösen Fieber und die Akute-Phase-Reaktion aus; CRP wird in der Leber gebildet und steigt nach etwa 6–12 Stunden.
+@z
+Fieber entsteht, weil der Hypothalamus den Sollwert anhebt. Bei Hyperthermie (Hitzschlag) bleibt der Sollwert gleich, die Wärmeabgabe versagt.
+@k
+- **Sepsis**: fehlgesteuerte Antwort auf eine Infektion mit Organversagen
+- Abszess, Phlegmone
+@c
+Neutropenie (z. B. nach Chemotherapie) mit Fieber ist ein Notfall, auch wenn sonst wenig auffällt.
+@r
+Bei Infektzeichen Atemfrequenz, Bewusstsein und Blutdruck messen. Verwirrtheit, Tachypnoe und Hypotonie weisen auf Sepsis hin, auch ohne Fieber. Ältere Menschen können normale oder niedrige Temperaturen haben.
+@s
+- Angeborene Abwehr ist schnell und unspezifisch.
+- Fünf Zeichen kennzeichnen Entzündung.
+- Sepsis kann ohne Fieber verlaufen.
+@t
+Phagozytose|Fressvorgang der Zelle|Phagocytosis|Aufnahme und Abbau von Partikeln durch Fresszellen.|Gestört bei Neutropenie.
+Zytokin|Botenstoff der Abwehr||Signalmolekül zwischen Immunzellen.|Überschuss bei schwerer Sepsis.
+Makrophage|große Fresszelle|Macrophagocytus|Aus Monozyten entstehende Gewebszelle.|In der Leber Kupffer-Zelle genannt.
+Sepsis|Organversagen durch Infektion|Sepsis|Lebensbedrohliche Organfunktionsstörung durch fehlregulierte Wirtsantwort auf Infektion.|Zeitkritischer Notfall.
+@q
+? 1 Welches ist kein klassisches Entzündungszeichen?
++ Pallor (Blässe) :: Entzündung führt zu Rötung.
+- Rubor :: Rötung gehört dazu.
+- Calor :: Überwärmung gehört dazu.
+- Dolor :: Schmerz gehört dazu.
+? 3 Welche Aussage zur Sepsis stimmt?
++ Sie kann ohne Fieber auftreten :: Besonders bei alten oder immungeschwächten Menschen.
+- Sie ist nur eine Blutvergiftung durch Bakterien im Blut :: Entscheidend ist die Organstörung; Erreger im Blut werden oft nicht gefunden.
+- Sie verläuft immer langsam :: Sie kann sich in Stunden entwickeln.
+- Sie betrifft nur die Haut :: Sie betrifft mehrere Organe.
+L 2 Weiße Blutkörperchen heißen fachsprachlich [[Leukozyten]]. :: Dazu gehören Granulozyten, Lymphozyten und Monozyten.
+X 3 Beim Hitzschlag hat der Hypothalamus den Sollwert angehoben. :: Beim Hitzschlag ist der Sollwert normal, die Wärmeabgabe versagt. :: Deshalb hilft aktive Kühlung, nicht Paracetamol.
+
+## erworben | Erworbene Abwehr und Impfung | 3 | 11 | immun | thymus,spleen | immun.angeboren
+Diese Abwehr lernt, merkt sich Gegner und kommt beim zweiten Mal schneller.
+@a
+- **B-Lymphozyten**: werden zu Plasmazellen und bilden Antikörper
+- **T-Helferzellen (CD4)**: koordinieren
+- **Zytotoxische T-Zellen (CD8)**: töten infizierte Zellen
+- **Gedächtniszellen**
+@l
+B-Zellen reifen im Knochenmark, T-Zellen im **Thymus**. Aktiviert werden sie in Lymphknoten und Milz.
+@f
+Antikörper: **IgM** (früh), **IgG** (später, plazentagängig), **IgA** (Schleimhaut, Muttermilch), **IgE** (Allergie, Parasiten), **IgD** (B-Zell-Rezeptor).
+4|MHC-I (alle kernhaltigen Zellen) zeigt CD8-Zellen intrazelluläre Peptide, MHC-II (antigenpräsentierende Zellen) zeigt CD4-Zellen aufgenommene Peptide.
+@z
+**Aktive Impfung** regt eigene Abwehr an (Schutz nach Tagen bis Wochen, lange). **Passive Impfung** überträgt fertige Antikörper (Schutz sofort, kurz).
+@k
+- **HIV**: Zerstörung von CD4-Zellen
+- Autoimmunerkrankungen
+- Allergien
+@c
+Allergietypen nach Coombs und Gell: I Soforttyp (IgE), II zytotoxisch, III Immunkomplex, IV verzögert (T-Zellen).
+@r
+Nadelstichverletzung: Blutung kurz fördern, wenn Anleitung das vorsieht, gründlich reinigen und desinfizieren, **sofort** Durchgangsarzt oder Klinik aufsuchen. Eine HIV-Postexpositionsprophylaxe wirkt am besten innerhalb weniger Stunden. Eigenen Hepatitis-B-Impfschutz kennen.
+@s
+- B-Zellen bilden Antikörper, T-Zellen koordinieren und töten.
+- IgM früh, IgG spät.
+- Aktiv heißt selbst gelernt, passiv geliehen.
+@t
+Antikörper|Immunglobulin|Immunoglobulinum|Protein, das ein bestimmtes Antigen bindet.|IgE vermittelt Allergien vom Soforttyp.
+Antigen|Erkennungsmerkmal||Molekülstruktur, die eine Immunantwort auslöst.|Grundlage von Impfstoffen.
+Thymus|Bries|Thymus|Organ im oberen Mediastinum, Reifung der T-Zellen.|Bildet sich nach der Pubertät zurück.
+@q
+? 3 Welche Antikörperklasse vermittelt die Allergie vom Soforttyp?
++ IgE :: Es sitzt auf Mastzellen und löst Histaminfreisetzung aus.
+- IgA :: Es schützt Schleimhäute.
+- IgM :: Es ist die frühe Antwort auf Erreger.
+- IgG :: Es dominiert die spätere Antwort.
+? 2 Was ist eine passive Immunisierung?
++ Gabe fertiger Antikörper :: Sie schützt sofort, aber nur für begrenzte Zeit.
+- Gabe abgeschwächter Erreger :: Das ist aktiv.
+- Durchmachen einer Infektion :: Das ist natürliche aktive Immunisierung.
+- Einnahme von Vitaminen :: Das ist keine Immunisierung.
+L 3 T-Lymphozyten reifen im [[Thymus]]. :: B-Lymphozyten reifen im Knochenmark (bone marrow).
+X 4 MHC-I-Moleküle kommen nur auf B-Zellen vor. :: MHC-I kommt auf fast allen kernhaltigen Zellen vor. :: Reife Erythrozyten tragen es praktisch nicht.
+
+## allergie | Lymphsystem und Anaphylaxie | 3 | 13 | immun | ln-hals,ln-achsel,ln-leiste,ductus-thoracicus,spleen,lymph-bein | immun.erworben,herz.gefaesse
+Das Lymphsystem reinigt Gewebeflüssigkeit. Überreagiert die Abwehr, droht Schock.
+@a
+Lymphkapillaren → Lymphgefäße mit Klappen → **Lymphknoten** (_Nodi lymphoidei_) → Lymphstämme → **Ductus thoracicus** und Ductus lymphaticus dexter → Venenwinkel. Dazu Milz, Thymus, Tonsillen und Darmschleimhaut.
+@l
+Der Ductus thoracicus mündet in den **linken Venenwinkel** (V. subclavia und V. jugularis interna) und sammelt Lymphe aus etwa drei Vierteln des Körpers.
+@f
+Rücktransport von etwa 2–3 l Flüssigkeit pro Tag, Transport von Fetten, Filterung und Kontakt zwischen Antigen und Lymphozyten.
+@b
+Milz: A. splenica.
+@z
+**Anaphylaxie**: Allergen bindet an IgE auf Mastzellen → Histamin und andere Mediatoren → Gefäße weit und undicht, Bronchien eng, Schleimhaut schwillt.
+4|Kreislauf: Bis zu etwa einem Drittel des Plasmavolumens kann in Minuten ins Gewebe übertreten. Es liegt ein kombinierter distributiver und hypovolämischer Schock vor.
+@k
+- Lymphödem
+- Maligne Lymphome
+- Anaphylaxie: häufige Auslöser sind Insektengift, Nahrungsmittel, Medikamente
+@c
+Hautzeichen können fehlen. **Biphasische** Verläufe mit erneuten Symptomen nach Stunden sind möglich, daher ist Überwachung nötig.
+@r
+- Auslöser entfernen, Hilfe rufen
+- Lagerung: flach mit erhöhten Beinen, bei Atemnot sitzend, bei Bewusstlosigkeit Seitenlage; nicht abrupt aufrichten
+- **Adrenalin intramuskulär** in die Außenseite des Oberschenkels ist Therapie der ersten Wahl (Erwachsene meist 0,5 mg; Autoinjektoren 0,3 mg), Wiederholung nach etwa 5 Minuten möglich
+- Sauerstoff, Volumen; Antihistaminika und Kortikoide sind nachgeordnet
+! Medikamentengabe nur im Rahmen von Qualifikation, Freigabe oder Anordnung. Patienten dürfen ihren eigenen Autoinjektor nutzen, man kann dabei helfen.
+@s
+- Lymphe fließt in den Venenwinkel.
+- Anaphylaxie bedroht Atemweg, Atmung und Kreislauf.
+- Adrenalin i.m. zuerst.
+@t
+Anaphylaxie|schwere allergische Reaktion|Anaphylaxis|Akute, systemische Überempfindlichkeitsreaktion.|Adrenalin i.m. ist Mittel der ersten Wahl.
+Lymphknoten|Filterstation|Nodus lymphoideus|Filter für Lymphe und Ort der Immunantwort.|Schmerzlose harte Schwellung abklären.
+Histamin|Gewebshormon||Mediator aus Mastzellen, erweitert Gefäße und verengt Bronchien.|Verursacht Quaddeln und Juckreiz.
+Urtikaria|Nesselsucht|Urticaria|Juckende Quaddeln der Haut.|Häufiges Zeichen allergischer Reaktion.
+@q
+? 3 Welches Medikament ist bei Anaphylaxie mit Kreislaufbeteiligung erste Wahl?
++ Adrenalin intramuskulär :: Es verengt Gefäße, erweitert Bronchien und stabilisiert Mastzellen.
+- Prednisolon :: Es wirkt verzögert und ist nachgeordnet.
+- Antihistaminikum :: Es hilft gegen Juckreiz, nicht gegen Schock.
+- Salbutamol allein :: Es wirkt nur auf die Bronchien.
+R 3 Ordne die Entstehung der Anaphylaxie :: Erstkontakt und IgE-Bildung > IgE bindet an Mastzellen > Erneuter Allergenkontakt > Mastzelldegranulation > Gefäßerweiterung und Plasmaverlust > Schock :: Die Sensibilisierung läuft unbemerkt ab.
+L 3 Das größte Lymphgefäß heißt Ductus [[thoracicus]]. :: Es mündet in den linken Venenwinkel.
+X 3 Ohne Hautausschlag ist eine Anaphylaxie ausgeschlossen. :: Hautzeichen können fehlen. :: Entscheidend sind Auslöser und Beteiligung von Atemweg, Atmung oder Kreislauf.

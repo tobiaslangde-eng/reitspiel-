@@ -1,0 +1,194 @@
+# endokrin | Hormonsystem | Systema endocrinum | endokrin | Organsysteme | zelle | physio,herold,ddg,nfs
+Hormone sind Botenstoffe im Blut. Kleine Mengen steuern große Wirkungen.
+
+## hormone | Hormone, Hypothalamus und Hypophyse | 2 | 12 | endokrin | pituitary,hypothalamus,pineal,schilddruese,adrenal | zelle.membran
+Regelkreise halten die Hormonspiegel im Gleichgewicht.
+@a
+Der **Hypothalamus** steuert die **Hypophyse**. Sie besteht aus Vorderlappen (Adenohypophyse, Drüsengewebe) und Hinterlappen (Neurohypophyse, Nervengewebe).
+@l
+Die Hypophyse liegt erbsengroß in der _Sella turcica_ des Keilbeins, direkt unter der Sehnervenkreuzung.
+@f
+Vorderlappen: **TSH**, **ACTH**, **FSH**, **LH**, **GH** (Wachstumshormon), **Prolaktin**. Hinterlappen speichert und gibt ab: **ADH** und **Oxytocin** (gebildet im Hypothalamus).
+**Negative Rückkopplung**: Das Endhormon hemmt seine eigene Steuerung.
+4|Peptidhormone (Insulin, ADH) und Katecholamine wirken schnell über Membranrezeptoren, Steroid- und Schilddrüsenhormone langsamer über Kernrezeptoren.
+@b
+Pfortadersystem der Hypophyse: Hypothalamushormone erreichen den Vorderlappen auf kurzem Weg über Kapillaren. Zuflüsse aus der A. carotis interna.
+@n
+Der Hinterlappen ist über Axone direkt mit dem Hypothalamus verbunden.
+@z
+Nerven- und Hormonsystem arbeiten zusammen: Bei Stress reagieren Sympathikus (Sekunden) und Cortisolachse (Minuten bis Stunden).
+@k
+- Hypophysenadenom: Gesichtsfeldausfall, Hormonstörung
+- Diabetes insipidus
+- Akromegalie
+@c
+TSH ist der Suchtest für Schilddrüsenstörungen: hoch bei Unterfunktion, niedrig bei Überfunktion (primäre Formen).
+@r
+Patienten mit bekannter Hypophysen- oder Nebenniereninsuffizienz haben oft einen **Notfallausweis** und benötigen bei Stress Hydrocortison.
+@s
+- Hypothalamus → Hypophyse → Enddrüse → Rückkopplung.
+- Hinterlappen: ADH und Oxytocin.
+- Hoher TSH-Wert bedeutet meist Unterfunktion.
+@t
+Hormon|Botenstoff im Blut|Hormonum|Signalstoff, der über das Blut Zielzellen erreicht.|
+Hypophyse|Hirnanhangsdrüse|Hypophysis|Übergeordnete Hormondrüse an der Schädelbasis.|Tumor kann Sehkreuzung drücken.
+Negative Rückkopplung|Selbsthemmung||Regelprinzip, bei dem das Endprodukt seine Bildung hemmt.|Grundlage der Schilddrüsendiagnostik.
+@q
+? 2 Welches Hormon stammt aus dem Hypophysenhinterlappen?
++ ADH :: Es wird im Hypothalamus gebildet und hier freigesetzt.
+- TSH :: Es stammt aus dem Vorderlappen.
+- Cortisol :: Es stammt aus der Nebennierenrinde.
+- Insulin :: Es stammt aus dem Pankreas.
+? 3 Hohes TSH und niedriges fT4 bedeuten
++ Primäre Hypothyreose :: Die Schilddrüse reagiert nicht ausreichend, die Hypophyse treibt an.
+- Hyperthyreose :: Dabei ist TSH niedrig.
+- Normale Funktion :: Beide Werte wären im Referenzbereich.
+- Diabetes insipidus :: Er betrifft ADH.
+R 3 Ordne die Schilddrüsenachse :: Hypothalamus gibt TRH ab > Hypophyse gibt TSH ab > Schilddrüse bildet T4 und T3 > Wirkung im Gewebe > Hemmung von TRH und TSH :: Das ist negative Rückkopplung.
+X 3 Steroidhormone wirken innerhalb von Sekunden über Membranrezeptoren. :: Sie wirken überwiegend langsam über Rezeptoren in der Zelle. :: Sie verändern die Genexpression.
+
+## schilddruese | Schilddrüse und Calciumhaushalt | 2 | 11 | kehlkopf | schilddruese,trachea,thyroid cart | endokrin.hormone
+Die Schilddrüse bestimmt das Tempo des Stoffwechsels.
+@a
+Zwei Lappen und ein Isthmus. Follikel speichern die Hormonvorstufe Thyreoglobulin. C-Zellen bilden Calcitonin. An der Rückseite liegen meist vier **Nebenschilddrüsen** (_Glandulae parathyroideae_).
+@l
+Vor und seitlich der Trachea, unterhalb des Schildknorpels. Dahinter verläuft der N. laryngeus recurrens.
+@f
+**T4** (Speicherform) und **T3** (wirksamere Form) steigern Grundumsatz, Herzfrequenz, Wärmebildung und sind für Wachstum und Hirnreifung nötig. Jod ist ein Baustein.
+**Parathormon** hebt den Calciumspiegel: Freisetzung aus Knochen, Rückresorption in der Niere, Aktivierung von Vitamin D.
+N Gesamtcalcium etwa 2,2–2,6 mmol/l, ionisiert etwa 1,15–1,3 mmol/l (Erwachsene, laborabhängig).
+@b
+A. thyroidea superior (aus A. carotis externa) und inferior (aus Truncus thyrocervicalis).
+@n
+Sympathische Fasern der Halsganglien.
+@z
+Schilddrüsenhormone erhöhen die Empfindlichkeit für Katecholamine. Deshalb Tachykardie und Zittern bei Überfunktion.
+@k
+- **Hyperthyreose**: Morbus Basedow, autonome Knoten
+- **Hypothyreose**: meist Hashimoto-Thyreoiditis
+- Hypokalzämie nach Entfernung der Nebenschilddrüsen
+4|**Thyreotoxische Krise**: Tachykardie, Fieber, Bewusstseinsstörung, oft nach Jodbelastung (z. B. Kontrastmittel). Myxödemkoma: Hypothermie, Bradykardie, Hyperkapnie.
+@c
+Hypokalzämie: Kribbeln, Pfötchenstellung, Krämpfe, verlängerte QT-Zeit. Auch **Hyperventilation** senkt das ionisierte Calcium durch Alkalose.
+@r
+Unklare Tachykardie mit Fieber und Unruhe: nach Schilddrüse, Kontrastmittel und Medikamenten (Amiodaron) fragen. Nachblutung nach Schilddrüsenoperation kann den Atemweg verlegen.
+@s
+- T3 und T4 beschleunigen.
+- Parathormon hebt Calcium.
+- Pfötchenstellung passt zu niedrigem ionisiertem Calcium.
+@t
+Hyperthyreose|Schilddrüsenüberfunktion|Hyperthyreosis|Überschuss an Schilddrüsenhormon.|Tachykardie, Gewichtsverlust, Wärmeintoleranz.
+Hypothyreose|Schilddrüsenunterfunktion|Hypothyreosis|Mangel an Schilddrüsenhormon.|Müdigkeit, Kälteempfindlichkeit, Bradykardie.
+Parathormon|Nebenschilddrüsenhormon||Hormon, das den Calciumspiegel anhebt.|Überschuss: Knochenabbau und Nierensteine.
+@q
+? 2 Welche Symptome passen zur Hyperthyreose?
++ Tachykardie, Gewichtsabnahme, Schwitzen :: Der Stoffwechsel ist beschleunigt.
+- Bradykardie, Frieren, Gewichtszunahme :: Das passt zur Hypothyreose.
+- Pfötchenstellung und Krämpfe :: Das passt zu Hypokalzämie.
+- Mondgesicht und Stammfettsucht :: Das passt zum Cushing-Syndrom.
+? 4 Warum kribbeln bei Hyperventilation die Finger?
++ Die Alkalose senkt das ionisierte Calcium :: Mehr Calcium bindet an Albumin, Nerven werden übererregbar.
+- Es fehlt Sauerstoff :: Die Sättigung ist meist hoch.
+- Kalium steigt stark an :: Bei Alkalose sinkt Kalium eher.
+- Der Blutzucker fällt stark :: Hyperventilation senkt ihn nicht relevant.
+L 2 Das Hormon der Nebenschilddrüse heißt [[Parathormon]]. :: Es hebt den Calciumspiegel.
+X 2 T4 ist biologisch wirksamer als T3. :: T3 ist die wirksamere Form. :: T4 wird im Gewebe zu T3 umgewandelt.
+
+## nebenniere | Nebenniere und Stresshormone | 3 | 11 | niere | adrenal,kidney | endokrin.hormone
+Zwei Drüsen in einer: Rinde für Steroide, Mark für Adrenalin.
+@a
+**Rinde** (_Cortex_) in drei Zonen: Zona glomerulosa (**Aldosteron**), fasciculata (**Cortisol**), reticularis (Androgene). **Mark** (_Medulla_): **Adrenalin** und **Noradrenalin**.
+@l
+Den Nieren oben aufsitzend, retroperitoneal.
+@f
+- Cortisol: hebt Blutzucker, hemmt Entzündung, macht Gefäße empfindlich für Katecholamine
+- Aldosteron: hält Natrium und Wasser, scheidet Kalium aus
+- Adrenalin: steigert Herzfrequenz und -kraft, erweitert Bronchien, setzt Glukose frei
+N Cortisol folgt einem Tagesrhythmus: morgens am höchsten, gegen Mitternacht am niedrigsten.
+@b
+Aa. suprarenales superior, media, inferior. Linke Vene in die V. renalis, rechte direkt in die V. cava inferior.
+@n
+Das Mark wird von präganglionären sympathischen Fasern gesteuert.
+@z
+ACTH aus der Hypophyse steuert Cortisol. Aldosteron wird vor allem durch Angiotensin II und Kalium reguliert.
+@k
+- **Cushing-Syndrom**: Cortisolüberschuss, oft durch Medikamente
+- **Morbus Addison**: Mangel an Cortisol und Aldosteron
+- **Phäochromozytom**: Katecholamin bildender Tumor
+@c
+Addison: Müdigkeit, Hypotonie, Hyperpigmentierung, Hyponatriämie, Hyperkaliämie.
+4|Wird eine Langzeittherapie mit Glukokortikoiden abrupt beendet, reicht die eigene Produktion nicht aus: sekundäre Nebenniereninsuffizienz.
+@r
+**Addison-Krise**: Schock, Erbrechen, Bauchschmerz, Bewusstseinsstörung, Hypoglykämie. Notfallausweis suchen. Hydrocortison ist lebensrettend (Gabe nach Freigabe oder Anordnung), dazu Volumen und Blutzuckerkontrolle.
+@s
+- Außen Salz, Zucker, Sex; innen Adrenalin.
+- Cortisol hilft Gefäßen, auf Adrenalin zu reagieren.
+- Schock bei Kortisonpatienten: Addison-Krise bedenken.
+@t
+Cortisol|Stresshormon||Glukokortikoid der Nebennierenrinde.|Überschuss: Cushing-Syndrom.
+Adrenalin|Notfallhormon|Adrenalinum|Katecholamin des Nebennierenmarks (INN: Epinephrin).|Mittel der Wahl bei Anaphylaxie.
+Addison-Krise|akuter Kortisolmangel||Lebensbedrohlicher Mangel an Nebennierenrindenhormonen.|Hydrocortison und Volumen.
+@q
+? 3 Welche Konstellation passt zum Morbus Addison?
++ Hypotonie, Hyponatriämie, Hyperkaliämie :: Aldosteron und Cortisol fehlen.
+- Hypertonie, Hypokaliämie :: Das passt zum Hyperaldosteronismus.
+- Hyperglykämie, Stammfettsucht :: Das passt zum Cushing-Syndrom.
+- Anfallsweise Hypertonie, Kopfschmerz, Schwitzen :: Das passt zum Phäochromozytom.
+? 2 Wo entsteht Adrenalin überwiegend?
++ Nebennierenmark :: Es wird direkt ins Blut abgegeben.
+- Nebennierenrinde :: Dort entstehen Steroidhormone.
+- Hypophyse :: Sie bildet Steuerhormone.
+- Schilddrüse :: Sie bildet T3 und T4.
+L 3 Das Hormon der Zona fasciculata heißt [[Cortisol/Kortisol]]. :: Seine Ausschüttung steuert ACTH.
+X 3 Kortison darf nach Monaten der Einnahme jederzeit abrupt abgesetzt werden. :: Es muss meist langsam reduziert werden. :: Sonst droht eine Nebenniereninsuffizienz.
+
+## blutzucker | Insulin, Glukagon und Diabetes | 2 | 14 | magen | pancrea,liver | leber.pankreas,endokrin.hormone
+Zwei Gegenspieler halten den Blutzucker stabil.
+@a
+β-Zellen der Langerhans-Inseln bilden **Insulin**, α-Zellen **Glukagon**.
+@l
+Die Inseln sind über das Pankreas verteilt, besonders dicht im Schwanz.
+@f
+- Insulin **senkt** den Blutzucker: Aufnahme in Muskel- und Fettzellen (GLUT4), Bildung von Glykogen, Fett und Eiweiß
+- Glukagon **hebt** ihn: Abbau von Leberglykogen, Neubildung von Glukose
+- Weitere Gegenspieler: Adrenalin, Cortisol, Wachstumshormon
+N Nüchternblutzucker (venöses Plasma) unter 100 mg/dl (5,6 mmol/l). Diabetes ab 126 mg/dl (7,0 mmol/l) nüchtern oder HbA1c ≥ 6,5 % (48 mmol/mol), jeweils bestätigt. Umrechnung: mmol/l × 18 ≈ mg/dl.
+@b
+Inselblut fließt über die Pfortader direkt zur Leber.
+@n
+Parasympathikus steigert, Sympathikus (α₂) hemmt die Insulinausschüttung.
+@z
+Insulin verschiebt **Kalium** in die Zellen. Bei Therapie einer Ketoazidose kann Kalium deshalb gefährlich fallen.
+4|Kopplung in der β-Zelle: Glukose → ATP-Anstieg → K⁺(ATP)-Kanal schließt → Depolarisation → Calciumeinstrom → Insulinausschüttung. Sulfonylharnstoffe schließen denselben Kanal und können lang anhaltende Hypoglykämien verursachen.
+@k
+- **Diabetes Typ 1**: Autoimmunzerstörung der β-Zellen, absoluter Insulinmangel
+- **Diabetes Typ 2**: Insulinresistenz mit nachlassender Sekretion
+- **Ketoazidose (DKA)** und **hyperosmolares hyperglykämisches Syndrom (HHS)**
+@c
+Hypoglykämie: Schwitzen, Zittern, Heißhunger, dann Verwirrtheit, Aggressivität, Krampf, Koma. Sie kann einen Schlaganfall nachahmen.
+@r
+! Jeder Mensch mit Bewusstseinsstörung oder neurologischem Defizit bekommt eine Blutzuckermessung.
+Wach und schluckfähig: 15–20 g schnell wirksame Glukose oral. Bewusstlos: nichts in den Mund, Glukose i.v. oder Glukagon nach Qualifikation und Freigabe. Glukagon wirkt schlecht bei leeren Glykogenspeichern.
+@s
+- Insulin senkt, Glukagon hebt.
+- Insulin schiebt Kalium in die Zelle.
+- Bewusstseinsstörung heißt Blutzucker messen.
+@t
+Insulin|Blutzucker senkendes Hormon|Insulinum|Hormon der β-Zellen, fördert Glukoseaufnahme.|Mangel oder Resistenz: Diabetes mellitus.
+Glukagon|Gegenspieler des Insulins|Glucagonum|Hormon der α-Zellen, hebt den Blutzucker.|Notfallmedikament bei Hypoglykämie.
+Hypoglykämie|Unterzuckerung|Hypoglycaemia|Blutzucker unter 70 mg/dl (3,9 mmol/l); schwer: fremde Hilfe nötig.|Bewusstseinsstörung, Krampfanfall.
+Ketoazidose|Übersäuerung durch Ketonkörper|Ketoacidosis|Entgleisung bei Insulinmangel mit Hyperglykämie, Ketonen und Azidose.|Kußmaul-Atmung, Acetongeruch.
+@q
+? 1 Welche Wirkung hat Insulin?
++ Es senkt den Blutzucker :: Muskel- und Fettzellen nehmen mehr Glukose auf.
+- Es hebt den Blutzucker :: Das bewirkt Glukagon.
+- Es baut Leberglykogen ab :: Das bewirkt Glukagon.
+- Es bildet Ketonkörper :: Insulin hemmt deren Bildung.
+? 3 Ein Diabetiker ist verwirrt und schwitzt, BZ 38 mg/dl, er kann schlucken. Was ist sinnvoll?
++ 15–20 g schnell wirksame Glukose trinken oder essen lassen :: Er ist wach und schluckfähig; danach Kontrolle nach etwa 15 Minuten.
+- Insulin spritzen :: Das würde den Zucker weiter senken.
+- Abwarten :: Hypoglykämie schädigt das Gehirn.
+- Schokolade als erste Wahl geben :: Fett verzögert die Aufnahme.
+L 2 Glukagon baut in der Leber [[Glykogen]] ab. :: So wird Glukose freigesetzt.
+X 3 Glukagon wirkt bei jeder Hypoglykämie zuverlässig. :: Bei leeren Glykogenspeichern wirkt es schlecht. :: Zum Beispiel nach langem Fasten, bei Alkohol oder Leberkrankheit.
+R 4 Ordne die Insulinfreisetzung :: Glukose gelangt in die β-Zelle > ATP steigt > Kaliumkanal schließt > Zelle depolarisiert > Calcium strömt ein > Insulin wird ausgeschüttet :: Sulfonylharnstoffe setzen am Kaliumkanal an.

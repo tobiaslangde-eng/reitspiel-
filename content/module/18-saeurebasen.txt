@@ -1,0 +1,95 @@
+# saeurebasen | Säure-Basen-Haushalt | Aequilibrium acidi et basici | schema:puffer | Physiologie | atmung,niere | physio,patho,herold,nfs
+Lunge und Niere halten den pH-Wert in einem engen Bereich.
+
+## puffer | pH-Wert, Puffer und Regulation | 3 | 12 | schema:puffer | lung,kidney | atmung.gasaustausch,niere.nephron
+Schon kleine pH-Änderungen stören Enzyme, Herz und Gefäße.
+@a
+N Arterielle Werte: pH 7,35–7,45; paCO₂ 35–45 mmHg; Standardbicarbonat 22–26 mmol/l; Base Excess −2 bis +3 mmol/l.
+Der pH ist der negative dekadische Logarithmus der H⁺-Konzentration: niedriger pH heißt mehr Säure.
+@f
+Drei Verteidigungslinien:
+- **Puffer** (sofort): Bicarbonat, Hämoglobin, Proteine, Phosphat
+- **Lunge** (Minuten): Abatmung von CO₂
+- **Niere** (Stunden bis Tage): Ausscheidung von H⁺, Rückgewinnung von Bicarbonat
+Kernreaktion: **CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻**
+4|Henderson-Hasselbalch: pH = 6,1 + log ( [HCO₃⁻] / (0,03 × pCO₂) ). Normal: 24 / (0,03 × 40) = 20, log 20 ≈ 1,3, pH 7,4.
+@z
+Azidose erleichtert die Sauerstoffabgabe (Rechtsverschiebung) und hebt Kalium im Serum. Schwere Azidose schwächt das Herz und die Wirkung von Katecholaminen.
+@k
+- Azidose: pH < 7,35
+- Alkalose: pH > 7,45
+@c
+Mehr CO₂ bedeutet mehr Säure. Wer schlecht atmet, wird sauer.
+@r
+Die Atemfrequenz ist ein Fenster zum Säure-Basen-Haushalt: Tiefe, schnelle **Kußmaul-Atmung** ohne Atemwegserkrankung weist auf metabolische Azidose hin.
+@s
+- Lunge regelt CO₂, Niere Bicarbonat.
+- Puffer wirken sofort, Lunge in Minuten, Niere in Tagen.
+- pH 7,35 bis 7,45.
+@t
+Azidose|Übersäuerung|Acidosis|pH unter 7,35 im arteriellen Blut.|Respiratorisch oder metabolisch.
+Alkalose|Untersäuerung|Alkalosis|pH über 7,45 im arteriellen Blut.|Häufig durch Hyperventilation oder Erbrechen.
+Bicarbonat|Hydrogencarbonat||Wichtigste Pufferbase des Blutes.|Erniedrigt bei metabolischer Azidose.
+Kußmaul-Atmung|vertiefte Atmung||Tiefe, regelmäßige Atmung zum Ausgleich einer metabolischen Azidose.|Typisch bei Ketoazidose.
+@q
+? 3 Wie reagiert die Lunge auf eine metabolische Azidose?
++ Sie atmet mehr CO₂ ab :: Atemfrequenz und Atemtiefe steigen.
+- Sie hält CO₂ zurück :: Das würde die Azidose verstärken.
+- Sie bildet Bicarbonat :: Das leistet die Niere.
+- Sie reagiert erst nach Tagen :: Sie reagiert in Minuten.
+R 3 Ordne die Regulationsmechanismen nach Geschwindigkeit :: Puffersysteme im Blut > Atmung > Niere :: Sekunden, Minuten, Tage.
+L 3 Der normale arterielle pH-Wert liegt zwischen 7,35 und [[7,45]]. :: Darüber spricht man von Alkalose.
+X 3 Hyperventilation macht das Blut sauer. :: Hyperventilation senkt CO₂ und führt zur Alkalose. :: CO₂ wirkt als Säurebildner.
+
+## stoerungen | Störungen erkennen und Blutgase lesen | 4 | 14 | schema:puffer | lung,kidney | saeurebasen.puffer
+Vier Grundstörungen, ein klares Vorgehen.
+@a
+- **Respiratorische Azidose**: pH ↓, pCO₂ ↑
+- **Respiratorische Alkalose**: pH ↑, pCO₂ ↓
+- **Metabolische Azidose**: pH ↓, HCO₃⁻ ↓
+- **Metabolische Alkalose**: pH ↑, HCO₃⁻ ↑
+@f
+Auswertung in vier Schritten:
+- pH: sauer, normal oder alkalisch?
+- pCO₂: erklärt es den pH?
+- Bicarbonat / BE: erklärt es den pH?
+- Kompensation: verändert sich der andere Wert gegensteuernd?
+4|**Anionenlücke** = Na⁺ − (Cl⁻ + HCO₃⁻), normal etwa 8–12 mmol/l (methodenabhängig). Erhöht bei Laktat, Ketonkörpern, Urämie, Vergiftungen (Methanol, Ethylenglykol, Salicylate). Normal bei Bicarbonatverlust durch Durchfall.
+5|Winter-Formel zur erwarteten Kompensation bei metabolischer Azidose: pCO₂ ≈ 1,5 × HCO₃⁻ + 8 (± 2) mmHg.
+@z
+Kompensation bringt den pH in Richtung Norm, aber normalerweise nicht vollständig zurück.
+@k
+- Respiratorische Azidose: Opioide, COPD, Atemerschöpfung
+- Respiratorische Alkalose: Angst, Schmerz, Lungenembolie, Höhe, frühe Sepsis
+- Metabolische Azidose: Schock, Ketoazidose, Nierenversagen, Durchfall
+- Metabolische Alkalose: Erbrechen, Diuretika
+@c
+Beispiel: pH 7,18; pCO₂ 22; HCO₃⁻ 8 → metabolische Azidose mit respiratorischer Kompensation.
+@r
+Hyperventilation ist eine **Ausschlussdiagnose**. Erst Lungenembolie, Herzinfarkt, Sepsis und Azidose bedenken. Tütenrückatmung wird wegen Hypoxiegefahr nicht empfohlen; ruhige Atemanleitung hilft.
+@s
+- Passt pCO₂ zur Richtung, ist die Störung respiratorisch.
+- Passt Bicarbonat, ist sie metabolisch.
+- Hyperventilation kann ein Ausgleich sein, nicht die Krankheit.
+@t
+BGA|Blutgasanalyse||Messung von pH, Gasen, Bicarbonat und oft Laktat und Elektrolyten.|Grundlage der Beatmungssteuerung.
+Base Excess|Basenüberschuss||Menge an Säure oder Base, die den pH auf 7,4 bringt.|Negativ bei metabolischer Azidose.
+Kompensation|Gegenregulation||Ausgleichende Reaktion des nicht betroffenen Systems.|Kußmaul-Atmung ist ein Beispiel.
+@q
+? 4 pH 7,25; pCO₂ 68 mmHg; HCO₃⁻ 28 mmol/l. Diagnose?
++ Respiratorische Azidose :: CO₂ ist hoch und erklärt den niedrigen pH; Bicarbonat steigt gegenregulatorisch.
+- Metabolische Azidose :: Dann wäre Bicarbonat niedrig.
+- Respiratorische Alkalose :: pH wäre hoch, CO₂ niedrig.
+- Metabolische Alkalose :: pH wäre hoch.
+? 4 pH 7,18; pCO₂ 22 mmHg; HCO₃⁻ 8 mmol/l. Diagnose?
++ Metabolische Azidose mit respiratorischer Kompensation :: Bicarbonat ist niedrig, CO₂ wird abgeatmet.
+- Respiratorische Azidose :: CO₂ wäre hoch.
+- Respiratorische Alkalose :: pH wäre hoch.
+- Normalbefund :: Alle Werte sind verändert.
+? 3 Starkes Erbrechen führt eher zu
++ Metabolischer Alkalose :: Salzsäure geht verloren.
+- Metabolischer Azidose :: Sie entsteht eher bei Durchfall.
+- Respiratorischer Azidose :: Sie entsteht bei Hypoventilation.
+- Keiner Veränderung :: Der Säureverlust ist wirksam.
+X 3 Bei Hyperventilation ist die Rückatmung in eine Plastiktüte Standard. :: Sie wird wegen Hypoxiegefahr nicht empfohlen. :: Zudem kann eine schwere Krankheit Ursache sein.
+L 4 Bei Ketoazidose ist die [[Anionenlücke]] erhöht. :: Ketonkörper sind ungemessene Anionen.

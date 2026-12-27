@@ -1,0 +1,149 @@
+# verdauung | Verdauungssystem | Systema digestorium | verdauung | Organsysteme | orientierung | prometheus,physio,herold,nfs
+Auf rund sechs bis acht Metern wird Nahrung zerlegt, aufgenommen und entsorgt.
+
+## magen | Mund, Speiseröhre und Magen | 1 | 12 | magen | esophagus,stomach,duodenum | orientierung.regionen
+Der obere Verdauungstrakt zerkleinert, transportiert und säuert.
+@a
+Mundhöhle (_Cavitas oris_), Rachen (_Pharynx_), Speiseröhre (_Oesophagus_, etwa 25 cm), Magen (_Gaster_) mit **Kardia**, **Fundus**, **Korpus**, **Antrum** und **Pylorus**. Wandschichten: Mukosa, Submukosa, Muskularis, Serosa bzw. Adventitia.
+@l
+Die Speiseröhre verläuft hinter der Trachea und tritt bei Th10 durch das Zwerchfell. Der Magen liegt im linken Oberbauch.
+@f
+Speichel beginnt mit der Stärkespaltung (Amylase). Peristaltik transportiert den Bissen. Im Magen:
+- **Belegzellen** bilden Salzsäure und Intrinsic Factor
+- **Hauptzellen** bilden Pepsinogen
+- **Nebenzellen** bilden schützenden Schleim
+N Magen-pH nüchtern etwa 1–2.
+4|Säuresekretion wird durch Acetylcholin (M₃), Gastrin (CCK₂) und Histamin (H₂) gesteigert. Endstrecke ist die H⁺/K⁺-ATPase, Angriffspunkt der Protonenpumpenhemmer.
+@b
+Magen: Äste des **Truncus coeliacus** (A. gastrica sinistra, dextra, Aa. gastroomentales). Venöser Abfluss zur Pfortader.
+@n
+N. vagus fördert, Sympathikus hemmt.
+@z
+Intrinsic Factor wird für die Aufnahme von Vitamin B12 im terminalen Ileum gebraucht. Fehlt er, entsteht eine perniziöse Anämie.
+@k
+- Refluxkrankheit
+- **Ulkus**: häufig durch _Helicobacter pylori_ oder NSAR
+- **Ösophagusvarizenblutung** bei Pfortaderhochdruck
+@c
+Obere gastrointestinale Blutung: Bluterbrechen (**Hämatemesis**), kaffeesatzartiges Erbrechen, Teerstuhl (**Meläna**).
+@r
+Bluterbrechen: Aspirationsschutz, Schockzeichen beachten, zwei großlumige Zugänge und Volumen nach Kompetenz, zügiger Transport in Klinik mit Endoskopie. Nach Blutverdünnern und Leberkrankheit fragen.
+! Oberbauchschmerz kann ein Hinterwandinfarkt sein: EKG schreiben.
+@s
+- Belegzellen: Säure und Intrinsic Factor.
+- Teerstuhl weist meist auf eine obere Blutung.
+- Oberbauchschmerz braucht auch ein EKG.
+@t
+Peristaltik|Wellenbewegung der Hohlorgane|Peristalsis|Fortlaufende Muskelwelle zum Transport des Inhalts.|Fehlt bei paralytischem Ileus.
+Hämatemesis|Bluterbrechen|Haematemesis|Erbrechen von Blut.|Zeichen der oberen gastrointestinalen Blutung.
+Meläna|Teerstuhl|Melaena|Schwarzer, glänzender, übel riechender Stuhl durch verdautes Blut.|Meist obere gastrointestinale Blutung.
+Ulkus|Geschwür|Ulcus|Schleimhautdefekt bis in tiefere Schichten.|Blutung und Perforation.
+@q
+? 2 Welche Zellen bilden Salzsäure?
++ Belegzellen :: Sie bilden auch den Intrinsic Factor.
+- Hauptzellen :: Sie bilden Pepsinogen.
+- Nebenzellen :: Sie bilden Schleim.
+- G-Zellen :: Sie bilden Gastrin.
+? 3 Kaffeesatzartiges Erbrechen entsteht durch
++ Kontakt von Blut mit Magensäure :: Hämoglobin wird zu dunklem Hämatin.
+- Gallefluss in den Magen :: Er färbt grünlich-gelb.
+- Kaffeekonsum :: Er ist nicht die medizinische Ursache.
+- Blutung aus dem Enddarm :: Sie zeigt sich meist als frisches Blut im Stuhl.
+L 2 Vitamin B12 braucht für die Aufnahme den [[Intrinsic]] Factor. :: Er stammt aus den Belegzellen.
+R 1 Ordne den Weg der Nahrung :: Mund > Rachen > Speiseröhre > Magen > Zwölffingerdarm > Leerdarm > Krummdarm > Dickdarm > Mastdarm :: Die Hauptaufnahme der Nährstoffe erfolgt im Dünndarm.
+X 2 Oberbauchschmerz mit Übelkeit schließt eine Herzursache aus. :: Ein Hinterwandinfarkt kann sich als Oberbauchschmerz zeigen. :: Deshalb gehört ein 12-Kanal-EKG dazu.
+
+## duenndarm | Dünndarm und Resorption | 2 | 11 | darm | duodenum,jejunum,ileum | verdauung.magen
+Hier gelangt Nahrung ins Blut.
+@a
+**Duodenum** (etwa 25–30 cm), **Jejunum**, **Ileum**. Falten, Zotten und Mikrovilli vergrößern die Oberfläche auf mindestens 30 m² (neuere Messungen; ältere Bücher nennen bis 200 m²).
+@l
+Das Duodenum umrahmt C-förmig den Pankreaskopf und liegt großteils retroperitoneal. Jejunum und Ileum hängen beweglich am Mesenterium.
+@f
+- Kohlenhydrate werden zu Einfachzuckern, Eiweiß zu Aminosäuren und kurzen Peptiden, Fette zu Fettsäuren und Monoglyzeriden
+- Zucker und Aminosäuren gelangen in die **Pfortader**
+- Langkettige Fette gelangen als Chylomikronen in die **Lymphe**
+4|Glukose und Galaktose: SGLT1 (natriumabhängig), Fruktose: GLUT5. Darauf beruht die orale Rehydratationslösung: Glukose zieht Natrium und Wasser mit.
+@b
+**A. mesenterica superior**; das obere Duodenum wird auch aus dem Truncus coeliacus versorgt.
+@n
+Eigenes enterisches Nervensystem (Plexus myentericus und submucosus), moduliert durch Vagus und Sympathikus.
+@z
+Orte der Aufnahme: Eisen und Calcium im Duodenum, Folsäure im Jejunum, Vitamin B12 und Gallensäuren im terminalen Ileum.
+@k
+- Zöliakie
+- Morbus Crohn
+- **Mesenterialischämie**
+- Mechanischer Ileus, oft durch Verwachsungen
+@c
+Mesenterialinfarkt: starker Schmerz bei anfangs weichem Bauch, danach ein trügerisch beschwerdeärmeres Intervall, dann Peritonitis. Vorhofflimmern ist ein Risikofaktor.
+@r
+Ileuszeichen: kolikartiger Schmerz, Erbrechen, geblähter Bauch, Stuhl- und Windverhalt. Nüchtern lassen, Flüssigkeitsverlust beachten.
+@s
+- Zucker und Aminosäuren zur Leber, Fette in die Lymphe.
+- B12 im terminalen Ileum.
+- Schmerz stärker als Befund: an Mesenterialischämie denken.
+@t
+Duodenum|Zwölffingerdarm|Duodenum|Erster Abschnitt des Dünndarms.|Mündung von Gallen- und Pankreasgang.
+Resorption|Aufnahme|Resorptio|Aufnahme von Stoffen durch eine Schleimhaut.|Gestört bei Zöliakie.
+Ileus|Darmverschluss|Ileus|Unterbrechung der Darmpassage, mechanisch oder paralytisch.|Akutes Abdomen.
+Mesenterium|Gekröse|Mesenterium|Bauchfellduplikatur mit Gefäßen und Nerven des Dünndarms.|Gefäßverschluss führt zum Darminfarkt.
+@q
+? 2 Wohin gelangen langkettige Fette nach der Resorption zuerst?
++ In die Lymphe :: Als Chylomikronen gelangen sie über den Ductus thoracicus ins Blut.
+- In die Pfortader :: Dorthin gelangen Zucker und Aminosäuren.
+- Direkt in die Gallenblase :: Dort wird Galle gespeichert.
+- In den Harn :: Fette werden nicht so ausgeschieden.
+? 4 Warum enthält orale Rehydratationslösung Glukose?
++ Sie fördert über SGLT1 die Natrium- und Wasseraufnahme :: Der Cotransport funktioniert auch bei vielen Durchfallerkrankungen.
+- Sie verändert nur den Geschmack :: Sie hat eine transportphysiologische Aufgabe.
+- Sie tötet Bakterien :: Sie wirkt nicht antibakteriell.
+- Sie hemmt die Peristaltik :: Das tut sie nicht.
+L 2 Vitamin B12 wird im terminalen [[Ileum]] aufgenommen. :: Nach Entfernung dieses Abschnitts ist eine Ersatztherapie nötig.
+X 3 Ein Mesenterialinfarkt zeigt von Beginn an einen brettharten Bauch. :: Anfangs ist der Bauch trotz starker Schmerzen oft weich. :: Abwehrspannung entsteht erst mit der Peritonitis.
+
+## dickdarm | Dickdarm und Rektum | 2 | 10 | darm | colon,appendix,rectum,taenia | verdauung.duenndarm
+Der Dickdarm gewinnt Wasser zurück und beherbergt Billionen Bakterien.
+@a
+**Zäkum** mit **Appendix vermiformis**, Colon ascendens, transversum, descendens, sigmoideum, Rektum, Analkanal. Kennzeichen: Tänien, Haustren, Appendices epiploicae.
+@l
+Colon ascendens und descendens liegen sekundär retroperitoneal, Colon transversum und Sigma intraperitoneal.
+@f
+Aufnahme von Wasser und Elektrolyten, Speicherung und Entleerung. Bakterien bilden kurzkettige Fettsäuren und Vitamin K.
+@b
+A. mesenterica superior bis nahe der linken Flexur, danach A. mesenterica inferior. Dazwischen liegt eine gefäßschwache Zone (Griffith-Punkt).
+@n
+Bis zur linken Flexur N. vagus, danach parasympathisch S2–S4.
+@z
+Der innere Schließmuskel arbeitet unwillkürlich, der äußere willkürlich (N. pudendus).
+@k
+- **Appendizitis**
+- **Divertikulitis** („Linksseitenappendizitis“)
+- Kolorektales Karzinom
+- Colitis ulcerosa
+@c
+Appendizitis: Schmerz wandert vom Oberbauch oder Nabel in den rechten Unterbauch. Zeichen: McBurney, Lanz, Blumberg, Rovsing, Psoaszeichen.
+4|Der anfänglich diffuse Schmerz ist viszeral (Segment Th10). Erst die Reizung des parietalen Peritoneums macht ihn lokalisierbar.
+@r
+Akutes Abdomen: schonende Lagerung mit angewinkelten Beinen, nüchtern lassen, Analgesie nach Freigabe. Angemessene Schmerztherapie verschleiert die Diagnose nicht wesentlich.
+@s
+- Wandernder Schmerz spricht für Appendizitis.
+- Divertikulitis meist links unten.
+- Äußerer Schließmuskel willkürlich, innerer nicht.
+@t
+Appendix vermiformis|Wurmfortsatz|Appendix vermiformis|Lymphgewebsreicher Anhang des Blinddarms.|Entzündung: Appendizitis.
+Sigma|S-förmiger Dickdarmabschnitt|Colon sigmoideum|Letzter Abschnitt des Kolons vor dem Rektum.|Häufigster Ort der Divertikulitis.
+Akutes Abdomen|akuter Bauch|Abdomen acutum|Plötzlich einsetzende, starke Bauchschmerzen mit möglicher Lebensgefahr.|Rasche Klinikeinweisung.
+@q
+? 2 Typischer Schmerzverlauf bei Appendizitis?
++ Beginn um den Nabel, später rechter Unterbauch :: Erst viszeraler, dann somatischer Schmerz.
+- Beginn im linken Unterbauch :: Das spricht eher für Divertikulitis.
+- Gürtelförmig in den Rücken :: Das spricht für Pankreatitis.
+- Kolikartig rechts oben mit Schulterausstrahlung :: Das spricht für Gallenkolik.
+? 1 Was ist eine Hauptaufgabe des Dickdarms?
++ Aufnahme von Wasser und Elektrolyten :: So wird der Stuhl eingedickt.
+- Bildung von Magensäure :: Das geschieht im Magen.
+- Bildung von Insulin :: Das geschieht im Pankreas.
+- Aufnahme der meisten Fette :: Das geschieht im Dünndarm.
+L 2 Der willkürliche äußere Schließmuskel wird vom Nervus [[pudendus]] versorgt. :: Er entspringt S2 bis S4.
+X 3 Schmerzmittel sind bei akutem Abdomen vor der Diagnose grundsätzlich verboten. :: Eine angemessene Analgesie ist sinnvoll und beeinträchtigt die Diagnostik nicht wesentlich. :: Die Gabe erfolgt nach Freigabe oder Anordnung.

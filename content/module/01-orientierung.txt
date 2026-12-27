@@ -1,0 +1,135 @@
+# orientierung | Lage- und Richtungsbezeichnungen | Termini generales | lage | Grundlagen | - | prometheus,ta2,nfs
+Die gemeinsame Sprache der Medizin: Wer Richtungen, Ebenen und Regionen eindeutig benennt, vermeidet Fehler bei Untersuchung, Übergabe und Dokumentation.
+
+## richtungen | Richtungsbezeichnungen | 1 | 8 | lage | haut,skelett | -
+Alle Bezeichnungen gelten für die anatomische Normalposition und immer aus Sicht des Patienten, nicht des Betrachters.
+@a
+Bezugspunkt ist die **anatomische Normalposition**: aufrechter Stand, Blick nach vorn, Arme hängend, Handflächen nach vorn, Füße parallel.
+- **kranial** (kopfwärts) und **kaudal** (steißwärts)
+- **ventral / anterior** (bauchwärts, vorn) und **dorsal / posterior** (rückenwärts, hinten)
+- **medial** (zur Mitte) und **lateral** (zur Seite)
+- **proximal** (rumpfnah) und **distal** (rumpffern), nur an den Gliedmaßen
+- **superfizial** (oberflächlich) und **profund** (tief)
+@l
+Am Unterarm ersetzt man medial und lateral oft durch **ulnar** (Kleinfingerseite) und **radial** (Daumenseite), am Unterschenkel durch **tibial** und **fibular**. An Hand und Fuß heißen die Flächen **palmar** und **plantar**.
+@f
+Richtungsbegriffe beschreiben Beziehungen, keine festen Orte: Der Ellenbogen liegt distal der Schulter, aber proximal des Handgelenks.
+4|Am Gehirn ändert sich die Achse: Oberhalb des Mittelhirns ist die Forel-Achse gegenüber der Meynert-Achse des Hirnstamms um etwa 90° bis 110° abgeknickt. Deshalb bedeutet „dorsal“ am Großhirn oben, am Hirnstamm hinten. Zur Stirn hin sagt man dort **rostral**.
+@z
+Die Begriffe stecken in vielen Strukturnamen: _A. tibialis anterior_, _V. cava superior_, _M. vastus lateralis_.
+@k
+Lagebegriffe beschreiben auch Krankheitsbilder: proximale Femurfraktur, distale Radiusfraktur, laterale Schenkelhalsfraktur.
+@c
+Rechts und links werden immer aus Patientensicht angegeben. Seitenverwechslungen gehören zu den vermeidbaren Fehlern in der Medizin.
+@r
+In der Übergabe eindeutig formulieren: „offene Fraktur rechter Unterschenkel, distales Drittel, ventral“. So weiß die Zielklinik ohne Rückfrage, was sie erwartet.
+@s
+- Bezug ist immer die Normalposition und die Seite des Patienten.
+- Proximal und distal gehören zu den Gliedmaßen.
+- Ulnar, radial, palmar und plantar machen Angaben an Arm und Fuß eindeutig.
+@t
+kranial|kopfwärts|cranialis|Richtungsangabe zum Kopf hin; Gegenteil: kaudal.|Beschreibt z. B. die Ausbreitung von Schmerz oder Ödem.
+kaudal|steißwärts|caudalis|Richtungsangabe zum unteren Körperende.|
+proximal|rumpfnah|proximalis|An Gliedmaßen näher am Rumpf gelegen; Gegenteil: distal.|Ein Tourniquet wird proximal der Blutung angelegt.
+distal|rumpffern|distalis|An Gliedmaßen weiter vom Rumpf entfernt.|DMS-Kontrolle erfolgt distal der Verletzung.
+dorsal|rückenwärts|dorsalis|Zur Rückseite gelegen; an der Hand der Handrücken.|
+@q
+? 1 Ein Patient hat eine Wunde am Handgelenk. Wo liegt sie im Verhältnis zum Ellenbogen?
++ distal :: Das Handgelenk ist weiter vom Rumpf entfernt als der Ellenbogen.
+- proximal :: Proximal bedeutet näher am Rumpf. Das träfe auf den Oberarm zu.
+- medial :: Medial beschreibt die Nähe zur Körpermitte, nicht die Position entlang der Gliedmaße.
+- kranial :: Kranial wird am Rumpf verwendet. An Gliedmaßen nutzt man proximal und distal.
+L 1 Die Daumenseite des Unterarms wird als [[radial]] bezeichnet. :: Der Radius (Speiche) liegt auf der Daumenseite.
+X 1 Rechts und links werden in der Medizin aus Sicht des Untersuchers angegeben. :: Rechts und links werden aus Sicht des Patienten angegeben. :: Steht der Patient dem Untersucher gegenüber, liegt seine rechte Seite links im Blickfeld.
+R 1 Ordne von proximal nach distal :: Schulter > Oberarm > Ellenbogen > Unterarm > Handgelenk > Finger :: Proximal liegt rumpfnah, distal rumpffern.
+
+## ebenen | Körperebenen, Achsen und Bewegungen | 1 | 9 | skelett | skelett | orientierung.richtungen
+Drei Ebenen und drei Achsen genügen, um jede Bewegung und jedes Schnittbild zu beschreiben.
+@a
+- **Sagittalebene**: teilt in rechts und links; die Mitte heißt **Mediansagittalebene**
+- **Frontalebene (Koronarebene)**: teilt in vorn und hinten
+- **Transversalebene (Horizontal-, Axialebene)**: teilt in oben und unten
+Die Achsen heißen longitudinal (senkrecht), sagittal (von vorn nach hinten) und transversal (von rechts nach links).
+@l
+Jede Bewegung läuft in einer Ebene um die Achse, die senkrecht auf dieser Ebene steht.
+@f
+- **Flexion / Extension**: Beugung und Streckung um die transversale Achse
+- **Abduktion / Adduktion**: Abspreizen und Heranführen um die sagittale Achse
+- **Innen- / Außenrotation**: Drehung um die Längsachse
+- **Pronation / Supination**: Umwendbewegung von Unterarm und Fuß
+- **Anteversion / Retroversion**: Heben des Arms oder Beins nach vorn und hinten
+4|Die Neutral-Null-Methode dokumentiert Bewegungsumfänge als drei Zahlen. Beispiel gesundes Knie: Extension/Flexion 5–0–140°. Eine Streckhemmung von 10° schreibt man 0–10–140°.
+@z
+CT-Bilder liegen meist axial vor. Man betrachtet sie wie vom Fußende aus: Die rechte Patientenseite liegt links im Bild.
+@k
+Fehlstellungen beschreibt man in Ebenen: Varus und Valgus (Frontalebene), Ante- und Rekurvation (Sagittalebene).
+@c
+Auffällige Position bei Schenkelhalsfraktur: Bein **verkürzt und außenrotiert**. Bei hinterer Hüftluxation dagegen meist verkürzt, adduziert und innenrotiert.
+@r
+Fehlstellung vor der Immobilisation beschreiben und dokumentieren. Vor und nach jeder Schienung Durchblutung, Motorik und Sensibilität (DMS) prüfen.
+@s
+- Sagittal, frontal und transversal sind die drei Grundebenen.
+- Jede Bewegung hat eine Gegenbewegung.
+- Axiale CT-Bilder sind seitenverkehrt zum Betrachter.
+@t
+Sagittalebene|Pfeilebene|Planum sagittale|Senkrechte Ebene, die den Körper in rechte und linke Anteile teilt.|
+Transversalebene|Querebene|Planum transversum|Waagerechte Ebene, teilt in obere und untere Anteile.|Standardebene der Computertomografie.
+Abduktion|Abspreizen|Abductio|Bewegung einer Gliedmaße von der Körpermitte weg.|Schmerzhafter Bogen bei Rotatorenmanschettenschaden.
+Supination|Auswärtsdrehung|Supinatio|Drehung des Unterarms, bis die Handfläche nach oben zeigt.|
+@q
+? 1 Welche Ebene teilt den Körper in vorn und hinten?
++ Frontalebene :: Sie verläuft parallel zur Stirn (lateinisch frons).
+- Sagittalebene :: Sie teilt in rechts und links.
+- Transversalebene :: Sie teilt in oben und unten.
+- Medianebene :: Sie ist die mittlere Sagittalebene.
+? 2 Ein Bein liegt nach einem Sturz verkürzt und außenrotiert. Woran denkst du zuerst?
++ Schenkelhals- oder pertrochantäre Fraktur :: Der Muskelzug verkürzt das Bein, das Eigengewicht dreht es nach außen.
+- Hintere Hüftluxation :: Dabei steht das Bein typischerweise innenrotiert und adduziert.
+- Sprunggelenksfraktur :: Sie verändert die Stellung des Fußes, nicht die Beinlänge.
+- Patellaluxation :: Sie zeigt eine seitlich verlagerte Kniescheibe bei gebeugtem Knie.
+L 1 Das Heranführen einer Gliedmaße an den Körper heißt [[Adduktion]]. :: ad = heran, ab = weg.
+X 2 Auf einem axialen CT-Bild liegt die Leber links im Bild, weil das Bild versehentlich gespiegelt ist. :: Die Leber liegt links im Bild, weil man vereinbarungsgemäß von den Füßen her auf den Patienten schaut. :: Rechts im Körper erscheint links im Bild.
+
+## regionen | Körperhöhlen und Oberflächenanatomie | 2 | 10 | thorax | organe,skelett | orientierung.richtungen
+Wer weiß, was unter der Haut liegt, kann Schmerz und Verletzung einem Organ zuordnen.
+@a
+- **Brusthöhle** (_Cavitas thoracis_): zwei Pleurahöhlen und dazwischen das Mediastinum mit Herz, großen Gefäßen, Trachea und Ösophagus
+- **Bauchhöhle** (_Cavitas abdominalis_): vom Peritoneum ausgekleidet
+- **Retroperitonealraum**: Nieren, Harnleiter, Aorta, V. cava inferior, große Teile von Pankreas und Duodenum
+- **Beckenhöhle**: Blase, Rektum, innere Geschlechtsorgane
+@l
+Vier Quadranten gliedern den Bauch. Rechts oben: Leber, Gallenblase. Links oben: Magen, Milz. Rechts unten: Appendix, Zäkum. Links unten: Sigma.
+@f
+Orientierungslinien am Thorax sind Medioklavikularlinie (MCL), vordere, mittlere und hintere Axillarlinie. Die Rippen zählt man vom **Angulus sterni** aus: Dort setzt die 2. Rippe an, darunter liegt der 2. Interkostalraum.
+@z
+Das Zwerchfell steht bei Ausatmung vorn rechts bis etwa auf Höhe der 4. Rippe. Eine Stichwunde unterhalb der Mamille kann daher Brust- **und** Bauchorgane verletzen.
+@k
+- Peritonitis: Abwehrspannung, Loslassschmerz
+- Retroperitoneale Blutung: oft weicher Bauch trotz Schock
+@c
+**Übertragener Schmerz (Head-Zonen):** Organe und Hautareale teilen sich Rückenmarkssegmente. Beispiele: Herz in den linken Arm, Gallenblase in die rechte Schulter, Milz in die linke Schulter (Kehr-Zeichen).
+4|Der McBurney-Punkt liegt auf der Linie zwischen Nabel und rechter Spina iliaca anterior superior, am Übergang vom äußeren zum mittleren Drittel.
+@r
+Schmerz einem Quadranten zuordnen, alle vier Quadranten vorsichtig palpieren und beim schmerzhaften zuletzt beginnen. Bei bretthartem Bauch, Schockzeichen oder Pulsationen: zügiger Transport.
+@s
+- Mediastinum liegt zwischen den Lungen, Retroperitoneum hinter der Bauchhöhle.
+- Der Angulus sterni zeigt die 2. Rippe.
+- Penetrierende Verletzungen am unteren Thorax gelten bis zum Beweis des Gegenteils als Zweihöhlenverletzung.
+@t
+Mediastinum|Mittelfellraum|Mediastinum|Raum zwischen beiden Pleurahöhlen mit Herz, Gefäßen, Trachea und Ösophagus.|Verlagerung beim Spannungspneumothorax.
+Peritoneum|Bauchfell|Peritoneum|Seröse Haut, die Bauchhöhle und Organe überzieht.|Entzündung (Peritonitis) führt zu Abwehrspannung.
+Retroperitoneum|Raum hinter dem Bauchfell|Spatium retroperitoneale|Bindegewebsraum hinter der Bauchhöhle mit Nieren und großen Gefäßen.|Kann große Blutmengen aufnehmen, ohne dass der Bauch hart wird.
+Angulus sterni|Brustbeinwinkel|Angulus sterni|Tastbare Kante zwischen Manubrium und Corpus sterni auf Höhe der 2. Rippe.|Ausgangspunkt zum Zählen der Rippen.
+@q
+? 2 Welches Organ liegt retroperitoneal?
++ Niere :: Nieren, Harnleiter und große Gefäße liegen hinter der Bauchhöhle.
+- Milz :: Sie liegt intraperitoneal im linken Oberbauch.
+- Magen :: Er liegt intraperitoneal.
+- Jejunum :: Es hängt am Mesenterium in der Bauchhöhle.
+? 1 Schmerz im rechten Unterbauch passt am ehesten zu
++ Appendizitis :: Der Wurmfortsatz liegt meist im rechten Unterbauch.
+- Milzruptur :: Die Milz liegt links oben.
+- Gallenkolik :: Die Gallenblase liegt rechts oben.
+- Sigmadivertikulitis :: Das Sigma liegt links unten.
+L 2 Am Angulus sterni setzt die [[zweite/2./2]] Rippe an. :: Von dort aus zählt man die Interkostalräume.
+X 3 Ein weicher Bauch schließt eine bedrohliche innere Blutung aus. :: Eine retroperitoneale Blutung kann trotz weichem Bauch lebensbedrohlich sein. :: Das Retroperitoneum liegt außerhalb der Bauchhöhle und reizt das Bauchfell nicht direkt.

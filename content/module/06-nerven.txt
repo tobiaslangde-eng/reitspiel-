@@ -1,0 +1,247 @@
+# nerven | Nervensystem und Gehirn | Systema nervosum | gehirn | Organsysteme | zelle | prometheus,physio,duus,dgn_se,dgn_stroke,nfs
+Rund 86 Milliarden Nervenzellen steuern Bewegung, Wahrnehmung, Atmung und Denken.
+
+## neuron | Neuron, Aktionspotenzial und Synapse | 2 | 14 | schema:neuron | - | zelle.membran
+Nervenzellen sprechen mit elektrischen Impulsen und chemischen Botenstoffen.
+@a
+Ein Neuron besteht aus **Dendriten** (Empfang), **Zellkörper** (_Soma_), **Axon** (Weiterleitung) und **Synapsen** (Übertragung). Myelin umhüllt viele Axone, unterbrochen von **Ranvier-Schnürringen**. Myelin bilden im ZNS Oligodendrozyten, in der Peripherie Schwann-Zellen.
+@l
+Zellkörper liegen in der grauen Substanz und in Ganglien, myelinisierte Axone in der weißen Substanz und in peripheren Nerven.
+@f
+Das Ruhepotenzial beträgt etwa −70 mV. Wird die Schwelle (etwa −55 mV) erreicht, öffnen spannungsgesteuerte Natriumkanäle: **Alles-oder-nichts-Prinzip**. Anschließend strömt Kalium aus und stellt das Potenzial wieder her. An Schnürringen springt die Erregung (saltatorische Leitung).
+An der Synapse öffnet das Aktionspotenzial Calciumkanäle, Vesikel schütten Transmitter aus, Rezeptoren reagieren.
+4|Absolute Refraktärzeit: Natriumkanäle sind inaktiviert. Relative Refraktärzeit: nur überschwellige Reize lösen ein neues Potenzial aus. Exzitatorischer Haupttransmitter im ZNS ist Glutamat, hemmend wirken GABA und (v. a. im Rückenmark) Glycin.
+@z
+Muskelkontraktion, Herzfrequenz und Drüsentätigkeit werden über Synapsen gesteuert. Calcium, Natrium und Kalium im Blut beeinflussen die Erregbarkeit.
+@k
+- **Multiple Sklerose**: Entzündung und Verlust von Myelin im ZNS
+- **Myasthenia gravis**: Antikörper gegen Acetylcholinrezeptoren
+- **Epilepsie**: übermäßige synchrone Entladung
+@c
+Lokalanästhetika blockieren Natriumkanäle. Benzodiazepine verstärken die hemmende GABA-Wirkung.
+@r
+Organophosphate (Insektizide, Nervenkampfstoffe) hemmen die Acetylcholinesterase: Miosis, Speichelfluss, Bronchialsekret, Bradykardie, Krämpfe. Eigenschutz und Dekontamination zuerst.
+@s
+- Natrium hinein depolarisiert, Kalium hinaus repolarisiert.
+- Myelin beschleunigt die Leitung.
+- Calcium löst die Transmitterfreisetzung aus.
+@t
+Aktionspotenzial|Nervenimpuls||Kurze, vollständige Umpolung der Zellmembran nach Überschreiten der Schwelle.|Lokalanästhetika verhindern es.
+Synapse|Kontaktstelle|Synapsis|Verbindung zur Signalübertragung zwischen Nervenzelle und Zielzelle.|Angriffspunkt vieler Medikamente und Gifte.
+Myelin|Markscheide|Myelinum|Fettreiche isolierende Hülle um Axone.|Abbau bei Multipler Sklerose.
+Acetylcholin|Botenstoff||Transmitter an motorischer Endplatte, vegetativen Ganglien und Parasympathikus.|Rezeptorblockade durch Muskelrelaxanzien.
+@q
+R 2 Ordne den Ablauf eines Aktionspotenzials :: Ruhepotenzial > Reiz erreicht die Schwelle > Natriumkanäle öffnen > Depolarisation > Kaliumkanäle öffnen > Repolarisation > Hyperpolarisation > Rückkehr zum Ruhepotenzial :: Natrium strömt ein, danach Kalium aus.
+? 2 Welches Ion löst die Freisetzung von Transmittern aus?
++ Calcium :: Sein Einstrom lässt Vesikel mit der Membran verschmelzen.
+- Natrium :: Es trägt den Aufstrich des Aktionspotenzials.
+- Chlorid :: Es wirkt meist hemmend auf die Zielzelle.
+- Magnesium :: Es wirkt eher als Gegenspieler von Calcium.
+X 2 Ein stärkerer Reiz erzeugt ein höheres Aktionspotenzial. :: Die Höhe bleibt gleich, ein stärkerer Reiz erhöht die Frequenz der Aktionspotenziale. :: Es gilt das Alles-oder-nichts-Prinzip.
+L 2 Die isolierende Hülle eines Axons heißt [[Myelin/Myelinscheide/Markscheide]]. :: Sie ermöglicht die saltatorische Erregungsleitung.
+
+## gehirn | Aufbau des Gehirns | 2 | 14 | gehirn | nerven | nerven.neuron
+Vier Lappen, ein Kleinhirn, ein Hirnstamm: Jede Region hat Schwerpunkte.
+@a
+- **Großhirn** (_Telencephalon_): Frontal-, Parietal-, Temporal-, Okzipitallappen, Insel
+- **Zwischenhirn** (_Diencephalon_): Thalamus, Hypothalamus, Hypophyse
+- **Hirnstamm**: Mittelhirn (_Mesencephalon_), Brücke (_Pons_), verlängertes Mark (_Medulla oblongata_)
+- **Kleinhirn** (_Cerebellum_)
+Die Hirnhäute von außen nach innen: **Dura mater**, **Arachnoidea**, **Pia mater**.
+@l
+Großhirn und Zwischenhirn liegen oberhalb des Tentoriums, Kleinhirn und Hirnstamm in der hinteren Schädelgrube.
+@f
+- Frontal: Motorik (Gyrus precentralis), Planung, Broca-Areal (Sprachproduktion)
+- Parietal: Körpergefühl (Gyrus postcentralis)
+- Temporal: Hören, Gedächtnis, Wernicke-Areal (Sprachverständnis)
+- Okzipital: Sehen
+- Kleinhirn: Koordination und Gleichgewicht
+- Medulla oblongata: Atmung und Kreislauf
+@b
+**A. carotis interna** und **Aa. vertebrales** speisen den _Circulus arteriosus cerebri_ (Willis). Daraus gehen A. cerebri anterior, media und posterior hervor.
+@n
+Das Hirngewebe selbst ist schmerzunempfindlich. Schmerzempfindlich sind Hirnhäute und Gefäße.
+@z
+Das Gehirn macht etwa 2 % des Körpergewichts aus, verbraucht aber rund 20 % des Sauerstoffs. Es kann kaum Glukose speichern.
+4|Zerebraler Perfusionsdruck: **CPP = MAP − ICP**. Zielwert bei schwerem SHT meist 60–70 mmHg. Der ICP liegt beim Erwachsenen im Liegen normalerweise unter etwa 15 mmHg.
+@k
+- Schlaganfall, Hirnblutung
+- Meningitis: Fieber, Kopfschmerz, Nackensteifigkeit, Bewusstseinsstörung
+- Epidurales Hämatom (meist arteriell, A. meningea media) und subdurales Hämatom (meist venös, Brückenvenen)
+@c
+Die Pyramidenbahn kreuzt in der Medulla oblongata zu etwa 70–90 %. Deshalb lähmt eine Schädigung links die rechte Körperseite.
+@r
+Hirndruckzeichen: Bewusstseinstrübung, Erbrechen, Pupillendifferenz. **Cushing-Trias**: Hypertonie, Bradykardie, unregelmäßige Atmung. Oberkörper etwa 30° hoch, Kopf gerade, Hypoxie und Hypotonie vermeiden.
+@s
+- Vier Lappen mit Schwerpunkten.
+- Linke Hirnhälfte steuert rechte Körperhälfte.
+- CPP = MAP − ICP.
+@t
+Cerebellum|Kleinhirn|Cerebellum|Hirnteil für Koordination, Gleichgewicht und Feinmotorik.|Ausfall: Ataxie.
+Medulla oblongata|verlängertes Mark|Medulla oblongata|Unterster Teil des Hirnstamms mit Atem- und Kreislaufzentrum.|Druckschädigung führt zu Atemstillstand.
+Hippocampus|Gedächtnisregion|Hippocampus|Teil des limbischen Systems, bildet neue Gedächtnisinhalte.|Sehr empfindlich gegen Hypoxie.
+Dura mater|harte Hirnhaut|Dura mater cranialis|Äußere, derbe Hirnhaut.|Epidurales Hämatom liegt zwischen Schädel und Dura.
+Aphasie|Sprachstörung|Aphasia|Erworbene Störung der Sprache durch Hirnschädigung.|Häufig bei Mediainfarkt der dominanten Seite.
+@q
+? 1 Welcher Hirnteil koordiniert Bewegungen?
++ Kleinhirn :: Es stimmt Bewegungen fein ab.
+- Okzipitallappen :: Er verarbeitet Sehreize.
+- Hypothalamus :: Er steuert Hormone, Temperatur und Durst.
+- Hippocampus :: Er bildet Gedächtnisinhalte.
+? 3 Eine Lähmung des rechten Arms und Beins entsteht am ehesten durch Schädigung
++ der linken Großhirnhälfte :: Die Pyramidenbahn kreuzt in der Medulla oblongata.
+- der rechten Großhirnhälfte :: Sie steuert überwiegend die linke Seite.
+- des rechten Okzipitallappens :: Er dient dem Sehen.
+- der Hypophyse :: Sie steuert Hormone.
+? 4 MAP 80 mmHg, ICP 25 mmHg. Wie hoch ist der CPP?
++ 55 mmHg :: 80 − 25 = 55, damit unter dem üblichen Zielbereich.
+- 105 mmHg :: Der ICP wird abgezogen.
+- 80 mmHg :: Der erhöhte Hirndruck wurde nicht berücksichtigt.
+- 32 mmHg :: Es wird nicht dividiert.
+X 3 Die Cushing-Trias besteht aus Hypotonie, Tachykardie und flacher Atmung. :: Sie besteht aus Hypertonie, Bradykardie und unregelmäßiger Atmung. :: Sie ist ein spätes Zeichen drohender Einklemmung.
+L 2 Das Sprachverständnis sitzt meist im [[Wernicke]]-Areal. :: Broca ist für die Sprachproduktion zuständig.
+
+## rueckenmark | Rückenmark, Spinalnerven und Reflexe | 3 | 12 | rueckenmark | rueckenmark,spinalnerven,cauda,vertebra | nerven.neuron
+Das Rückenmark leitet Signale und reagiert in Sekundenbruchteilen selbst.
+@a
+Innen liegt schmetterlingsförmig die graue, außen die weiße Substanz. Das **Vorderhorn** enthält motorische, das **Hinterhorn** sensible Neurone. Es gibt 31 Paar Spinalnerven: 8 zervikal, 12 thorakal, 5 lumbal, 5 sakral, 1 kokzygeal.
+@l
+Das Rückenmark endet beim Erwachsenen etwa bei **L1/L2**, beim Neugeborenen tiefer (etwa L3). Darunter zieht die **Cauda equina** weiter.
+@f
+- **Pyramidenbahn** (_Tractus corticospinalis_): Willkürmotorik abwärts
+- **Hinterstrang**: feine Berührung, Lagesinn, Vibration aufwärts, kreuzt in der Medulla oblongata
+- **Tractus spinothalamicus**: Schmerz und Temperatur aufwärts, kreuzt auf Segmenthöhe
+@b
+Eine A. spinalis anterior und zwei Aa. spinales posteriores, dazu segmentale Zuflüsse.
+4|Die A. radicularis magna (Adamkiewicz) entspringt meist links zwischen Th9 und L2. Ihre Verlegung, etwa bei Aortenoperationen, kann eine Querschnittlähmung auslösen.
+@n
+**Dermatome** als Merkhilfe: C6 Daumen, C8 Kleinfinger, Th4 Brustwarze, Th10 Nabel, L1 Leiste, L4 Knie innen, S1 Außenknöchel.
+@z
+Monosynaptische Reflexe: Bizeps C5/C6, Trizeps C7, Patellarsehne L3/L4, Achillessehne S1.
+@k
+- Bandscheibenvorfall
+- **Cauda-equina-Syndrom**: Reithosenanästhesie, Blasen- und Mastdarmstörung
+- Querschnittlähmung
+4|**Brown-Séquard-Syndrom** (halbseitig): gleichseitig Lähmung und Verlust des Lagesinns, gegenseitig Verlust von Schmerz und Temperatur.
+@c
+Das Babinski-Zeichen ist bei Säuglingen normal, später Hinweis auf eine Pyramidenbahnschädigung.
+@r
+**Neurogener Schock** (Verletzung meist oberhalb Th6): Hypotonie mit Bradykardie und warmer, trockener Haut. Bewegungseinschränkung der Wirbelsäule nach Schema, Höhe von Lähmung und Gefühlsausfall dokumentieren.
+@s
+- Vorn motorisch, hinten sensibel.
+- Schmerz und Temperatur kreuzen auf Segmenthöhe.
+- Hypotonie mit Bradykardie nach Trauma: an das Rückenmark denken.
+@t
+Dermatom|Hautsegment|Dermatoma|Hautareal, das von einem Spinalnerv versorgt wird.|Hilft bei der Höhenbestimmung einer Rückenmarksschädigung.
+Reflexbogen|Reflexverschaltung|Arcus reflexus|Rezeptor, Afferenz, Umschaltung, Efferenz, Effektor.|Ausfall weist auf Schädigung in diesem Bogen.
+Cauda equina|Pferdeschweif|Cauda equina|Nervenwurzelbündel unterhalb des Rückenmarks.|Kompression ist ein operativer Notfall.
+@q
+R 3 Ordne den Patellarsehnenreflex :: Schlag auf die Sehne > Dehnung der Muskelspindel > Afferente Faser zum Hinterhorn > Umschaltung auf Motoneuron im Vorderhorn > Efferente Faser > Kontraktion des M. quadriceps :: Der Reflex besitzt nur eine zentrale Synapse.
+? 3 Hypotonie, Bradykardie und warme Haut nach Sturz sprechen für
++ Neurogenen Schock :: Der Ausfall des Sympathikus erweitert die Gefäße und bremst das Herz.
+- Hämorrhagischen Schock :: Typisch wären Tachykardie und kalte Haut.
+- Anaphylaxie :: Sie geht meist mit Tachykardie, Hautzeichen und Atemnot einher.
+- Kardiogenen Schock :: Die Haut wäre eher kalt und feucht.
+? 2 Bis zu welcher Höhe reicht das Rückenmark beim Erwachsenen?
++ L1/L2 :: Deshalb wird darunter lumbal punktiert.
+- Th6 :: Es reicht weiter nach unten.
+- L5 :: Dort liegen nur noch Nervenwurzeln.
+- S2 :: Etwa dort endet der Duralsack.
+L 3 Der Bauchnabel gehört zum Dermatom [[Th10/T10/Th 10]]. :: Die Brustwarzen liegen im Dermatom Th4.
+X 4 Beim Brown-Séquard-Syndrom fehlt das Schmerzempfinden auf der verletzten Seite. :: Schmerz und Temperatur fallen auf der Gegenseite aus. :: Diese Bahn kreuzt schon auf Rückenmarksebene.
+
+## vegetativ | Vegetatives Nervensystem | 2 | 11 | nerven | nerven | nerven.rueckenmark
+Sympathikus beschleunigt, Parasympathikus beruhigt.
+@a
+- **Sympathikus**: Ursprung Th1 bis L2/L3 (_thorakolumbal_), Umschaltung im Grenzstrang (_Truncus sympathicus_)
+- **Parasympathikus**: Ursprung Hirnstamm (III, VII, IX, **X**) und S2–S4 (_kraniosakral_), Umschaltung organnah
+@l
+Der Grenzstrang liegt beidseits neben der Wirbelsäule. Der N. vagus zieht vom Hals bis in den Bauchraum etwa zur linken Kolonflexur.
+@f
+- Herz: Sympathikus schneller, Parasympathikus langsamer
+- Bronchien: Sympathikus weit, Parasympathikus eng
+- Pupille: Sympathikus weit (**Mydriasis**), Parasympathikus eng (**Miosis**)
+- Darm: Sympathikus hemmt, Parasympathikus fördert
+4|Rezeptoren: α₁ (Gefäße eng), α₂ (Transmitterbremse), β₁ (Herz, Renin), β₂ (Bronchien und Muskelgefäße weit), M₂ (Herz), M₃ (Drüsen, glatte Muskulatur). Präganglionär ist der Transmitter immer Acetylcholin. Schweißdrüsen werden sympathisch, aber cholinerg versorgt.
+@z
+Das Nebennierenmark wirkt wie ein umgebautes Ganglion und schüttet Adrenalin (etwa 80 %) und Noradrenalin ins Blut aus.
+@k
+- Vasovagale Synkope
+- Horner-Syndrom: Miosis, Ptosis, (scheinbarer) Enophthalmus
+@c
+Atropin blockiert muskarinerge Rezeptoren: schneller Puls, trockener Mund, weite Pupillen.
+@r
+Kaltschweiß, Blässe, Tachykardie und weite Pupillen zeigen eine Sympathikusaktivierung, zum Beispiel bei Schock, Schmerz oder Hypoglykämie.
+@s
+- Sympathikus: Th1–L2/3. Parasympathikus: Hirnstamm und S2–S4.
+- Der N. vagus ist der wichtigste parasympathische Nerv.
+- β₁ Herz, β₂ Bronchien.
+@t
+Sympathikus|Leistungsnerv|Pars sympathica|Teil des vegetativen Nervensystems für Aktivierung.|Kaltschweiß und Tachykardie bei Schock.
+Parasympathikus|Ruhenerv|Pars parasympathica|Teil des vegetativen Nervensystems für Erholung und Verdauung.|Überaktivität bei Organophosphatvergiftung.
+Mydriasis|Pupillenerweiterung|Mydriasis|Weitstellung der Pupille.|Einseitig lichtstarr: Hinweis auf Hirndruck.
+Miosis|Pupillenverengung|Miosis|Engstellung der Pupille.|Stecknadelkopfpupillen bei Opioidvergiftung.
+@q
+? 2 Welche Wirkung hat der Parasympathikus?
++ Senkt die Herzfrequenz :: Der N. vagus bremst den Sinusknoten.
+- Erweitert die Bronchien :: Das bewirkt β₂-Stimulation.
+- Erweitert die Pupille :: Das bewirkt der Sympathikus.
+- Hemmt die Darmbewegung :: Der Parasympathikus fördert sie.
+? 3 Bewusstlosigkeit, Atemdepression und Miosis lassen denken an
++ Opioidvergiftung :: Das ist die klassische Trias.
+- Kokainvergiftung :: Sie verursacht weite Pupillen und Erregung.
+- Atropinvergiftung :: Sie verursacht weite Pupillen und trockene Haut.
+- Hypoglykämie :: Pupillen sind eher weit, die Atmung meist erhalten.
+L 2 Der zehnte Hirnnerv heißt Nervus [[vagus]]. :: Vagus bedeutet umherschweifend.
+X 4 Schweißdrüsen werden vom Parasympathikus versorgt. :: Schweißdrüsen werden sympathisch versorgt, mit Acetylcholin als Transmitter. :: Sie sind eine Ausnahme im sympathischen System.
+
+## hirnnerven | Die zwölf Hirnnerven | 4 | 12 | gehirnschnitt | optic,pons,midbrain,medulla | nerven.gehirn
+Zwölf Nervenpaare verbinden Gehirn, Sinnesorgane und Kopf.
+@a
+- I _N. olfactorius_: Riechen
+- II _N. opticus_: Sehen
+- III _N. oculomotorius_: Augenbewegung, Pupillenverengung
+- IV _N. trochlearis_: M. obliquus superior
+- V _N. trigeminus_: Gesichtsgefühl, Kaumuskeln
+- VI _N. abducens_: M. rectus lateralis
+- VII _N. facialis_: Mimik, Geschmack vordere zwei Drittel der Zunge
+- VIII _N. vestibulocochlearis_: Hören, Gleichgewicht
+- IX _N. glossopharyngeus_: Rachen, Geschmack hinteres Drittel
+- X _N. vagus_: Kehlkopf, Brust- und Bauchorgane
+- XI _N. accessorius_: M. sternocleidomastoideus, M. trapezius
+- XII _N. hypoglossus_: Zunge
+@l
+I und II sind Teile des Gehirns. III bis XII haben Kerne im Hirnstamm (XI überwiegend im Halsmark).
+@f
+**Pupillenreflex**: Afferenz über N. opticus (II), Efferenz über N. oculomotorius (III). Weil im Mittelhirn beidseits verschaltet wird, verengen sich beide Pupillen.
+@z
+Druck durch eine Hirnschwellung trifft oft zuerst den N. oculomotorius: Die Pupille wird weit und lichtstarr.
+@k
+- **Periphere Fazialisparese**: ganze Gesichtshälfte betroffen, Stirnrunzeln unmöglich
+- **Zentrale Fazialisparese**: Stirnrunzeln erhalten
+- Trigeminusneuralgie
+@c
+Die Stirn wird von beiden Hirnhälften versorgt. Darum bleibt sie beim Schlaganfall beweglich.
+@r
+Pupillen immer im Seitenvergleich: Weite, Form, Lichtreaktion. Vorher nach Glasauge, Augentropfen oder Operationen fragen.
+@s
+- II führt zu, III führt weg: der Pupillenreflex.
+- Stirnrunzeln möglich spricht für zentrale Ursache.
+- Einseitig weite, starre Pupille ist ein Alarmzeichen.
+@t
+N. oculomotorius|Augenbewegungsnerv|Nervus oculomotorius (III)|Steuert die meisten äußeren Augenmuskeln und die Pupillenverengung.|Kompression bei Hirndruck.
+N. facialis|Gesichtsnerv|Nervus facialis (VII)|Steuert die mimische Muskulatur.|Parese: hängender Mundwinkel.
+N. trigeminus|Drillingsnerv|Nervus trigeminus (V)|Sensibel für das Gesicht, motorisch für Kaumuskeln.|Trigeminusneuralgie.
+@q
+? 4 Welcher Nerv verengt die Pupille?
++ N. oculomotorius (III) :: Er führt parasympathische Fasern zum M. sphincter pupillae.
+- N. opticus (II) :: Er leitet nur den Lichtreiz zu.
+- N. trochlearis (IV) :: Er bewegt den M. obliquus superior.
+- N. facialis (VII) :: Er versorgt die Mimik.
+? 4 Ein Patient mit hängendem Mundwinkel kann die Stirn beidseits runzeln. Das spricht für
++ Zentrale Fazialisparese :: Die Stirn wird von beiden Hirnhälften versorgt.
+- Periphere Fazialisparese :: Dabei fällt auch die Stirn aus.
+- Trigeminusneuralgie :: Sie verursacht Schmerz, keine Lähmung.
+- Hypoglossusparese :: Dabei weicht die Zunge ab.
+L 4 Die Zunge wird motorisch vom Nervus [[hypoglossus]] versorgt. :: Er ist der zwölfte Hirnnerv.
+X 3 Beleuchtet man ein Auge, verengt sich nur dessen Pupille. :: Normalerweise verengen sich beide Pupillen. :: Das nennt man konsensuelle Lichtreaktion.

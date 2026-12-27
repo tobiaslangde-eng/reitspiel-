@@ -1,0 +1,90 @@
+# stoffwechsel | Stoffwechsel und Energiegewinnung | Metabolismus | schema:energie | Physiologie | zelle | biochemie,physio,nfs
+Wie aus Brot, Fett und Sauerstoff Bewegung, Wärme und Denken werden.
+
+## atp | ATP, Glykolyse und Atmungskette | 3 | 14 | schema:energie | - | zelle.zellaufbau
+ATP ist die Energiewährung jeder Zelle. Ihr Vorrat reicht nur Sekunden.
+@a
+Drei Etappen: **Glykolyse** (Zytoplasma) → **Citratzyklus** (Mitochondrienmatrix) → **Atmungskette** (innere Mitochondrienmembran).
+@f
+- Glykolyse: Glukose wird zu 2 Pyruvat, netto **2 ATP**, ohne Sauerstoff möglich
+- Mit Sauerstoff: Pyruvat wird zu Acetyl-CoA und im Citratzyklus vollständig oxidiert
+- Atmungskette: NADH und FADH₂ liefern Elektronen, ein Protonengradient treibt die ATP-Synthase, Sauerstoff nimmt die Elektronen auf und wird zu Wasser
+Bilanz aerob: etwa **30–32 ATP** pro Glukose (ältere Lehrbücher: 36–38).
+Ohne Sauerstoff entsteht **Laktat**. So bleibt NAD⁺ für die Glykolyse verfügbar.
+5|Schrittmacherenzym der Glykolyse ist die Phosphofruktokinase 1 (gehemmt durch ATP und Citrat, aktiviert durch AMP und Fruktose-2,6-bisphosphat). Entkoppler (UCP1 im braunen Fett) erzeugen Wärme statt ATP.
+@z
+Laktat aus Muskel und Erythrozyten wird in der Leber wieder zu Glukose (**Cori-Zyklus**).
+@k
+- Schock: Laktatanstieg als Zeichen der Minderversorgung
+- **Zyanidvergiftung**: Blockade der Cytochrom-c-Oxidase
+- Mitochondriale Erkrankungen
+@c
+N Laktat im Blut: normal bis etwa 2 mmol/l. Werte ab 2 mmol/l trotz Volumentherapie gehören zusammen mit Vasopressorbedarf zur Definition des septischen Schocks.
+@r
+Schock ist Energiemangel der Zelle. Ziel jeder Maßnahme ist, Sauerstoff an die Mitochondrien zu bringen: Atemweg, Atmung, Kreislauf, Blut. Zyanid entsteht auch bei Wohnungsbränden.
+@s
+- Mit Sauerstoff rund 30, ohne nur 2 ATP.
+- Laktat ist Zeichen anaerober Energiegewinnung.
+- Schock heißt: Die Zelle bekommt zu wenig Energie.
+@t
+ATP|Adenosintriphosphat||Energieträger aller Zellen.|Mangel lässt Ionenpumpen ausfallen.
+Glykolyse|Glukoseabbau|Glycolysis|Abbau von Glukose zu Pyruvat im Zytoplasma.|Einziger ATP-Lieferant der Erythrozyten.
+Laktat|Salz der Milchsäure||Produkt der Glykolyse bei fehlendem Sauerstoff.|Verlaufsparameter im Schock.
+Citratzyklus|Zitronensäurezyklus||Zentraler Abbauweg in den Mitochondrien.|Liefert NADH und FADH₂.
+@q
+R 3 Ordne den aeroben Glukoseabbau :: Glukose > Pyruvat > Acetyl-CoA > Citratzyklus > NADH und FADH₂ > Atmungskette > ATP und Wasser :: Der größte Teil des ATP entsteht im letzten Schritt.
+? 3 Warum steigt Laktat im Schock?
++ Zellen gewinnen mehr ATP ohne Sauerstoff :: Pyruvat wird zu Laktat, zusätzlich ist der Abbau in der Leber vermindert.
+- Die Niere bildet Laktat zum Schutz :: Sie baut Laktat eher ab.
+- Sauerstoff wird direkt zu Laktat :: Laktat entsteht aus Pyruvat.
+- Die Lunge atmet Laktat ein :: Das ist nicht möglich.
+? 2 Wie viele ATP liefert die anaerobe Glykolyse netto pro Glukose?
++ 2 :: Vier entstehen, zwei werden vorher investiert.
+- 30–32 :: Das ist die aerobe Gesamtbilanz.
+- 12 :: Das trifft auf keinen dieser Wege zu.
+- 0 :: Dann könnten Erythrozyten nicht überleben.
+L 3 Endakzeptor der Elektronen in der Atmungskette ist [[Sauerstoff/O2]]. :: Er wird zu Wasser reduziert.
+X 4 Zyanid verhindert die Aufnahme von Sauerstoff in der Lunge. :: Zyanid blockiert die Nutzung von Sauerstoff in den Mitochondrien. :: Das venöse Blut bleibt dadurch auffallend sauerstoffreich.
+
+## naehrstoffe | Fette, Eiweiße und Hungerstoffwechsel | 3 | 12 | leber | liver | stoffwechsel.atp,leber.leber
+Der Körper wechselt je nach Angebot zwischen Zucker, Fett und Eiweiß.
+@a
+Energiegehalt: Kohlenhydrate und Eiweiß etwa 4 kcal/g, Fett etwa 9 kcal/g, Alkohol etwa 7 kcal/g.
+@l
+Speicher: Leberglykogen (rund 100 g), Muskelglykogen (rund 400 g, nur für den Muskel selbst), Fettgewebe (viele Kilogramm).
+@f
+- **Nach dem Essen**: Insulin fördert Speicherung
+- **Nüchtern (Stunden)**: Glykogenabbau, reicht etwa 12–24 Stunden
+- **Fasten (Tage)**: Glukoneogenese aus Aminosäuren, Laktat, Glycerin; Fettabbau (β-Oxidation) liefert **Ketonkörper**, die auch das Gehirn nutzt
+4|Aus Fettsäuren mit gerader Kohlenstoffzahl kann der Mensch netto keine Glukose bilden, weil die Pyruvatdehydrogenase-Reaktion nicht umkehrbar ist.
+@z
+Beim Eiweißabbau entsteht **Ammoniak**. Die Leber macht daraus Harnstoff, die Niere scheidet ihn aus.
+@k
+- **Diabetische Ketoazidose**: ohne Insulin läuft der Fettabbau ungebremst
+- Hepatische Enzephalopathie: Ammoniak steigt
+- **Refeeding-Syndrom**: Phosphatabfall nach Wiederernährung
+@c
+N Grundumsatz grob 1 kcal pro kg Körpergewicht und Stunde; abhängig von Alter, Geschlecht, Muskelmasse, Temperatur.
+@r
+Hypoglykämie durch Alkohol: Alkoholabbau hemmt die Glukoneogenese. Bei alkoholisierten, unterkühlten Personen immer Blutzucker messen. Glukagon hilft bei leeren Speichern kaum. Bei Verdacht auf Thiaminmangel Vitamin B1 nach ärztlicher Anordnung vor oder mit Glukose.
+@s
+- Insulin speichert, Glukagon und Adrenalin mobilisieren.
+- Ketonkörper sind Notnahrung des Gehirns.
+- Alkohol und leere Speicher: Hypoglykämiegefahr.
+@t
+Glukoneogenese|Zuckerneubildung|Gluconeogenesis|Bildung von Glukose aus Nicht-Kohlenhydraten.|Durch Alkohol gehemmt.
+Ketonkörper|Acetoacetat, β-Hydroxybutyrat, Aceton||Aus Fettsäuren in der Leber gebildete Energieträger.|Stark erhöht bei Ketoazidose.
+Glykogen|Speicherzucker|Glycogenum|Verzweigte Speicherform der Glukose.|Leerer Speicher: Glukagon wirkt kaum.
+@q
+? 3 Warum hilft Glukagon einem Menschen nach langem Alkoholexzess oft nicht?
++ Die Glykogenspeicher sind leer :: Glukagon wirkt über den Abbau von Leberglykogen.
+- Alkohol zerstört Glukagon im Blut :: Das ist nicht der Mechanismus.
+- Glukagon wirkt nur bei Typ-1-Diabetes :: Es wirkt unabhängig vom Diabetestyp.
+- Glukagon senkt den Blutzucker :: Es hebt ihn.
+? 2 Welcher Nährstoff liefert die meiste Energie pro Gramm?
++ Fett :: Etwa 9 kcal/g.
+- Eiweiß :: Etwa 4 kcal/g.
+- Kohlenhydrate :: Etwa 4 kcal/g.
+- Alkohol :: Etwa 7 kcal/g.
+R 3 Ordne die Energiequellen beim Fasten :: Glukose aus der letzten Mahlzeit > Leberglykogen > Glukoneogenese aus Aminosäuren > Fettsäuren und Ketonkörper im Vordergrund :: Die Phasen überlappen.
+L 3 Giftiger Ammoniak wird in der Leber zu [[Harnstoff]]. :: Er wird über die Niere ausgeschieden.

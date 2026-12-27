@@ -1,0 +1,347 @@
+# herz | Herz und Kreislaufsystem | Systema cardiovasculare | herz | Organsysteme | orientierung | prometheus,physio,herold,esc_acs,esc_htn,nfs
+Eine etwa faustgroße Pumpe schlägt rund 100 000 Mal am Tag. Dieses Modul führt vom Bau über Klappen und Erregung bis zu EKG, Blutdruck und Infarkt.
+
+## aufbau | Lage und Aufbau des Herzens | 1 | 12 | herz | wall of heart,coronary | orientierung.regionen
+Das Herz ist ein Hohlmuskel mit vier Räumen, eingebettet zwischen den Lungen.
+@a
+- **Rechter Vorhof** (_Atrium dextrum_) und **rechte Kammer** (_Ventriculus dexter_)
+- **Linker Vorhof** (_Atrium sinistrum_) und **linke Kammer** (_Ventriculus sinister_)
+- **Herzscheidewand** (_Septum_) trennt rechts und links
+Die Wand besteht von innen nach außen aus **Endokard**, **Myokard** und **Epikard**. Außen liegt der **Herzbeutel** (_Pericardium_). Die linke Kammerwand ist mit etwa 8–12 mm deutlich dicker als die rechte mit 3–5 mm.
+N Herzgewicht: etwa 300 g beim Erwachsenen, abhängig von Körpergröße, Geschlecht und Training.
+@l
+Im Mediastinum, etwa zwei Drittel links der Mittellinie. Die Herzspitze (_Apex cordis_) zeigt nach links unten vorn, tastbar im 5. Interkostalraum in der Medioklavikularlinie. Die rechte Kammer liegt vorn direkt hinter dem Brustbein.
+@f
+Das rechte Herz pumpt sauerstoffarmes Blut in die Lunge (Niederdruck), das linke sauerstoffreiches Blut in den Körper (Hochdruck). Beide Seiten arbeiten hintereinandergeschaltet und fördern gleich viel Blut.
+@b
+Rechte und linke Koronararterie (_A. coronaria dextra / sinistra_) entspringen aus der Aorta ascendens. Das Blut fließt überwiegend über den Sinus coronarius in den rechten Vorhof.
+@n
+Sympathikus steigert, Parasympathikus (N. vagus) senkt die Herzfrequenz. Den Grundrhythmus erzeugt das Herz selbst.
+@z
+Versagt das linke Herz, staut sich Blut in die Lunge. Versagt das rechte, staut es sich in Halsvenen, Leber und Beine.
+@k
+- Herzinsuffizienz
+- Perikarditis: Entzündung des Herzbeutels
+- **Perikardtamponade**: Flüssigkeit im Herzbeutel behindert die Füllung
+4|Beck-Trias der Tamponade: Hypotonie, gestaute Halsvenen, leise Herztöne. Bei gleichzeitigem Volumenmangel können gestaute Halsvenen fehlen.
+@c
+Ein verlagerter, verbreiterter Herzspitzenstoß weist auf eine vergrößerte linke Kammer hin.
+@r
+Der Druckpunkt der Herzdruckmassage liegt in der Mitte der Brust auf der unteren Hälfte des Brustbeins. Stichverletzungen zwischen den Medioklavikularlinien gefährden das Herz.
+@s
+- Vier Räume, zwei Kreisläufe, eine Fördermenge.
+- Die linke Kammer hat die dickste Wand.
+- Linksherzversagen staut in die Lunge, Rechtsherzversagen in den Körper.
+@t
+Myokard|Herzmuskel|Myocardium|Mittlere, kräftigste Wandschicht aus quergestreiften Herzmuskelzellen.|Untergang bei Herzinfarkt.
+Perikard|Herzbeutel|Pericardium|Bindegewebiger Sack um das Herz mit etwas Gleitflüssigkeit.|Tamponade führt zum obstruktiven Schock.
+Ventrikel|Herzkammer|Ventriculus cordis|Untere Pumpkammern des Herzens.|Kammerflimmern bedeutet Kreislaufstillstand.
+Atrium|Vorhof|Atrium cordis|Obere Räume, die Blut aus den Venen aufnehmen.|Vorhofflimmern begünstigt Thromben im linken Vorhofohr.
+Septum|Herzscheidewand|Septum interventriculare / interatriale|Trennwand zwischen rechter und linker Herzhälfte.|Defekt führt zu Kurzschlussblutfluss.
+@q
+? 1 Welche Herzkammer hat die dickste Muskelwand?
++ Linke Kammer :: Sie muss gegen den hohen Druck im Körperkreislauf pumpen.
+- Rechte Kammer :: Sie pumpt nur gegen den niedrigen Druck der Lungenstrombahn.
+- Rechter Vorhof :: Vorhöfe haben dünne Wände.
+- Linker Vorhof :: Er sammelt Blut aus den Lungenvenen und braucht wenig Druck.
+? 3 Gestaute Halsvenen, Hypotonie und leise Herztöne nach Stichverletzung sprechen für
++ Perikardtamponade :: Blut im Herzbeutel behindert die Füllung des Herzens.
+- Hypovolämischer Schock allein :: Dabei wären die Halsvenen kollabiert.
+- Septischen Schock :: Typisch wären Infekt, warme Peripherie und Fieber.
+- Linksseitigen Hämatothorax allein :: Das Atemgeräusch wäre abgeschwächt, die Halsvenen eher leer.
+L 1 Der Herzbeutel heißt lateinisch [[Pericardium/Perikard]]. :: Er umgibt das Herz schützend.
+X 2 Das rechte Herz pumpt pro Minute deutlich weniger Blut als das linke. :: Beide Herzhälften fördern praktisch gleich viel Blut. :: Die Kreisläufe sind hintereinandergeschaltet; ein Ungleichgewicht führt rasch zum Stau.
+
+## blutweg | Herzklappen und Weg des Blutes | 1 | 11 | herzinnen | wall of heart,valve,papillary | herz.aufbau
+Vier Ventile sorgen dafür, dass Blut nur in eine Richtung fließt.
+@a
+- **Trikuspidalklappe**: rechter Vorhof → rechte Kammer (drei Segel)
+- **Pulmonalklappe**: rechte Kammer → Truncus pulmonalis (Taschenklappe)
+- **Mitralklappe**: linker Vorhof → linke Kammer (zwei Segel)
+- **Aortenklappe**: linke Kammer → Aorta (Taschenklappe)
+Sehnenfäden (_Chordae tendineae_) und Papillarmuskeln halten die Segelklappen.
+@l
+Alle Klappen liegen in der **Ventilebene**. Auskultiert wird nicht über der Klappe, sondern dort, wohin der Schall fortgeleitet wird: Aortenklappe 2. ICR rechts parasternal, Pulmonalklappe 2. ICR links, Trikuspidalklappe 4. ICR rechts parasternal, Mitralklappe 5. ICR links MCL.
+@f
+Klappen öffnen und schließen passiv durch Druckunterschiede. **1. Herzton**: Schluss der Segelklappen, Beginn der Systole. **2. Herzton**: Schluss der Taschenklappen, Beginn der Diastole.
+@b
+Die Segel werden überwiegend durch Diffusion aus dem vorbeiströmenden Blut versorgt.
+@z
+Lungenarterien führen sauerstoff**armes**, Lungenvenen sauerstoff**reiches** Blut. Arterie heißt: vom Herzen weg.
+@k
+- **Stenose**: Klappe öffnet nicht vollständig, Druckbelastung
+- **Insuffizienz**: Klappe schließt nicht vollständig, Volumenbelastung
+- **Endokarditis**: Infektion der Klappen
+4|Aortenstenose: spindelförmiges Systolikum mit Fortleitung in die Karotiden. Leitsymptome sind Belastungsdyspnoe, Angina pectoris und Synkope.
+@c
+Bei schwerer Aortenstenose ist die Kammer auf ausreichende Füllung und Gefäßwiderstand angewiesen. Rasche Vasodilatation kann den Blutdruck gefährlich senken.
+@r
+Vor Nitroglycerin nach bekannter Aortenstenose fragen, ebenso nach PDE-5-Hemmern und Hinweisen auf Rechtsherzinfarkt. Die Gabe folgt lokaler Freigabe oder ärztlicher Anordnung.
+@s
+- Reihenfolge der Klappen: Trikuspidal, Pulmonal, Mitral, Aorta.
+- Erster Ton Segelklappen, zweiter Ton Taschenklappen.
+- Stenose belastet mit Druck, Insuffizienz mit Volumen.
+@t
+Mitralklappe|zweizipflige Segelklappe|Valva mitralis|Ventil zwischen linkem Vorhof und linker Kammer.|Insuffizienz verursacht ein Systolikum über der Herzspitze.
+Aortenklappe|Taschenklappe zur Aorta|Valva aortae|Ventil zwischen linker Kammer und Aorta.|Stenose ist einer der häufigsten Klappenfehler im Alter.
+Systole|Anspannung und Austreibung|Systole|Phase, in der die Kammern Blut auswerfen.|
+Diastole|Erschlaffung und Füllung|Diastole|Phase der Kammerfüllung; das linke Myokard wird überwiegend jetzt durchblutet.|Bei Tachykardie verkürzt.
+@q
+R 1 Bringe den Weg des Blutes ab der Hohlvene in die richtige Reihenfolge :: Hohlvenen > Rechter Vorhof > Trikuspidalklappe > Rechte Kammer > Pulmonalklappe > Lungenarterien > Lungenkapillaren > Lungenvenen > Linker Vorhof > Mitralklappe > Linke Kammer > Aortenklappe > Aorta :: Erst rechts, dann Lunge, dann links, dann Körper.
+? 1 Welches Gefäß führt sauerstoffreiches Blut?
++ V. pulmonalis :: Lungenvenen bringen frisch oxygeniertes Blut zum linken Vorhof.
+- A. pulmonalis :: Sie führt sauerstoffarmes Blut zur Lunge.
+- V. cava superior :: Sie führt venöses Blut aus Kopf und Armen.
+- Sinus coronarius :: Er sammelt das sauerstoffarme Blut des Herzmuskels.
+? 2 Der erste Herzton entsteht durch den Schluss von
++ Mitral- und Trikuspidalklappe :: Sie schließen zu Beginn der Systole.
+- Aorten- und Pulmonalklappe :: Ihr Schluss erzeugt den zweiten Herzton.
+- Venenklappen :: Sie erzeugen keinen Herzton.
+- Allen vier Klappen gleichzeitig :: Dann könnte kein Blut fließen.
+X 2 Eine Klappenstenose bedeutet, dass die Klappe nicht mehr dicht schließt. :: Bei einer Stenose öffnet die Klappe nicht vollständig, undicht ist sie bei der Insuffizienz. :: Beide Fehler können gemeinsam auftreten.
+L 1 Zwischen linker Kammer und Hauptschlagader liegt die [[Aortenklappe]]. :: Sie ist eine Taschenklappe.
+
+## erregung | Erregungsbildung und Erregungsleitung | 2 | 13 | schema:erregung | wall of heart | herz.blutweg,zelle.membran
+Das Herz besitzt einen eigenen Taktgeber und ein Leitungsnetz, das den Schlag ordnet.
+@a
+- **Sinusknoten** (_Nodus sinuatrialis_): primärer Schrittmacher
+- **AV-Knoten** (_Nodus atrioventricularis_): sekundärer Schrittmacher und Verzögerungsstation
+- **His-Bündel** (_Fasciculus atrioventricularis_)
+- **Tawara-Schenkel** (rechts, links)
+- **Purkinje-Fasern**
+@l
+Der Sinusknoten liegt an der Mündung der V. cava superior in den rechten Vorhof, der AV-Knoten am Boden des rechten Vorhofs nahe dem Septum.
+@f
+Die Verzögerung im AV-Knoten (etwa 0,1 s) lässt den Vorhöfen Zeit, die Kammern zu füllen. Zudem schützt sie die Kammern vor zu schnellen Vorhoffrequenzen.
+N Eigenfrequenzen: Sinusknoten 60–100/min in Ruhe, AV-Knoten etwa 40–60/min, Kammern etwa 20–40/min. Sportler liegen in Ruhe oft unter 60/min, Kinder deutlich höher.
+4|Schrittmacherzellen haben kein stabiles Ruhepotenzial. Der Einstrom über HCN-Kanäle (I_f, „funny current“) depolarisiert sie langsam bis zur Schwelle, der Aufstrich läuft über Calciumkanäle. Arbeitsmyokard besitzt dagegen einen schnellen Natriumeinstrom und ein Calciumplateau. Dessen lange Refraktärzeit verhindert eine Tetanie.
+@b
+Sinus- und AV-Knoten werden meist von der rechten Koronararterie versorgt.
+@n
+Sympathikus (β₁-Rezeptoren) steigert Frequenz, Überleitung und Kraft. Der N. vagus (M₂-Rezeptoren) bremst Sinus- und AV-Knoten.
+@z
+Elektrolyte, vor allem Kalium, beeinflussen die Erregung stark. Hyperkaliämie bremst die Leitung bis zum Stillstand.
+@k
+- AV-Blockierung I bis III
+- Vorhofflimmern
+- Ventrikuläre Tachykardie, Kammerflimmern
+@c
+Beim **AV-Block III** schlagen Vorhöfe und Kammern unabhängig voneinander. Ein Ersatzrhythmus hält den Kreislauf aufrecht oder auch nicht.
+@r
+Instabile Bradykardie erkennt man an Schock, Synkope, Myokardischämie oder schwerer Herzinsuffizienz. Atropin, transkutanes Pacing und Adrenalin gehören in die Hand entsprechend befugten Personals.
+@s
+- Sinusknoten → AV-Knoten → His-Bündel → Schenkel → Purkinje-Fasern.
+- Fällt der Taktgeber aus, springt der nächstlangsamere ein.
+- Die AV-Verzögerung ermöglicht Füllung.
+@t
+Sinusknoten|primärer Taktgeber|Nodus sinuatrialis|Schrittmachergewebe im rechten Vorhof mit der höchsten Eigenfrequenz.|Sick-Sinus-Syndrom.
+AV-Knoten|Vorhof-Kammer-Knoten|Nodus atrioventricularis|Einzige reguläre elektrische Verbindung zwischen Vorhöfen und Kammern (mit His-Bündel).|AV-Block; Adenosin unterbricht kurz die Leitung.
+Purkinje-Faser|Endstrecke der Erregungsleitung|Rami subendocardiales|Schnell leitende Fasern, die das Kammermyokard erregen.|
+Refraktärzeit|Unerregbarkeitsphase||Zeit nach einem Aktionspotenzial, in der keine neue Erregung möglich ist.|Schützt das Herz vor Dauerkontraktion.
+@q
+R 2 Ordne die Erregungsleitung :: Sinusknoten > Vorhofmyokard > AV-Knoten > His-Bündel > Tawara-Schenkel > Purkinje-Fasern > Kammermyokard :: Der AV-Knoten verzögert, danach geht es sehr schnell.
+? 2 Der Sinusknoten fällt aus. Was geschieht typischerweise?
++ Der AV-Knoten übernimmt mit etwa 40–60/min :: Er ist der sekundäre Schrittmacher.
+- Das Herz bleibt immer sofort stehen :: Meist springt ein Ersatzrhythmus ein.
+- Die Frequenz steigt auf 150/min :: Ersatzzentren sind langsamer, nicht schneller.
+- Das Gehirn gibt den Takt vor :: Das Nervensystem moduliert nur.
+? 4 Welcher Ionenstrom trägt den Aufstrich im Sinusknoten?
++ Calciumeinstrom :: Schnelle Natriumkanäle spielen dort kaum eine Rolle.
+- Schneller Natriumeinstrom :: Er prägt das Arbeitsmyokard.
+- Kaliumausstrom :: Er repolarisiert.
+- Chlorideinstrom :: Er ist hier nicht bestimmend.
+X 3 Der AV-Knoten leitet Erregungen beschleunigt weiter. :: Der AV-Knoten verzögert die Überleitung. :: So können sich die Kammern füllen.
+L 2 Der parasympathische Nerv, der das Herz bremst, ist der Nervus [[vagus]]. :: Er wirkt über M₂-Rezeptoren.
+
+## ekg | Das EKG verstehen | 3 | 15 | schema:ekg | wall of heart | herz.erregung
+Das EKG zeichnet die Summe der elektrischen Vorgänge auf. Es zeigt nicht, ob das Herz auch pumpt.
+@a
+- **P-Welle**: Erregung der Vorhöfe
+- **PQ-Zeit**: Überleitung bis zur Kammer
+- **QRS-Komplex**: Erregung der Kammern
+- **ST-Strecke**: Kammern vollständig erregt
+- **T-Welle**: Rückbildung der Kammererregung
+N Richtwerte Erwachsene: PQ 0,12–0,20 s, QRS bis 0,11 s, frequenzkorrigierte QT-Zeit meist unter 450 ms (Männer) und 460 ms (Frauen).
+@l
+Zwölf Ableitungen blicken aus verschiedenen Richtungen auf das Herz: **II, III, aVF** inferior (Hinterwand), **I, aVL, V5–V6** lateral, **V1–V4** Septum und Vorderwand.
+@f
+Papiergeschwindigkeit in Deutschland meist **50 mm/s**: 1 mm = 0,02 s. Bei 25 mm/s entspricht 1 mm = 0,04 s. Kalibrierung: 10 mm = 1 mV.
+Vorgehen: Frequenz, Rhythmus, P-Wellen, PQ, QRS-Breite, Lagetyp, ST-Strecke, T-Welle, QT.
+@z
+Die Ableitungen verraten das Gefäß: Vorderwand meist RIVA (LAD), Hinterwand meist rechte Koronararterie, Seitenwand meist RCX.
+@k
+- **STEMI**: ST-Hebung in mindestens zwei benachbarten Ableitungen
+- **Vorhofflimmern**: unregelmäßige RR-Abstände, keine P-Wellen
+- **Hyperkaliämie**: hohe spitze T-Wellen, verbreiterter QRS
+- **Kammerflimmern**: ungeordnete Ausschläge ohne QRS
+4|STEMI-Schwellen nach ESC in V2–V3: ≥ 2,5 mm bei Männern unter 40 Jahren, ≥ 2 mm bei Männern ab 40 Jahren, ≥ 1,5 mm bei Frauen; in den übrigen Ableitungen ≥ 1 mm. Bei Hinterwandinfarkt rechtspräkordiale Ableitungen (V3R–V4R) schreiben.
+@c
+Ein unauffälliges EKG schließt einen Infarkt nicht aus. Verlauf und Troponin zählen mit.
+@r
+Bei Verdacht auf akutes Koronarsyndrom 12-Kanal-EKG so früh wie möglich, Ziel innerhalb von 10 Minuten nach Erstkontakt. Bei STEMI Voranmeldung im Herzkatheterlabor.
+! Elektrische Aktivität ohne tastbaren Puls ist eine pulslose elektrische Aktivität (PEA): sofort reanimieren.
+@s
+- P Vorhof, QRS Kammer, T Erholung.
+- Erst systematisch auswerten, dann interpretieren.
+- Immer den Patienten behandeln, nicht den Monitor.
+@t
+STEMI|ST-Hebungsinfarkt||Herzinfarkt mit anhaltender ST-Hebung, meist durch kompletten Gefäßverschluss.|Schnellstmögliche Wiedereröffnung des Gefäßes (PCI).
+QRS-Komplex|Kammererregung||Abschnitt des EKG, der die Depolarisation der Kammern zeigt.|Verbreitert bei Schenkelblock oder ventrikulärem Ursprung.
+Vorhofflimmern|Vorhofflimmern|Fibrillatio atriorum|Ungeordnete Vorhoferregung mit absolut unregelmäßiger Überleitung.|Risiko für Schlaganfall durch Thromben.
+@q
+? 2 Was zeigt der QRS-Komplex?
++ Erregungsausbreitung in den Kammern :: Die Kammermuskulatur depolarisiert.
+- Erregung der Vorhöfe :: Das ist die P-Welle.
+- Rückbildung der Kammererregung :: Das ist die T-Welle.
+- Mechanische Pumpleistung :: Das EKG misst nur elektrische Vorgänge.
+? 3 ST-Hebungen in II, III und aVF sprechen für
++ Hinterwandinfarkt :: Diese Ableitungen blicken auf die inferiore Wand.
+- Vorderwandinfarkt :: Er zeigt sich in V1–V4.
+- Seitenwandinfarkt :: Er zeigt sich in I, aVL, V5–V6.
+- Hyperkaliämie :: Typisch sind spitze T-Wellen und breiter QRS.
+R 2 Ordne die EKG-Abschnitte :: P-Welle > PQ-Strecke > QRS-Komplex > ST-Strecke > T-Welle :: Der Ablauf folgt der Erregung vom Vorhof bis zur Repolarisation der Kammer.
+X 3 Ein normales EKG schließt einen Herzinfarkt sicher aus. :: Ein Herzinfarkt ist auch bei normalem EKG möglich. :: Beim NSTEMI können ST-Hebungen fehlen; Verlaufskontrollen sind nötig.
+L 3 Bei 50 mm/s entspricht 1 mm auf dem EKG-Papier [[0,02]] Sekunden. :: 1 s / 50 mm = 0,02 s.
+
+## hzv | Herzzyklus und Herzzeitvolumen | 3 | 12 | herzinnen | wall of heart,valve | herz.blutweg
+Wie viel Blut das Herz pro Minute fördert, bestimmt die Versorgung aller Organe.
+@a
+Der Herzzyklus hat vier Phasen: **Anspannung**, **Austreibung** (Systole), **Entspannung**, **Füllung** (Diastole).
+@f
+**Herzzeitvolumen (HZV) = Herzfrequenz × Schlagvolumen.**
+N Erwachsene in Ruhe: Schlagvolumen etwa 70 ml, Frequenz 60–100/min, HZV etwa 5 l/min. Abhängig von Körpergröße, Alter und Training.
+- **Vorlast**: Dehnung der Kammer vor der Kontraktion (Füllung)
+- **Nachlast**: Wandspannung, gegen die ausgeworfen wird (vor allem Blutdruck)
+- **Kontraktilität**: Kraft unabhängig von der Vorlast
+**Frank-Starling-Mechanismus**: Stärkere Füllung führt innerhalb gewisser Grenzen zu größerem Schlagvolumen.
+4|Ejektionsfraktion = Schlagvolumen / enddiastolisches Volumen, normal etwa 55–70 %. Beispiel: 70 ml / 120 ml ≈ 58 %. Im Druck-Volumen-Diagramm entspricht die umschlossene Fläche der Schlagarbeit.
+@b
+Die linke Kammer wird überwiegend in der Diastole durchblutet. Bei hoher Frequenz verkürzt sich vor allem die Diastole. Dadurch sinken Füllung und Koronardurchblutung.
+@n
+Sympathikus steigert Frequenz und Kontraktilität (β₁).
+@z
+O₂-Angebot = HZV × O₂-Gehalt des Blutes. Anämie, Hypoxie und niedriges HZV verstärken sich gegenseitig.
+@k
+**Herzinsuffizienz**: Das Herz fördert nicht genug oder nur bei erhöhtem Füllungsdruck. Formen: reduzierte (HFrEF), leicht reduzierte (HFmrEF) und erhaltene Auswurffraktion (HFpEF).
+@c
+Betablocker verhindern die kompensatorische Tachykardie. Ein Schock kann dadurch verschleiert sein.
+@r
+Kardiales Lungenödem: Oberkörper hoch, Sauerstoff bei Hypoxämie, nichtinvasive Beatmung (CPAP) nach Qualifikation und Freigabe. Volumengabe kann hier schaden.
+@s
+- HZV = HF × SV.
+- Mehr Füllung steigert das Schlagvolumen, bis das Optimum überschritten ist.
+- Sehr hohe Frequenzen senken das HZV wieder.
+@t
+Herzzeitvolumen|Blutfördermenge pro Minute||Produkt aus Herzfrequenz und Schlagvolumen.|Im kardiogenen Schock erniedrigt.
+Vorlast|Füllungsbelastung||Enddiastolische Wandspannung bzw. Dehnung des Ventrikels.|Nitrate senken vor allem die Vorlast.
+Nachlast|Auswurfwiderstand||Wandspannung während der Austreibung.|Erhöht bei Hypertonie und Aortenstenose.
+Ejektionsfraktion|Auswurffraktion||Anteil des enddiastolischen Volumens, der pro Schlag ausgeworfen wird.|Einteilung der Herzinsuffizienz.
+@q
+? 3 Herzfrequenz 80/min, Schlagvolumen 60 ml. Wie groß ist das HZV?
++ 4,8 l/min :: 80 × 60 ml = 4800 ml.
+- 1,3 l/min :: Hier wurde dividiert statt multipliziert.
+- 7,5 l/min :: Das entspräche etwa 94 ml Schlagvolumen.
+- 480 ml/min :: Hier fehlt eine Zehnerpotenz.
+? 3 Warum sinkt das HZV bei 200 Schlägen pro Minute oft?
++ Die Füllungszeit in der Diastole wird zu kurz :: Weniger Füllung bedeutet kleineres Schlagvolumen.
+- Die Klappen öffnen sich nicht mehr :: Sie öffnen, aber die Zeit reicht nicht für die Füllung.
+- Das Blutvolumen sinkt schlagartig :: Das Gesamtvolumen bleibt gleich.
+- Der Gefäßwiderstand wird null :: Der Widerstand verschwindet nicht.
+L 3 Den Zusammenhang zwischen Füllung und Schlagvolumen beschreibt der Frank-[[Starling]]-Mechanismus. :: Mehr Dehnung führt zu kräftigerer Kontraktion.
+X 4 Die linke Herzkammer wird vor allem in der Systole durchblutet. :: Die linke Kammer wird vor allem in der Diastole durchblutet. :: In der Systole drückt das Myokard seine Gefäße zusammen.
+
+## gefaesse | Gefäße und Blutdruck | 2 | 12 | thoraxgefaesse | gefaesse | herz.blutweg
+Arterien verteilen, Kapillaren tauschen aus, Venen speichern.
+@a
+Arterien- und Venenwand haben drei Schichten: **Intima**, **Media**, **Adventitia**. Arterien besitzen eine kräftige Media, Venen dünne Wände und an den Gliedmaßen Klappen. Kapillaren bestehen nur aus Endothel und Basalmembran.
+@l
+Aorta → Arterien → Arteriolen → Kapillaren → Venolen → Venen → Hohlvenen. Etwa 60 bis 70 % des Blutes befinden sich im venösen System.
+@f
+**Arteriolen** sind die wichtigsten Widerstandsgefäße. Vereinfacht gilt: **mittlerer arterieller Druck (MAP) ≈ HZV × peripherer Widerstand**. Schätzung: MAP ≈ diastolisch + 1/3 × (systolisch − diastolisch).
+N Blutdruck Erwachsene: Die ESC 2024 nennt unter 120/70 mmHg „nicht erhöht“, 120–139/70–89 mmHg „erhöht“ und ab 140/90 mmHg (Praxismessung) Hypertonie. Kinder haben altersabhängig niedrigere Werte.
+@b
+Große Gefäße besitzen eigene kleine Gefäße in der Wand (_Vasa vasorum_).
+@n
+Der Sympathikus verengt Gefäße über α₁-Rezeptoren. Pressorezeptoren in Karotissinus und Aortenbogen melden Druckänderungen an die Medulla oblongata.
+4|Hagen-Poiseuille: Der Widerstand ist umgekehrt proportional zur 4. Potenz des Radius. Eine Halbierung des Radius erhöht den Widerstand auf das 16-Fache. Das gilt auch für Venenzugänge: kurz und dick fließt am schnellsten.
+@z
+Langfristig regelt die Niere den Blutdruck über Volumen und das Renin-Angiotensin-Aldosteron-System.
+@k
+- Arteriosklerose
+- Aortenaneurysma und **Aortendissektion**: plötzlicher, reißender Schmerz zwischen den Schulterblättern
+- Thrombose, Varizen
+@c
+Zu kleine Manschetten messen falsch hohe, zu große falsch niedrige Werte.
+@r
+Blutdruck bei Thoraxschmerz an **beiden Armen** messen: Eine deutliche Seitendifferenz (über 20 mmHg) kann auf eine Dissektion hinweisen. Bei akutem peripherem Arterienverschluss an die sechs P denken: Pain, Pallor, Pulselessness, Paresthesia, Paralysis, Prostration.
+@s
+- Arteriolen regeln den Widerstand, Venen speichern.
+- MAP ≈ HZV × Widerstand.
+- Radius halbiert bedeutet Widerstand mal 16.
+@t
+Arteriole|kleine Arterie|Arteriola|Widerstandsgefäß vor den Kapillaren.|Weitstellung führt zum distributiven Schock.
+MAP|mittlerer arterieller Druck||Über den Herzzyklus gemittelter Druck, der die Organe durchblutet.|Bei septischem Schock initial meist Ziel um 65 mmHg.
+Arteriosklerose|Gefäßverkalkung|Arteriosclerosis|Chronische Erkrankung der Gefäßwand mit Plaques.|Ursache von Herzinfarkt, Schlaganfall und pAVK.
+Aortendissektion|Einriss der Aortenwand|Dissectio aortae|Blut wühlt sich durch einen Intimaeinriss in die Media.|Lebensbedrohlich, Schmerz oft reißend und wandernd.
+@q
+? 2 Welche Gefäße bestimmen den peripheren Widerstand am stärksten?
++ Arteriolen :: Sie können ihren Durchmesser stark verändern.
+- Kapillaren :: Sie dienen dem Stoffaustausch und haben zusammen eine große Querschnittsfläche.
+- Venen :: Sie sind Kapazitätsgefäße.
+- Aorta :: Sie ist weit und leitet.
+? 3 Ein Blutdruck von 120/60 mmHg entspricht welchem geschätzten MAP?
++ 80 mmHg :: 60 + 1/3 × 60 = 80.
+- 90 mmHg :: Das wäre der einfache Mittelwert; die Diastole dauert aber länger.
+- 100 mmHg :: Hier wurde falsch gewichtet.
+- 60 mmHg :: Das ist der diastolische Wert.
+X 2 Eine zu schmale Blutdruckmanschette misst zu niedrige Werte. :: Eine zu schmale Manschette misst zu hohe Werte. :: Sie muss stärker aufgepumpt werden, um die Arterie zu verschließen.
+L 4 Halbiert sich der Gefäßradius, steigt der Widerstand auf das [[16/sechzehn]]-Fache. :: 2 hoch 4 = 16.
+
+## koronarien | Koronararterien und akutes Koronarsyndrom | 3 | 14 | koronarien | wall of heart,coronary | herz.hzv,herz.ekg
+Das Herz versorgt sich über zwei Arterien selbst. Verschließt sich eine, stirbt Muskel ab.
+@a
+- **Linke Koronararterie**: teilt sich in **RIVA** (LAD, vorderer Zwischenkammerast) und **RCX** (Ramus circumflexus)
+- **Rechte Koronararterie (RCA)**: rechte Kammer, Hinterwand, meist Sinus- und AV-Knoten
+@l
+Die Gefäße verlaufen in den Furchen auf der Herzoberfläche unter dem Epikard. Der RIVA zieht im _Sulcus interventricularis anterior_ zur Herzspitze.
+@f
+Das Myokard schöpft bereits in Ruhe etwa 70 % des Sauerstoffs aus. Mehrbedarf lässt sich deshalb fast nur durch mehr Durchblutung decken.
+@b
+Koronararterien sind **funktionelle Endarterien**: Kollateralen reichen bei plötzlichem Verschluss meist nicht aus.
+@n
+Schmerzfasern laufen mit dem Sympathikus zu den Segmenten C8 bis Th4/5. Daher strahlt Herzschmerz in Arm, Hals, Kiefer oder Oberbauch aus.
+@z
+Diabetes kann Nerven schädigen: Infarkte verlaufen dann eher schmerzarm („stumm“).
+@k
+**Akutes Koronarsyndrom (ACS)**: instabile Angina pectoris, NSTEMI, STEMI. Ursache ist meist die Ruptur oder Erosion einer Plaque mit Thrombus.
+4|Der Infarkt schreitet vom Endokard zum Epikard fort („Wellenfront“). Hochsensitives Troponin steigt nach wenigen Stunden an; entscheidend ist die Dynamik.
+@c
+Leitsymptome: retrosternaler Druck über Minuten, Ausstrahlung, Atemnot, Kaltschweiß, Übelkeit, Angst. Frauen, ältere Menschen und Menschen mit Diabetes zeigen häufiger untypische Beschwerden.
+@r
+- Ruhe, Oberkörper leicht erhöht, Defibrillator bereit
+- 12-Kanal-EKG innerhalb von 10 Minuten
+- Sauerstoff nur bei SpO₂ < 90 % oder Atemnot (ESC 2023)
+- Acetylsalicylsäure, Antikoagulation, Analgesie, Nitrat nach Qualifikation, Freigabe und Kontraindikationen
+! Kein Nitrat bei Hypotonie, Verdacht auf Rechtsherzinfarkt oder kürzlicher Einnahme von PDE-5-Hemmern.
+@s
+- RIVA Vorderwand, RCX Seitenwand, RCA Hinterwand.
+- „Zeit ist Muskel“: früher erkannt, mehr gerettet.
+- Sauerstoff nicht routinemäßig bei normaler Sättigung.
+@t
+Angina pectoris|Brustenge|Angina pectoris|Brustschmerz durch vorübergehende Minderdurchblutung des Herzmuskels.|Instabil: neu, in Ruhe oder zunehmend.
+Herzinfarkt|Herzmuskeluntergang|Infarctus myocardii|Absterben von Herzmuskel durch Durchblutungsstopp.|Nachweis durch Troponindynamik und Klinik.
+RIVA|vorderer Zwischenkammerast|Ramus interventricularis anterior|Ast der linken Koronararterie, versorgt Vorderwand und Septum.|Verschluss führt zum Vorderwandinfarkt.
+Troponin|Herzmuskeleiweiß||Protein des kontraktilen Apparats, wird bei Zellschaden freigesetzt.|Auch bei Nierenschwäche, Myokarditis oder Lungenembolie erhöht.
+@q
+? 3 SpO₂ 96 %, Verdacht auf STEMI, keine Atemnot. Was gilt für Sauerstoff?
++ Keine routinemäßige Gabe :: Laut ESC 2023 nur bei Hypoxämie (SpO₂ < 90 %) oder Atemnot; unnötiger Sauerstoff bringt keinen Vorteil.
+- Immer 15 l/min :: Das war früher üblich, gilt heute nicht mehr.
+- 2 l/min für alle Patienten :: Ohne Hypoxämie besteht keine Indikation.
+- Sauerstoff nur nach Nitratgabe :: Beides hängt nicht zusammen.
+? 2 Welches Gefäß ist beim Vorderwandinfarkt meist verschlossen?
++ RIVA (LAD) :: Es versorgt Vorderwand und großen Teil des Septums.
+- RCA :: Sie versorgt meist die Hinterwand.
+- RCX :: Er versorgt die Seitenwand.
+- A. pulmonalis :: Sie führt Blut zur Lunge.
+R 3 Ordne die Entstehung eines STEMI :: Plaque in der Koronararterie > Ruptur der Plaque > Anlagerung von Thrombozyten > Verschluss durch Thrombus > Sauerstoffmangel des Myokards > Nekrose :: Thrombozyten sind der Angriffspunkt der Acetylsalicylsäure.
+X 3 Ein Herzinfarkt verursacht immer starke Brustschmerzen. :: Ein Herzinfarkt kann schmerzarm oder untypisch verlaufen. :: Besonders bei Diabetes, im Alter und häufiger bei Frauen.

@@ -1,0 +1,183 @@
+# zelle | Zellbiologie und Histologie | Cytologia et Histologia | schema:zelle | Grundlagen | - | histo,biochemie,physio
+Von der Zelle zum Gewebe: Hier entstehen die Vorgänge, die später Herzschlag, Atmung und Medikamentenwirkung erklären.
+
+## zellaufbau | Aufbau der Zelle | 1 | 10 | schema:zelle | - | -
+Jede Zelle ist eine kleine Fabrik mit Hülle, Bauplan und Kraftwerken.
+@a
+- **Zellmembran**: Doppelschicht aus Phospholipiden mit Proteinen und Cholesterin
+- **Zellkern** (_Nucleus_): enthält die DNA
+- **Mitochondrien**: bilden den größten Teil des ATP
+- **Raues endoplasmatisches Retikulum**: Proteinsynthese an Ribosomen
+- **Glattes ER**: Lipidsynthese, Entgiftung, Calciumspeicher in Muskelzellen
+- **Golgi-Apparat**: verändert, sortiert und verpackt Proteine
+- **Lysosomen**: Abbau durch saure Enzyme
+- **Zytoskelett**: Form, Transport, Bewegung
+@l
+Mitochondrien sind besonders zahlreich in Zellen mit hohem Energiebedarf: Herzmuskel, Nierentubulus, Leber.
+@f
+Die Zelle nimmt Stoffe auf, erzeugt Energie, bildet Proteine, kommuniziert über Rezeptoren und teilt sich. Ohne ATP versagen zuerst die Ionenpumpen.
+4|Mitochondrien besitzen eine eigene ringförmige DNA, die über die Eizelle vererbt wird. An der inneren Membran sitzen die Komplexe der Atmungskette.
+@z
+Reife Erythrozyten besitzen weder Kern noch Mitochondrien. Sie gewinnen ATP nur durch anaerobe Glykolyse.
+@k
+Fällt die Durchblutung aus (Ischämie), sinkt ATP. Die Na⁺/K⁺-Pumpe versagt, Natrium und Wasser strömen ein, die Zelle schwillt. Hält der Mangel an, folgt der Zelltod (Nekrose).
+@c
+**Nekrose** ist ein unkontrollierter Zelluntergang mit Entzündung. **Apoptose** ist ein geordneter, programmierter Zelltod ohne Entzündung.
+@r
+Nervenzellen des Gehirns nehmen schon nach etwa 3 bis 5 Minuten ohne Durchblutung bei normaler Körpertemperatur Schaden. Darum zählt bei Kreislaufstillstand jede Minute; Kälte verlängert die Zeit.
+@s
+- Mitochondrien liefern ATP, der Kern den Bauplan, die Membran die Grenze.
+- Sauerstoffmangel trifft zuerst die Ionenpumpen.
+- Nekrose macht Entzündung, Apoptose nicht.
+@t
+Mitochondrium|Zellkraftwerk|Mitochondrium|Organell mit Doppelmembran, Ort von Citratzyklus und Atmungskette.|Zyanid blockiert die Atmungskette (Cytochrom-c-Oxidase).
+Apoptose|programmierter Zelltod|Apoptosis|Geordneter Zellabbau ohne Entzündungsreaktion.|Gestört bei Tumorerkrankungen.
+Nekrose|Gewebsuntergang|Necrosis|Zelltod durch Schädigung mit Platzen der Zelle und Entzündung.|Myokardnekrose setzt Troponin frei.
+Ribosom|Eiweißfabrik|Ribosoma|Komplex aus RNA und Protein, der mRNA in Protein übersetzt.|Angriffspunkt vieler Antibiotika, z. B. Makrolide.
+@q
+? 1 Welches Organell liefert den größten Teil des ATP?
++ Mitochondrium :: Hier läuft die oxidative Phosphorylierung ab.
+- Golgi-Apparat :: Er verpackt und sortiert Proteine.
+- Lysosom :: Es baut Stoffe ab.
+- Zellkern :: Er speichert die Erbinformation.
+? 3 Warum schwillt eine ischämische Zelle an?
++ Die Na⁺/K⁺-ATPase fällt aus, Natrium und Wasser strömen ein :: Ohne ATP bricht der Natriumgradient zusammen, Wasser folgt osmotisch.
+- Glukose sammelt sich unbegrenzt in der Zelle :: Bei Ischämie fehlt der Nachschub an Glukose.
+- Die Membran wird dicker :: Die Membran wird nicht dicker, sondern durchlässiger.
+- Calcium verlässt die Zelle :: Calcium strömt im Gegenteil ein und aktiviert abbauende Enzyme.
+X 2 Reife rote Blutkörperchen gewinnen ihre Energie in Mitochondrien. :: Reife Erythrozyten haben keine Mitochondrien und nutzen nur die anaerobe Glykolyse. :: So verbrauchen sie den transportierten Sauerstoff nicht selbst.
+L 2 Der programmierte Zelltod ohne Entzündung heißt [[Apoptose]]. :: Bei der Nekrose platzt die Zelle und löst Entzündung aus.
+
+## membran | Membrantransport und Osmose | 2 | 11 | schema:membran | - | zelle.zellaufbau
+Die Zellmembran entscheidet, was hinein und hinaus darf. Darauf beruhen Infusionen, Nervenimpulse und Diuretika.
+@a
+Kleine, fettlösliche Teilchen (O₂, CO₂) diffundieren frei durch die Lipidschicht. Ionen, Glukose und Wasser brauchen Kanäle, Carrier oder Pumpen.
+@f
+- **Einfache Diffusion**: entlang des Konzentrationsgefälles, ohne Energie
+- **Erleichterte Diffusion**: über Kanäle oder Carrier (z. B. GLUT für Glukose), ohne Energie
+- **Primär aktiver Transport**: direkt ATP-abhängig, z. B. Na⁺/K⁺-ATPase (3 Na⁺ hinaus, 2 K⁺ hinein)
+- **Sekundär aktiver Transport**: nutzt den Natriumgradienten, z. B. SGLT
+- **Osmose**: Wasser strömt zur Seite der höheren Teilchenkonzentration
+- **Endo- und Exozytose**: Transport in Bläschen
+4|Das Ruhemembranpotenzial liegt nahe am Kaliumgleichgewichtspotenzial, weil in Ruhe vor allem Kaliumkanäle offen sind. Die Nernst-Gleichung beschreibt das Gleichgewicht eines Ions, die Goldman-Gleichung berücksichtigt mehrere Ionen.
+N Plasmaosmolalität: etwa 280–296 mosmol/kg beim Erwachsenen, laborabhängig.
+@z
+Der Natriumgradient treibt Glukoseaufnahme im Darm, Rückresorption in der Niere und das Aktionspotenzial an.
+@k
+**Mukoviszidose**: defekter Chloridkanal CFTR, dadurch zähes Sekret in Lunge und Pankreas.
+@c
+Infusionen: Isotone Lösungen verändern das Zellvolumen kaum. Freies Wasser (z. B. Glukose 5 % nach Verstoffwechselung) verteilt sich in die Zellen und kann ein Hirnödem verstärken.
+@r
+Zum Volumenersatz dienen balancierte Vollelektrolytlösungen. Glukose 5 % ist kein Volumenersatzmittel und bei Schädel-Hirn-Trauma ungeeignet.
+@s
+- Passiver Transport folgt dem Gefälle, aktiver braucht Energie.
+- Die Na⁺/K⁺-Pumpe hält den Gradienten aufrecht.
+- Wasser folgt den gelösten Teilchen.
+@t
+Osmose|Wasserdiffusion durch halbdurchlässige Membran|Osmosis|Wasserbewegung zur Seite der höheren Konzentration gelöster Teilchen.|Grundlage der Wirkung von Mannitol und hypertoner Kochsalzlösung.
+Diffusion|Teilchenausbreitung|Diffusio|Passive Bewegung entlang eines Konzentrationsgefälles.|Gasaustausch in den Alveolen.
+Na⁺/K⁺-ATPase|Natrium-Kalium-Pumpe||Membranpumpe, die unter ATP-Verbrauch 3 Na⁺ hinaus und 2 K⁺ hinein befördert.|Wird durch Herzglykoside (Digitalis) gehemmt.
+@q
+? 2 Welche Aussage zur Na⁺/K⁺-ATPase stimmt?
++ Sie pumpt 3 Na⁺ hinaus und 2 K⁺ hinein :: Dadurch bleibt innen viel Kalium, außen viel Natrium.
+- Sie pumpt 3 K⁺ hinaus und 2 Na⁺ hinein :: Die Richtung ist genau umgekehrt.
+- Sie arbeitet ohne ATP :: Sie ist primär aktiv und verbraucht ATP.
+- Sie transportiert Glukose :: Glukose wird über GLUT oder SGLT transportiert.
+? 3 Warum ist Glukose 5 % kein geeigneter Volumenersatz?
++ Nach Aufnahme der Glukose bleibt freies Wasser, das sich in alle Räume verteilt :: Nur ein kleiner Teil bleibt im Gefäß, Hirnschwellung kann zunehmen.
+- Sie senkt sofort den Blutzucker :: Glukose erhöht den Blutzucker.
+- Sie enthält zu viel Natrium :: Sie enthält kein Natrium.
+- Sie kann nicht intravenös gegeben werden :: Sie wird i.v. gegeben, nur nicht als Volumenersatz.
+L 2 Wasser strömt bei der Osmose zur Seite der [[höheren/hohen]] Teilchenkonzentration. :: Dadurch gleichen sich die Konzentrationen an.
+X 1 Sauerstoff wird durch eine ATP-Pumpe in die Zelle transportiert. :: Sauerstoff diffundiert passiv durch die Membran. :: Er ist klein und fettlöslich.
+
+## gewebe | Die vier Grundgewebe | 2 | 11 | muskelnvorn | muskeln,skelett | zelle.zellaufbau
+Aus nur vier Gewebetypen bestehen alle Organe.
+@a
+- **Epithelgewebe**: Zellverbände an Oberflächen und in Drüsen
+- **Binde- und Stützgewebe**: Fett, Sehnen, Knorpel, Knochen; auch Blut wird dazu gezählt
+- **Muskelgewebe**: Skelett-, Herz- und glatte Muskulatur
+- **Nervengewebe**: Neurone und Gliazellen
+@l
+- Mehrschichtig verhorntes Plattenepithel: Haut
+- Mehrreihiges Flimmerepithel: Atemwege
+- Einschichtiges Zylinderepithel: Magen und Darm
+- Urothel (Übergangsepithel): Harnblase
+- Endothel: Innenseite der Gefäße
+@f
+Epithel schützt, resorbiert und sezerniert. Bindegewebe hält zusammen und speichert. Muskelgewebe erzeugt Kraft. Nervengewebe verarbeitet Signale.
+@b
+Epithel und Gelenkknorpel sind **gefäßfrei** und werden durch Diffusion ernährt. Deshalb heilt Knorpel schlecht.
+@n
+Freie Nervenendigungen reichen bis in das Epithel, daher ist oberflächliche Haut- und Hornhautverletzung sehr schmerzhaft.
+@z
+4|Zellkontakte bestimmen die Funktion: _Tight junctions_ dichten ab (Blut-Hirn-Schranke), Desmosomen halten zusammen (Haut, Herz), _Gap junctions_ koppeln elektrisch (Herzmuskel).
+@k
+- **Karzinom**: bösartiger Tumor aus Epithel
+- **Sarkom**: bösartiger Tumor aus Binde-, Stütz- oder Muskelgewebe
+- **Metaplasie**: Umwandlung einer Gewebeart, z. B. Verlust des Flimmerepithels bei Rauchern
+@c
+Bei Verbrennung entscheidet die Tiefe, ob Epithelreste zur Regeneration übrig bleiben.
+@r
+Inhalationstrauma schädigt das Flimmerepithel, die Reinigung der Atemwege fällt aus. Heiserkeit, Ruß im Mund oder versengte Nasenhaare sind Warnzeichen für eine Schwellung der Atemwege.
+@s
+- Vier Grundgewebe: Epithel, Bindegewebe, Muskel, Nerv.
+- Epithel und Knorpel haben keine eigenen Gefäße.
+- Herzmuskelzellen sind über Gap junctions elektrisch gekoppelt.
+@t
+Epithel|Deckgewebe|Epithelium|Zellverband an inneren und äußeren Oberflächen, gefäßfrei.|Ausgangspunkt der Karzinome.
+Endothel|Gefäßinnenhaut|Endothelium|Einschichtiges Plattenepithel der Blut- und Lymphgefäße.|Schädigung fördert Arteriosklerose und Thrombose.
+Desmosom|Haftplatte|Macula adhaerens|Mechanischer Zellkontakt, der Zugkräfte überträgt.|Autoantikörper dagegen verursachen Pemphigus vulgaris.
+@q
+? 2 Welches Epithel kleidet die Harnblase aus?
++ Urothel :: Es passt sich der Dehnung der Blase an.
+- Verhorntes Plattenepithel :: Es kommt in der Haut vor.
+- Flimmerepithel :: Es kommt in den Atemwegen vor.
+- Zylinderepithel :: Es kommt in Magen und Darm vor.
+? 3 Was koppelt Herzmuskelzellen elektrisch?
++ Gap junctions :: Ionen fließen direkt von Zelle zu Zelle, das Herz reagiert als funktionelle Einheit.
+- Tight junctions :: Sie dichten den Zellzwischenraum ab.
+- Desmosomen :: Sie sorgen für mechanischen Halt.
+- Synapsen :: Herzmuskelzellen untereinander brauchen keine Synapsen.
+X 2 Gelenkknorpel heilt gut, weil er stark durchblutet ist. :: Gelenkknorpel ist gefäßfrei und heilt schlecht. :: Er wird durch Diffusion aus der Gelenkflüssigkeit ernährt.
+L 1 Das Gewebe der Körperoberflächen heißt [[Epithel/Epithelgewebe]]. :: Es schützt und bildet auch Drüsen.
+
+## genetik | Vom Gen zum Protein | 4 | 12 | schema:zelle | - | zelle.zellaufbau
+DNA enthält den Bauplan, Proteine erledigen die Arbeit.
+@a
+DNA ist eine Doppelhelix aus Nukleotiden mit den Basen Adenin, Thymin, Guanin, Cytosin. Gepaart sind A–T und G–C. RNA enthält Uracil statt Thymin. Der Mensch hat 46 Chromosomen (22 Autosomenpaare, 2 Geschlechtschromosomen).
+@l
+Transkription findet im Zellkern statt, Translation an den Ribosomen im Zytoplasma und am rauen ER.
+@f
+- **Replikation**: Verdopplung der DNA in der S-Phase
+- **Transkription**: DNA wird in prä-mRNA umgeschrieben, dann gespleißt
+- **Translation**: Ribosomen lesen Codons, tRNA liefert Aminosäuren
+- **Mitose**: zwei erbgleiche Tochterzellen; **Meiose**: vier haploide Keimzellen
+5|Zellzyklus: G1 → S → G2 → M. Cycline und cyclinabhängige Kinasen steuern Kontrollpunkte. p53 stoppt bei DNA-Schäden den Zyklus oder leitet Apoptose ein.
+@z
+Steroidhormone (Cortisol, Aldosteron, Sexualhormone) wirken über intrazelluläre Rezeptoren direkt auf die Transkription. Deshalb setzt ihre Hauptwirkung verzögert ein.
+@k
+- **Trisomie 21**: drei Chromosomen 21
+- **Sichelzellkrankheit**: Punktmutation im β-Globin-Gen (Glutamat durch Valin ersetzt)
+- **Tumoren**: Aktivierung von Onkogenen, Ausfall von Tumorsuppressoren
+@c
+Zytostatika treffen schnell teilende Zellen. Das erklärt Haarausfall, Schleimhautschäden und Knochenmarksuppression.
+@r
+Kortikoide wirken bei Asthma oder Anaphylaxie erst nach Stunden voll. Sie ersetzen nie die sofort wirksamen Medikamente wie Adrenalin oder β₂-Mimetika.
+@s
+- DNA → RNA → Protein.
+- Mitose bildet Körperzellen, Meiose Keimzellen.
+- Wirkung über Genexpression braucht Zeit.
+@t
+Transkription|Umschreiben von DNA in RNA|Transcriptio|Synthese von RNA an einer DNA-Matrize durch RNA-Polymerase.|Angriffspunkt von Kortikoiden.
+Translation|Übersetzung in Protein|Translatio|Proteinsynthese an Ribosomen anhand der mRNA.|Hemmung durch viele Antibiotika.
+Mitose|Zellteilung|Mitosis|Kernteilung mit zwei genetisch identischen Tochterkernen.|Zytostatika wie Taxane stören den Spindelapparat.
+@q
+R 4 Bringe die Proteinbiosynthese in die richtige Reihenfolge :: Transkription im Zellkern > Spleißen der prä-mRNA > Export der mRNA ins Zytoplasma > Translation am Ribosom > Faltung und Modifikation des Proteins :: Erst wird umgeschrieben, dann bearbeitet, dann übersetzt.
+? 4 Warum wirken Glukokortikoide im Notfall verzögert?
++ Ihre Hauptwirkung läuft über veränderte Genexpression :: Neue Proteine müssen erst gebildet werden.
+- Sie werden nicht ins Blut aufgenommen :: Auch intravenös gegeben tritt die Hauptwirkung verzögert ein.
+- Sie blockieren nur Ionenkanäle :: Das würde eher zu schneller Wirkung führen.
+- Sie sind unwirksame Vorstufen von Adrenalin :: Adrenalin entsteht aus Tyrosin.
+L 4 In der RNA ersetzt [[Uracil]] die Base Thymin. :: A paart daher in RNA mit U.
+X 5 p53 beschleunigt die Zellteilung bei DNA-Schäden. :: p53 hält den Zellzyklus an oder leitet Apoptose ein. :: Sein Ausfall kommt bei vielen Tumoren vor.

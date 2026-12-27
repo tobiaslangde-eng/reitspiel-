@@ -1,0 +1,191 @@
+# muskeln | Muskulatur | Systema musculare | muskelnvorn | Bewegungsapparat | zelle | prometheus,physio,ta2,nfs
+Etwa 650 Skelettmuskeln bewegen den Körper, stabilisieren Gelenke und erzeugen Wärme.
+
+## kontraktion | Wie ein Muskel kontrahiert | 2 | 13 | schema:sarkomer | - | nerven.neuron
+Zwei Proteine gleiten aneinander vorbei. Daraus entsteht jede Bewegung.
+@a
+Muskel → Faserbündel → Muskelfaser → Myofibrille → **Sarkomer**. Das Sarkomer enthält dünne **Aktin**- und dicke **Myosinfilamente** zwischen zwei Z-Scheiben.
+@l
+Skelettmuskeln setzen über Sehnen am Knochen an. Herzmuskel gibt es nur im Herzen, glatte Muskulatur in Gefäßen, Darm, Blase, Bronchien und Uterus.
+@f
+Das Aktionspotenzial setzt an der motorischen Endplatte **Acetylcholin** frei. Calcium strömt aus dem sarkoplasmatischen Retikulum, bindet an Troponin und gibt die Bindungsstellen am Aktin frei. Myosinköpfe ziehen die Filamente zusammen. **ATP** löst die Bindung wieder.
+4|Fasertypen: Typ I (langsam, ausdauernd, viel Myoglobin), Typ IIa (schnell, oxidativ-glykolytisch), Typ IIx (schnell, ermüdbar). Glatte Muskulatur nutzt Calmodulin und Myosin-leichte-Ketten-Kinase statt Troponin.
+@b
+Dichte Kapillarnetze; bei Arbeit kann die Muskeldurchblutung auf ein Vielfaches ansteigen.
+@n
+Motorische Einheit: ein Motoneuron mit allen von ihm versorgten Muskelfasern. Feine Muskeln haben kleine Einheiten.
+@z
+Wärmebildung durch Muskelzittern verbraucht viel Sauerstoff. Das belastet unterkühlte und schockierte Patienten.
+@k
+- **Rhabdomyolyse**: Zerfall von Muskelgewebe mit Freisetzung von Kalium und Myoglobin, Gefahr der Nierenschädigung
+- Muskeldystrophien
+- Tetanus: Dauerkontraktion durch Toxin
+@c
+Totenstarre entsteht, weil ohne ATP die Verbindung zwischen Aktin und Myosin nicht gelöst wird. Beginn meist nach etwa 1–2 Stunden am Kiefer, voll ausgeprägt nach etwa 6–12 Stunden (temperaturabhängig).
+@r
+Langes Liegen oder Verschüttung: an **Crush-Syndrom** denken. Bei Befreiung droht Hyperkaliämie mit Rhythmusstörungen. Monitoring, Notarzt, Volumentherapie nach Standard.
+@s
+- Calcium startet, ATP löst.
+- Sarkomer ist die kleinste kontraktile Einheit.
+- Muskelzerfall gefährdet Herz und Niere.
+@t
+Sarkomer|kleinste Kontraktionseinheit|Sarcomerum|Abschnitt der Myofibrille zwischen zwei Z-Scheiben.|
+Motorische Endplatte|Nerv-Muskel-Synapse||Synapse zwischen Motoneuron und Muskelfaser.|Angriffspunkt von Muskelrelaxanzien.
+Rhabdomyolyse|Muskelzerfall|Rhabdomyolysis|Zerfall quergestreifter Muskulatur.|Dunkler Urin, Hyperkaliämie, akute Nierenschädigung.
+@q
+R 2 Ordne die Muskelkontraktion :: Aktionspotenzial am Motoneuron > Freisetzung von Acetylcholin > Depolarisation der Muskelfaser > Calciumfreisetzung > Calcium bindet an Troponin > Aktin und Myosin verbinden sich > Filamente gleiten :: Anschließend wird Calcium unter ATP-Verbrauch zurückgepumpt.
+? 2 Welche Aufgabe hat ATP am Myosinkopf?
++ Es löst die Verbindung zum Aktin :: Ohne ATP bleibt der Muskel starr.
+- Es bindet an Troponin :: Dort bindet Calcium.
+- Es ersetzt Acetylcholin :: Acetylcholin ist der Transmitter an der Endplatte.
+- Es hemmt die Kontraktion dauerhaft :: ATP ermöglicht den Zyklus erst.
+L 2 Die kleinste Funktionseinheit der Myofibrille heißt [[Sarkomer]]. :: Es reicht von Z-Scheibe zu Z-Scheibe.
+X 3 Nach einer langen Einklemmung ist die Befreiung ungefährlich, weil die Durchblutung zurückkehrt. :: Nach der Befreiung können Kalium und Myoglobin Herz und Nieren gefährden. :: Das nennt man Crush-Syndrom.
+
+## rumpf | Rumpf- und Atemmuskulatur | 2 | 11 | muskelnvorn | pectoralis,rectus abdominis,oblique,diaphragm,serratus,sternocleido | muskeln.kontraktion
+Rumpfmuskeln halten aufrecht und helfen beim Atmen.
+@a
+- Brust: _M. pectoralis major_ und _minor_, _M. serratus anterior_
+- Bauch: _M. rectus abdominis_, _Mm. obliqui externus_ und _internus_, _M. transversus abdominis_
+- Rücken: _M. trapezius_, _M. latissimus dorsi_, _M. erector spinae_
+- Atmung: _Diaphragma_, _Mm. intercostales_
+@l
+Die Bauchwandmuskeln spannen sich zwischen Rippen, Becken und der **Linea alba** aus.
+@f
+Die Bauchmuskeln beugen und drehen den Rumpf und erzeugen den Druck für Husten, Stuhlgang und Geburt. Der M. erector spinae richtet den Rücken auf.
+@b
+A. thoracica interna, Aa. intercostales, Aa. epigastricae, Aa. lumbales.
+@n
+Bauchwand: Nn. intercostales (Th5–Th12) und Plexus lumbalis. M. trapezius: N. accessorius. M. serratus anterior: N. thoracicus longus.
+@z
+Bei Atemnot stützen Patienten die Arme auf. So wird der M. pectoralis major zum Atemmuskel.
+@k
+- Leistenhernie, Nabelhernie
+- Scapula alata bei Lähmung des M. serratus anterior
+@c
+**Abwehrspannung** der Bauchmuskulatur ist ein Zeichen der Bauchfellreizung.
+@r
+Einsatz der Atemhilfsmuskulatur erkennen: angespannter M. sternocleidomastoideus, Einziehungen zwischen den Rippen und am Jugulum. Nachlassende Atemarbeit ohne Besserung bedeutet Erschöpfung.
+@s
+- Bauchmuskeln unterstützen Husten und Ausatmung.
+- Atemhilfsmuskeln zeigen Atemnot.
+- Abwehrspannung weist auf Peritonitis.
+@t
+M. trapezius|Kapuzenmuskel|Musculus trapezius|Großer Rückenmuskel, bewegt das Schulterblatt.|Lähmung bei Schädigung des N. accessorius.
+M. rectus abdominis|gerader Bauchmuskel|Musculus rectus abdominis|Beugt den Rumpf.|Abwehrspannung bei Peritonitis.
+Linea alba|weiße Linie|Linea alba|Sehnige Naht in der Mitte der Bauchwand.|Ort des Medianschnitts und mancher Hernien.
+@q
+? 2 Welcher Muskel ist ein Atemhilfsmuskel?
++ M. sternocleidomastoideus :: Er hebt bei fixiertem Kopf Brustbein und Schlüsselbein.
+- M. gluteus maximus :: Er streckt die Hüfte.
+- M. soleus :: Er bewegt den Fuß.
+- M. masseter :: Er schließt den Kiefer.
+? 2 Bretthartes Abdomen deutet hin auf
++ Reizung des Bauchfells :: Die Muskulatur spannt sich reflektorisch an.
+- Trainierte Bauchmuskeln :: Sie werden bei Entspannung weich.
+- Magenleere :: Sie verändert die Spannung nicht.
+- Harnwegsinfekt :: Er führt selten zu Abwehrspannung.
+L 2 Das Schulterblatt steht flügelartig ab, wenn der M. [[serratus]] anterior gelähmt ist. :: Ihn versorgt der N. thoracicus longus.
+X 3 Lässt die Atemarbeit bei schwerer Atemnot plötzlich nach, geht es dem Patienten immer besser. :: Nachlassende Atemarbeit kann Erschöpfung und drohenden Atemstillstand anzeigen. :: Entscheidend ist der Gesamteindruck mit Bewusstsein und SpO₂.
+
+## arm | Muskeln von Schulter und Arm | 3 | 12 | arm | biceps brachii,triceps brachii,brachialis,deltoid,pronator,carpi | muskeln.kontraktion
+Beuger vorn, Strecker hinten, Drehmuskeln an der Schulter.
+@a
+- **Rotatorenmanschette**: M. supraspinatus, infraspinatus, teres minor, subscapularis
+- **M. deltoideus**: hebt den Arm
+- **M. biceps brachii**, **M. brachialis**: beugen den Ellenbogen
+- **M. triceps brachii**: streckt den Ellenbogen
+- Unterarm: Beuger vorn, Strecker hinten
+@l
+Die Rotatorenmanschette umfasst den Humeruskopf und zieht unter dem Schulterdach (Acromion) hindurch.
+@f
+Der M. biceps ist neben der Beugung der kräftigste Supinator bei gebeugtem Ellenbogen. Die Rotatorenmanschette zentriert den Oberarmkopf in der Pfanne.
+@b
+A. axillaris → A. brachialis → A. radialis und A. ulnaris.
+@n
+- N. axillaris: M. deltoideus
+- N. musculocutaneus: Beuger am Oberarm
+- N. radialis: alle Strecker
+- N. medianus: die meisten Unterarmbeuger, Daumenballen
+- N. ulnaris: die meisten kleinen Handmuskeln
+4|Schwurhand: hohe Medianusläsion (Versuch des Faustschlusses). Krallenhand: Ulnaris. Fallhand: Radialis.
+@z
+Der Plexus brachialis (C5–Th1) zieht durch die Skalenuslücke gemeinsam mit der A. subclavia.
+@k
+- Rotatorenmanschettenruptur
+- Epicondylitis lateralis
+- Karpaltunnelsyndrom
+@c
+Nach vorderer Schulterluxation das Gefühl über dem Deltamuskel prüfen (N. axillaris).
+@r
+Oberarmschaftfraktur: Kann der Patient die Hand heben? Wenn nicht, ist der N. radialis verdächtig. Befund vor und nach der Schienung dokumentieren.
+@s
+- Radialis streckt, Medianus und Ulnaris beugen.
+- Vier Muskeln bilden die Rotatorenmanschette.
+- Fallhand gleich Radialis.
+@t
+Rotatorenmanschette|Drehmuskeln der Schulter||Vier Muskeln, die den Humeruskopf führen.|Ruptur besonders oft im Supraspinatus.
+Fallhand|Unfähigkeit, die Hand zu heben||Ausfall der Strecker bei Radialisschädigung.|Typisch bei Humerusschaftfraktur.
+M. biceps brachii|zweiköpfiger Armmuskel|Musculus biceps brachii|Beuger des Ellenbogens und Supinator.|Bizepssehnenreflex C5/C6.
+@q
+? 3 Nach einer Oberarmfraktur kann ein Patient die Hand nicht heben. Welcher Nerv ist betroffen?
++ N. radialis :: Er läuft dem Schaft des Humerus eng an.
+- N. medianus :: Er versorgt Beuger.
+- N. ulnaris :: Sein Ausfall führt zur Krallenhand.
+- N. axillaris :: Er versorgt den M. deltoideus.
+? 3 Welcher Muskel gehört nicht zur Rotatorenmanschette?
++ M. teres major :: Er ist Innenrotator, setzt aber nicht an der Manschette an.
+- M. teres minor :: Er gehört dazu.
+- M. subscapularis :: Er gehört dazu.
+- M. supraspinatus :: Er gehört dazu.
+L 2 Der Strecker des Ellenbogens heißt M. [[triceps/trizeps]] brachii. :: Er hat drei Köpfe.
+X 3 Der M. biceps brachii ist der wichtigste Pronator. :: Er ist ein kräftiger Supinator. :: Er dreht die Handfläche nach oben, zum Beispiel beim Schrauben.
+
+## bein | Muskeln von Hüfte und Bein | 3 | 12 | bein | gluteus,femoris,vastus,gastrocnemius,soleus,tibialis,sartorius | muskeln.kontraktion
+Kräftige Muskeln tragen, treiben an und pumpen Blut zurück.
+@a
+- Hüfte: _M. iliopsoas_ (beugt), _M. gluteus maximus_ (streckt), _M. gluteus medius_ und _minimus_ (spreizen ab)
+- Oberschenkel vorn: _M. quadriceps femoris_ (streckt das Knie)
+- Oberschenkel hinten: ischiokrurale Muskeln (beugen das Knie)
+- Unterschenkel: _M. tibialis anterior_ (hebt den Fuß), _M. triceps surae_ (senkt den Fuß)
+@l
+Faszien teilen den Unterschenkel in vier **Muskellogen**.
+@f
+Beim Gehen stabilisieren die kleinen Gesäßmuskeln das Becken auf der Standbeinseite. Die Wadenmuskeln pressen Blut aus den tiefen Venen Richtung Herz (Muskelpumpe).
+@b
+A. femoralis, A. poplitea, Aa. tibiales anterior und posterior, A. fibularis.
+@n
+- N. femoralis (L2–L4): Kniestrecker
+- N. obturatorius (L2–L4): Adduktoren
+- N. ischiadicus: Kniebeuger, danach N. tibialis und N. fibularis
+@z
+Bei Immobilität entfällt die Muskelpumpe: Thrombose- und Emboliegefahr.
+@k
+- **Kompartmentsyndrom**: Druckanstieg in einer Muskelloge
+- Achillessehnenruptur
+- Tiefe Beinvenenthrombose
+@c
+Leitsymptom des Kompartmentsyndroms ist ein Schmerz, der stärker ist als erwartet und bei **passiver Dehnung** zunimmt. Pulse sind oft noch tastbar.
+@r
+Unterschenkelfraktur: engmaschig Schmerz und DMS prüfen, Schmuck und Schuh entfernen, wenn möglich. Bei Verdacht auf Kompartmentsyndrom nicht über Herzniveau lagern.
+@s
+- Quadriceps streckt, ischiokrurale Muskeln beugen.
+- Wadenmuskeln sind die Venenpumpe.
+- Tastbarer Puls schließt ein Kompartmentsyndrom nicht aus.
+@t
+M. quadriceps femoris|vierköpfiger Schenkelmuskel|Musculus quadriceps femoris|Kniestrecker aus vier Köpfen.|Patellarsehnenreflex L3/L4.
+Kompartmentsyndrom|Logensyndrom||Druckanstieg in einer Muskelloge mit Durchblutungsstörung.|Notfall: Faszienspaltung.
+M. iliopsoas|Hüftbeuger|Musculus iliopsoas|Kräftigster Beuger der Hüfte.|Schmerz bei Psoasreizung (Appendizitis).
+@q
+? 3 Welches Zeichen ist beim Kompartmentsyndrom früh und typisch?
++ Schmerz bei passiver Dehnung :: Er tritt früh auf und übersteigt oft das erwartete Maß.
+- Fehlender Puls :: Er ist ein spätes und unsicheres Zeichen.
+- Kaltes Knie :: Es ist nicht typisch.
+- Juckreiz :: Er spricht nicht dafür.
+? 2 Welcher Muskel hebt den Fuß?
++ M. tibialis anterior :: Er liegt vorn am Schienbein.
+- M. soleus :: Er senkt den Fuß.
+- M. gastrocnemius :: Er senkt den Fuß und beugt das Knie.
+- M. gluteus maximus :: Er streckt die Hüfte.
+L 3 Der N. [[femoralis]] versorgt den M. quadriceps femoris. :: Er stammt aus L2 bis L4.
+X 3 Tastbare Fußpulse schließen ein Kompartmentsyndrom aus. :: Fußpulse können trotz Kompartmentsyndrom tastbar sein. :: Der Druck in der Loge übersteigt früh den Kapillardruck, nicht den arteriellen Druck.

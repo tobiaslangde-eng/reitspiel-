@@ -1,0 +1,27 @@
+# Schlüssel | Quelle | Link (optional)
+ta2 | FIPAT: Terminologia Anatomica, 2. Auflage (2019), Federative International Programme for Anatomical Terminology | https://fipat.library.dal.ca/ta2/
+prometheus | Schünke M, Schulte E, Schumacher U: PROMETHEUS LernAtlas der Anatomie, Thieme |
+physio | Brandes R, Lang F, Schmidt RF (Hrsg.): Physiologie des Menschen, Springer |
+histo | Lüllmann-Rauch R, Asan E: Taschenlehrbuch Histologie, Thieme |
+biochemie | Rassow J et al.: Duale Reihe Biochemie, Thieme |
+patho | Silbernagl S, Lang F: Taschenatlas Pathophysiologie, Thieme |
+herold | Herold G: Innere Medizin (jährlich aktualisiert) |
+duus | Baehr M, Frotscher M: Duus' Neurologisch-topische Diagnostik, Thieme |
+gyn | Weyerstahl T, Stauber M: Duale Reihe Gynäkologie und Geburtshilfe, Thieme |
+pharma | Karow T, Lang-Roth R: Allgemeine und Spezielle Pharmakologie und Toxikologie |
+nfs | Luxem J, Runggaldier K, Karutz H, Flake F (Hrsg.): Notfallsanitäter Heute, Elsevier |
+erc | European Resuscitation Council Guidelines 2025; deutsch: German Resuscitation Council (GRC) | https://www.grc-org.de/
+ssc | Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026 | https://www.sccm.org/survivingsepsiscampaign/guidelines/adult-patients
+esc_acs | ESC Guidelines for the management of acute coronary syndromes 2023 | https://www.escardio.org/Guidelines
+esc_htn | ESC Guidelines for the management of elevated blood pressure and hypertension 2024 | https://www.escardio.org/Guidelines
+polytrauma | S3-Leitlinie Polytrauma/Schwerverletzten-Behandlung, AWMF 187-023 | https://register.awmf.org/de/leitlinien/detail/187-023
+dgn_se | S2k-Leitlinie Status epilepticus im Erwachsenenalter (DGN), AWMF 030-079 | https://register.awmf.org/de/leitlinien/detail/030-079
+dgn_stroke | S2e-Leitlinie Akuttherapie des ischämischen Schlaganfalls (DGN), AWMF 030-046 | https://register.awmf.org/de/leitlinien/detail/030-046
+anaphylaxie | S2k-Leitlinie Akuttherapie und Management der Anaphylaxie, AWMF 061-025 | https://register.awmf.org/de/leitlinien/detail/061-025
+verbrennung | S2k-Leitlinie Behandlung thermischer Verletzungen des Erwachsenen, AWMF 044-001 | https://register.awmf.org/de/leitlinien/detail/044-001
+kdigo | KDIGO Clinical Practice Guideline for Acute Kidney Injury (2012) | https://kdigo.org/guidelines/
+gold | Global Initiative for Chronic Obstructive Lung Disease: GOLD Report 2026 | https://goldcopd.org/
+gina | Global Initiative for Asthma: GINA Strategy Report | https://ginasthma.org/
+ddg | Deutsche Diabetes Gesellschaft: Praxisempfehlungen | https://www.ddg.info/
+ern_hyponatriaemie | Spasovski G et al.: Clinical practice guideline on diagnosis and treatment of hyponatraemia (2014) |
+bp3d | BodyParts3D, © The Database Center for Life Science, CC BY-SA 2.1 JP; Mitsuhashi N et al., Nucleic Acids Res 2009;37:D782–5 | https://doi.org/10.1093/nar/gkn613
