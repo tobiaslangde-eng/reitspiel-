@@ -324,3 +324,34 @@ export function herzachse(flaecheI: number, flaecheAVF: number): { grad: number;
   const typ = g < -30 ? 'überdrehter Linkstyp' : g < 30 ? 'Linkstyp' : g < 60 ? 'Indifferenztyp' : g < 90 ? 'Steiltyp' : g < 120 ? 'Rechtstyp' : 'überdrehter Rechtstyp';
   return { grad: g, typ };
 }
+
+/** Kurvenart für den Patientenmonitor, aus dem Befundtext abgeleitet */
+export type MonitorArt = 'sinus' | 'vhf' | 'vt' | 'vf' | 'asystolie' | 'stemi' | 'avb3' | 'breit' | 'pea';
+export function monitorArt(ekg: string): MonitorArt {
+  const t = (ekg || '').toLowerCase();
+  if (/asystolie|nulllinie/.test(t)) return 'asystolie';
+  if (/kammerflimmern/.test(t)) return 'vf';
+  if (/kammertachy|pulslose ventrikul/.test(t)) return 'vt';
+  if (/vorhofflimmern|absolute arrhythmie/.test(t)) return 'vhf';
+  if (/av-block iii|totaler av-block/.test(t)) return 'avb3';
+  if (/st-hebung|stemi|hebung/.test(t)) return 'stemi';
+  if (/schenkelblock|breit/.test(t)) return 'breit';
+  if (/pulslose elektrische/.test(t)) return 'pea';
+  return 'sinus';
+}
+/** Rhythmus mit frei wählbarer Frequenz für den Monitor */
+export function monitorRhythmus(art: MonitorArt, hf: number): Rhythmus {
+  const f = Math.max(hf, 1);
+  const l = basis({ hf: f, qt: Math.min(0.46, 0.4 * Math.sqrt(60 / f)), qrs: art === 'breit' || art === 'vt' ? 0.15 : 0.09, block: art === 'breit' ? 'lsb' : undefined, stVek: art === 'stemi' ? [0.2, -0.5, -0.5] : undefined, stAmp: art === 'stemi' ? 1.6 : undefined });
+  const baue = (d: number) => {
+    switch (art) {
+      case 'asystolie': return { schlaege: [], flimmern: 'asystolie' as const, lage: l };
+      case 'vf': return { schlaege: [], flimmern: 'kammerflimmern' as const, lage: l };
+      case 'vt': { const rr = 60 / Math.max(f, 120), s: Schlag[] = []; for (let t = 0; t < d; t += rr) s.push({ t, wellen: breiterSchlag(250, 1.5), art: 'ersatz' }); return { schlaege: s, lage: l }; }
+      case 'vhf': { const s: Schlag[] = []; let t = 0, i = 0; while (t < d) { s.push({ t, wellen: kammerWellen(l, false), art: 'normal' }); t += (60 / f) * (0.62 + 0.76 * ((Math.sin(i * 12.9898) * 43758.5453) % 1 + 1) / 2); i++; } return { schlaege: s, flimmern: 'vhf' as const, lage: l }; }
+      case 'avb3': { const s: Schlag[] = []; for (let t = 0.2; t < d; t += 60 / Math.max(f, 20)) s.push({ t, wellen: breiterSchlag(300, 1.1), art: 'ersatz' }); const p: number[] = []; for (let t = 0; t < d; t += 60 / 85) p.push(t); return { schlaege: s, pWellen: p, lage: l }; }
+      default: return { schlaege: regel(d, f, l), lage: l };
+    }
+  };
+  return { id: `monitor-${art}`, titel: 'Monitor', kurz: '', baue, befund: '', erklaerung: '', sofort: '', quelle: '' };
+}

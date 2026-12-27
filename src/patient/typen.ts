@@ -11,3 +11,12 @@ export interface Fall {
 }
 export const GCS_SUMME = (g: [number, number, number]) => g[0] + g[1] + g[2];
 export const AVPU = (g: [number, number, number]) => { const s = GCS_SUMME(g); return s >= 14 ? 'A (wach)' : s >= 11 ? 'V (reagiert auf Ansprache)' : s >= 8 ? 'P (reagiert auf Schmerz)' : 'U (keine Reaktion)'; };
+/**
+ * Endtidales CO₂. Ist im Fall kein Wert hinterlegt, wird er aus Atemfrequenz und
+ * Kreislauf geschätzt: schnelle Atmung wäscht CO₂ aus, ohne Auswurf fällt es gegen null.
+ */
+export function etco2(v: Vital): number {
+  if (v.co2 !== undefined) return v.co2;
+  if (!v.hf || v.sys < 50) return 8;
+  return Math.max(18, Math.min(50, 40 - (v.af - 14) * 0.9));
+}

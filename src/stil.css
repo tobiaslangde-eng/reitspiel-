@@ -207,3 +207,16 @@ small,.klein,.stufen span,.spiele small,.faelle small{font-size:.9rem}
 
 /* In kleinen Vorschaubildern wäre die Beschriftung unlesbar klein */
 .mbild .schema text,.bb .schema text{display:none}
+
+/* Patientenmonitor mit laufenden Kurven, Patientenbild, Auskultation */
+.mkurven{display:block;width:100%;height:auto;background:#070b0f;border-radius:8px}
+.mekg .mlese{position:static;display:block;margin-top:6px;font-size:.82rem;color:#9fb0bd}
+.pbildzeile{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;align-items:start}
+.pbild{margin:0}
+.pbild svg{width:100%;height:auto;display:block}
+.pbild figcaption{margin-top:6px;display:grid;gap:4px;justify-items:start}
+.pbild figcaption .klein{line-height:1.3}
+.pbildzeile>div>h2{margin-top:0}
+.abhoeren{margin-top:10px}
+.abhoeren .reihe{gap:8px}
+@media(max-width:620px){.pbildzeile{grid-template-columns:110px minmax(0,1fr);gap:12px}}

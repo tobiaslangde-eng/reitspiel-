@@ -1,24 +1,45 @@
-import { useMemo, useState } from 'preact/hooks';
+import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { SeitenProps } from '../main';
 import { FAELLE } from './faelle';
 import { AKT, AKTIONEN, GRUPPEN, QUAL_TEXT } from './aktionen';
-import { AVPU, GCS_SUMME, type Fall, type Vital, type Zustand } from './typen';
+import { AVPU, GCS_SUMME, etco2, type Fall, type Vital, type Zustand } from './typen';
 import { STUFEN, tag } from '../lib/lernen';
 import { aendere, gibXp, profil, usePr } from '../lib/store';
 import { Balken, Dialog, Icon, Kopf, Text, datum, zahl } from '../lib/ui';
-import { ekgKurve } from '../sim/modelle';
+import { Kurven, kurvenText, type Kanal } from './monitor';
+import { PatientBild } from './bild';
+import { Stethoskop, herzArt, lungenArt } from './klang';
 
 const BEREICH: Record<keyof Vital | string, (v: Vital) => boolean> = {
   hf: (v) => v.hf >= 50 && v.hf <= 100, sys: (v) => v.sys >= 100 && v.sys <= 160, af: (v) => v.af >= 10 && v.af <= 20,
-  spo2: (v) => v.spo2 >= 94, bz: (v) => (v.bz ?? 100) >= 70 && (v.bz ?? 100) <= 180, temp: (v) => (v.temp ?? 37) >= 36 && (v.temp ?? 37) <= 38, gcs: (v) => GCS_SUMME(v.gcs) >= 14, co2: (v) => (v.co2 ?? 38) >= 35 && (v.co2 ?? 38) <= 45,
+  spo2: (v) => v.spo2 >= 94, bz: (v) => (v.bz ?? 100) >= 70 && (v.bz ?? 100) <= 180, temp: (v) => (v.temp ?? 37) >= 36 && (v.temp ?? 37) <= 38, gcs: (v) => GCS_SUMME(v.gcs) >= 14, co2: (v) => etco2(v) >= 35 && etco2(v) <= 45,
 };
 function Monitor({ v, zeigt }: { v: Vital; zeigt: Record<string, boolean> }) {
-  const kurve = useMemo(() => ekgKurve({ hf: Math.max(20, v.hf || 70), kammerflimmern: /flimmern/i.test(v.ekg), pWelle: !/flimmern|Arrhythmie/i.test(v.ekg), qrs: /breit|Kammertach/i.test(v.ekg) ? 0.16 : 0.09, sekunden: 3 }), [v.hf, v.ekg]);
-  const d = v.hf === 0 && /Asystolie/i.test(v.ekg) ? 'M20 100h640' : kurve.map((y, i) => `${i ? 'L' : 'M'}${(i / kurve.length) * 640 + 20} ${100 - y * 58}`).join('');
+  const kanaele: Kanal[] = [{ k: 'ekg', an: !!zeigt['m-ekg'] }, { k: 'pleth', an: !!zeigt['m-spo2'] }, { k: 'co2', an: !!zeigt['m-co2'] }];
+  const an = kanaele.some((k) => k.an);
   const Z = ({ k, t, w, e, gut }: { k: string; t: string; w: string; e?: string; gut: boolean }) => <div class={`mz ${zeigt[k] ? '' : 'leer'} ${gut ? '' : 'alarm'}`}><span>{t}</span><b>{zeigt[k] ? w : '– –'}</b>{e && <i>{e}</i>}</div>;
-  return <div class="monitor"><div class="mekg"><svg viewBox="0 0 680 200" role="img" aria-label={zeigt['m-ekg'] ? `EKG: ${v.ekg}` : 'EKG nicht angeschlossen'}>{zeigt['m-ekg'] ? <path d={d} /> : <path d="M20 100h640" class="flach" />}</svg><span>{zeigt['m-ekg'] ? v.ekg : 'Kein Monitoring'}</span></div>
+  return <div class="monitor"><div class="mekg">
+    {an ? <Kurven v={v} kanaele={kanaele} key={kanaele.map((k) => `${k.k}${k.an}`).join()} /> : <svg viewBox="0 0 680 64" aria-hidden="true" class="mkurven"><path d="M20 32h640" class="flach" /></svg>}
+    <span class="mlese">{an ? kurvenText(v, kanaele) : 'Kein Monitoring'}</span></div>
     <div class="mwerte"><Z k="m-ekg" t="Puls" w={v.hf ? `${v.hf}` : '0'} e="/min" gut={BEREICH.hf(v)} /><Z k="m-rr" t="RR" w={v.sys ? `${Math.round(v.sys)}/${Math.round(v.dia)}` : '–'} e="mmHg" gut={BEREICH.sys(v)} /><Z k="m-spo2" t="SpO₂" w={v.spo2 ? `${Math.round(v.spo2)}` : '–'} e="%" gut={BEREICH.spo2(v)} /><Z k="b-atmung" t="AF" w={`${v.af}`} e="/min" gut={BEREICH.af(v)} />
-      <Z k="m-bz" t="BZ" w={v.bz ? `${Math.round(v.bz)}` : '–'} e="mg/dl" gut={BEREICH.bz(v)} /><Z k="m-temp" t="Temp" w={v.temp ? zahl(v.temp, 1) : '–'} e="°C" gut={BEREICH.temp(v)} /><Z k="d-gcs" t="GCS" w={`${GCS_SUMME(v.gcs)}`} e={`A${v.gcs[0]} V${v.gcs[1]} M${v.gcs[2]}`} gut={BEREICH.gcs(v)} />{zeigt['m-co2'] && <Z k="m-co2" t="etCO₂" w={v.co2 ? `${Math.round(v.co2)}` : '–'} e="mmHg" gut={BEREICH.co2(v)} />}</div></div>;
+      <Z k="m-bz" t="BZ" w={v.bz ? `${Math.round(v.bz)}` : '–'} e="mg/dl" gut={BEREICH.bz(v)} /><Z k="m-temp" t="Temp" w={v.temp ? zahl(v.temp, 1) : '–'} e="°C" gut={BEREICH.temp(v)} /><Z k="d-gcs" t="GCS" w={`${GCS_SUMME(v.gcs)}`} e={`A${v.gcs[0]} V${v.gcs[1]} M${v.gcs[2]}`} gut={BEREICH.gcs(v)} />{zeigt['m-co2'] && <Z k="m-co2" t="etCO₂" w={`${Math.round(etco2(v))}`} e="mmHg" gut={BEREICH.co2(v)} />}</div></div>;
+}
+/** Auskultation: synthetische Herztöne und Atemgeräusche */
+function Abhoeren({ v }: { v: Vital }) {
+  const s = useRef<Stethoskop | null>(null);
+  const [an, setAn] = useState<'' | 'herz' | 'lunge'>('');
+  useEffect(() => () => s.current?.stop(), []);
+  if (!Stethoskop.moeglich()) return <p class="klein">Dieser Browser gibt keinen Ton aus, deshalb ist das Abhören hier nicht möglich. Der Befund steht im Text.</p>;
+  const schalte = (was: 'herz' | 'lunge') => {
+    if (!s.current) s.current = new Stethoskop();
+    if (an === was) { s.current.stop(); setAn(''); return; }
+    if (was === 'herz') s.current.herz(v.hf, herzArt(v.auskultation, v.hf)); else s.current.lunge(v.af, lungenArt(v.auskultation));
+    setAn(was);
+  };
+  return <div class="abhoeren"><div class="reihe">
+    <button class="knopf" aria-pressed={an === 'herz'} disabled={!v.hf} onClick={() => schalte('herz')}><Icon n={an === 'herz' ? 'pause' : 'play'} s={18} />Herz abhören</button>
+    <button class="knopf" aria-pressed={an === 'lunge'} disabled={!v.af} onClick={() => schalte('lunge')}><Icon n={an === 'lunge' ? 'pause' : 'play'} s={18} />Lunge abhören</button></div>
+    <p class="klein">Die Geräusche sind im Browser berechnet, nicht aufgezeichnet: Takt, Dauer und Klangfarbe sind nachgebildet. Kopfhörer helfen, die tiefen Herztöne zu hören.</p></div>;
 }
 const SICHT: Record<string, string[]> = { 'm-ekg': ['m-ekg'], 'm-12kanal': ['m-ekg'], 'm-rr': ['m-rr'], 'm-spo2': ['m-spo2'], 'm-bz': ['m-bz'], 'm-temp': ['m-temp'], 'm-co2': ['m-co2'], 'd-gcs': ['d-gcs'], 'b-atmung': ['b-atmung'], 'v-aed': ['m-ekg'] };
 
@@ -60,7 +81,9 @@ function Einsatz({ f, ix }: { f: Fall; ix: SeitenProps['ix'] }) {
   return <div class="einsatz"><header class="ekopf"><a class="rund" href="#patient" aria-label="Einsatz verlassen"><Icon n="zu" /></a><div><h1>{f.titel}</h1><p class="klein">{f.melde}</p></div><span class={`euhr ${kritisch ? 'rot' : ''}`} role="timer">{uhr}</span></header>
     <div class="elayout"><div class="espalte">
       <Monitor v={vital} zeigt={zeigt} />
-      <section class="elage"><h2>Lage</h2><p>{f.lage}</p><p><b>Erster Eindruck:</b> {f.ersterEindruck}</p><p class="klein">{f.alter} Jahre, {f.geschlecht === 'm' ? 'männlich' : 'weiblich'}, etwa {f.gewicht} kg</p>
+      <section class="elage pbildzeile"><PatientBild v={vital} sichtbar={{ pupillen: z.flags['d-pupillen'] !== undefined, haut: z.flags['c-puls'] !== undefined }} />
+        <div><h2>Erster Eindruck</h2><p>{f.ersterEindruck}</p>{z.flags['b-auskultation'] !== undefined && <Abhoeren v={vital} />}</div></section>
+      <section class="elage"><h2>Lage</h2><p>{f.lage}</p><p class="klein">{f.alter} Jahre, {f.geschlecht === 'm' ? 'männlich' : 'weiblich'}, etwa {f.gewicht} kg</p>
         {z.flags['d-gcs'] !== undefined && <p><b>Bewusstsein:</b> GCS {GCS_SUMME(vital.gcs)} ({vital.gcs[0]}/{vital.gcs[1]}/{vital.gcs[2]}), {AVPU(vital.gcs)}</p>}
         {z.flags['d-pupillen'] !== undefined && <p><b>Pupillen:</b> {vital.pupillen}</p>}
         {z.flags['b-auskultation'] !== undefined && <p><b>Auskultation:</b> {vital.auskultation}</p>}
@@ -93,7 +116,7 @@ function standard(id: string, f: Fall, z: Zustand): string {
     case 'm-temp': return `Temperatur ${zahl(v.temp ?? 36.8, 1)} °C.`;
     case 'm-ekg': return `Monitoring angelegt: ${v.ekg}.`;
     case 'm-12kanal': return `12-Kanal-EKG geschrieben: ${v.ekg}.`;
-    case 'm-co2': return v.co2 ? `Kapnografie: ${Math.round(v.co2)} mmHg endtidal.` : 'Kapnografie angelegt.';
+    case 'm-co2': return `Kapnografie angelegt: ${Math.round(etco2(v))} mmHg endtidal.${v.co2 === undefined ? ' (Im Simulator aus Atemfrequenz und Kreislauf geschätzt.)' : ''}`;
     case 'an-sampler': return 'SAMPLER wird erhoben, die Angaben stehen links.';
     case 'an-opqrst': return f.opqrst ? 'Der Schmerz wird strukturiert erfragt, die Angaben stehen links.' : 'Es bestehen keine Schmerzen, die sich strukturiert erfragen ließen.';
     case 'an-angehoerige': return 'Angehörige und Umstehende werden befragt.';

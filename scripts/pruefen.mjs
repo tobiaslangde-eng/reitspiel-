@@ -6,6 +6,10 @@ const L = await import('../src/lib/lernen.ts');
 const M = await import('../src/sim/modelle.ts');
 const { FAELLE } = await import('../src/patient/faelle.ts');
 const { AKT } = await import('../src/patient/aktionen.ts');
+const E = await import('../src/ekg/modell.ts');
+const { etco2 } = await import('../src/patient/typen.ts');
+const { spiegel, wirkung } = await import('../src/pharma/modell.ts');
+const { lungenArt, herzArt } = await import('../src/patient/klang.ts');
 
 test('Wiederholungsabstände wachsen und schrumpfen sinnvoll', () => {
   let k = L.plane(undefined, 2, '2026-01-01'); assert.equal(k.i, 2);
@@ -174,4 +178,62 @@ test('Inhalte sind gebaut und vollständig', () => {
   assert.ok(lektionen >= 70 && fragen >= 300, `${lektionen} Lektionen, ${fragen} Aufgaben`);
   for (const b of lex) assert.ok(Array.isArray(b.verw), `${b.fach}: keine verwandten Begriffe`);
 });
+test('EKG: Frequenz und Polarität der Rhythmen stimmen', () => {
+  for (const r of E.RHYTHMEN) {
+    const ii = E.kurve(r, 'II', 10, 500, 0);
+    const { hf } = E.frequenz(ii, 500);
+    if (r.id === 'asystolie') { assert.equal(hf, 0); continue; }
+    if (r.id === 'vf') continue;
+    const soll = Number((r.kurz.match(/(\d+)\/min/) || [])[1]);
+    if (soll) assert.ok(Math.abs(hf - soll) <= Math.max(6, soll * 0.12), `${r.id}: ${hf} statt ${soll}`);
+  }
+  const sinus = E.RHYTHMEN.find((r) => r.id === 'sinus');
+  const flaeche = (ab) => E.kurve(sinus, ab, 2, 500, 0).reduce((a, b) => a + b, 0);
+  assert.ok(flaeche('II') > 0, 'II muss überwiegend positiv sein');
+  assert.ok(flaeche('aVR') < 0, 'aVR muss überwiegend negativ sein');
+});
+test('Monitor: Kurvenart wird aus dem Befundtext erkannt', () => {
+  assert.equal(E.monitorArt('Kammerflimmern'), 'vf');
+  assert.equal(E.monitorArt('Absolute Arrhythmie bei Vorhofflimmern, Frequenz 96'), 'vhf');
+  assert.equal(E.monitorArt('Asystolie'), 'asystolie');
+  assert.equal(E.monitorArt('Sinusrhythmus, vereinzelt Extrasystolen'), 'sinus');
+  const k = E.kurve(E.monitorRhythmus('sinus', 120), 'II', 10, 500, 0);
+  assert.ok(Math.abs(E.frequenz(k, 500).hf - 120) <= 8, 'freie Frequenz wird umgesetzt');
+});
+test('Endtidales CO2 folgt Atmung und Kreislauf', () => {
+  const basis = { hf: 80, sys: 120, dia: 80, af: 14, spo2: 97, gcs: [4, 5, 6], pupillen: '', haut: '', ekg: '', auskultation: '' };
+  assert.equal(etco2({ ...basis, co2: 52 }), 52, 'hinterlegter Wert hat Vorrang');
+  assert.ok(Math.abs(etco2(basis) - 40) < 1, 'Ruhewert um 40 mmHg');
+  assert.ok(etco2({ ...basis, af: 30 }) < 30, 'Hyperventilation senkt das CO2');
+  assert.ok(etco2({ ...basis, hf: 0, sys: 0 }) < 12, 'ohne Auswurf faellt es gegen null');
+});
+test('Pharmakokinetik: Halbwertszeit, Bioverfuegbarkeit, Kumulation', () => {
+  const o = { dosis: 100, gewicht: 70, vd: 0.5, hwz: 2, f: 1, ka: 0, gaben: 1, intervall: 8, stunden: 8, punkte: 800 };
+  const a = spiegel(o);
+  assert.ok(Math.abs(a.cmax - 100 / 35) < 0.05, 'Anfangskonzentration = Dosis durch Verteilungsvolumen');
+  const nachZwei = a.c[Math.round(800 * (2 / 8))];
+  assert.ok(Math.abs(nachZwei / a.cmax - 0.5) < 0.02, 'nach einer Halbwertszeit die Haelfte');
+  const halb = spiegel({ ...o, f: 0.5 });
+  assert.ok(Math.abs(halb.cmax / a.cmax - 0.5) < 0.02, 'halbe Bioverfuegbarkeit, halber Spiegel');
+  const oral = spiegel({ ...o, ka: 1.2 });
+  assert.ok(oral.tmax > 0.5 && oral.tmax < 4, `Maximum nach Resorption bei ${oral.tmax} h`);
+  assert.ok(oral.cmax < a.cmax, 'verzoegerte Aufnahme ergibt einen niedrigeren Gipfel');
+  const mehrfach = spiegel({ ...o, gaben: 5, intervall: 2, stunden: 10 });
+  assert.ok(mehrfach.cmax > a.cmax * 1.5, 'Gabe im Abstand einer Halbwertszeit kumuliert');
+});
+test('Pharmakodynamik: Emax-Modell und Antagonisten', () => {
+  assert.ok(Math.abs(wirkung(1, 1, 100, 1) - 50) < 0.001, 'bei EC50 die halbe Maximalwirkung');
+  assert.ok(wirkung(1000, 1, 100, 1) > 99, 'Saettigung bei hoher Konzentration');
+  assert.ok(wirkung(1, 2, 100, 1) < wirkung(1, 1, 100, 1), 'kompetitive Hemmung verschiebt nach rechts');
+  assert.ok(wirkung(1000, 1, 50, 1) < 51, 'nicht kompetitive Hemmung senkt das Maximum');
+});
+test('Auskultation: Geraeuschart wird aus dem Befund abgeleitet', () => {
+  assert.equal(lungenArt('beidseits lautes exspiratorisches Giemen'), 'giemen');
+  assert.equal(lungenArt('rechts kein Atemgeraeusch'), 'fehlend');
+  assert.equal(lungenArt('rechts kein Atemgeräusch'), 'fehlend');
+  assert.equal(lungenArt('feinblasige Rasselgeräusche beidseits basal'), 'rasseln');
+  assert.equal(lungenArt('beidseits belüftet, keine Nebengeräusche'), 'normal');
+  assert.equal(herzArt('Systolikum über der Aorta', 80), 'systolikum');
+});
+
 await run;

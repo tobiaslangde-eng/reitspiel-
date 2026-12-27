@@ -153,7 +153,7 @@ export const FAELLE: Fall[] = [
   melde: 'Atemnot, männlich, 71 Jahre, Wohnung',
   lage: 'Der Patient sitzt am offenen Fenster, Sauerstoffkonzentrator läuft. Auf dem Tisch mehrere Inhalatoren und ein Aschenbecher.',
   ersterEindruck: 'Wach, kachektisch, atmet mit Lippenbremse. Fassthorax, Trommelschlegelfinger. Spricht kurze Sätze, hustet gelblichen Auswurf.',
-  start: v({ hf: 104, sys: 150, dia: 84, af: 26, spo2: 84, temp: 38.1, haut: 'leicht zyanotisch, warm', auskultation: 'leises Atemgeräusch, exspiratorisches Giemen, rechts basal feuchte Rasselgeräusche' }),
+  start: v({ hf: 104, sys: 150, dia: 84, af: 26, spo2: 84, temp: 38.1, co2: 58, haut: 'leicht zyanotisch, warm', auskultation: 'leises Atemgeräusch, exspiratorisches Giemen, rechts basal feuchte Rasselgeräusche' }),
   sampler: { s: 'Seit drei Tagen mehr Atemnot, mehr Auswurf, gelb-grün verfärbt.', a: 'Keine Allergien.', m: 'Langwirksames β₂-Mimetikum und Anticholinergikum, Sauerstoff 2 l/min über 16 Stunden.', p: 'COPD GOLD 3, zwei Exazerbationen im letzten Jahr, Herzinsuffizienz.', l: 'Wenig Appetit.', e: 'Erkältung in der Familie.', r: 'Raucher, etwa 50 Packungsjahre.' },
   befunde: { 'b-auskultation': 'Leises Atemgeräusch, Giemen, rechts basal feuchte Rasselgeräusche: Verdacht auf Infekt.', 'm-temp': 'Temperatur 38,1 °C.', 'm-co2': 'Kapnografie zeigt 58 mmHg endtidal: CO₂ ist erhöht.' },
   antwort: { 'v-sauerstoff': { text: 'Sauerstoff hochdosiert hebt die Sättigung auf 99 %. Nach einigen Minuten wird der Patient aber zunehmend schläfrig: Der Atemantrieb lässt nach, das CO₂ steigt weiter.', art: 'schlecht', flag: 'o2Schaden' },
@@ -249,7 +249,7 @@ export const FAELLE: Fall[] = [
   melde: 'Krampfanfall, weiblich, 31 Jahre, Supermarkt',
   lage: 'Die Patientin liegt zwischen zwei Regalen, umstehende Kunden haben Platz gemacht. Sie krampft seit Eintreffen weiter.',
   ersterEindruck: 'Nicht ansprechbar, generalisierte tonisch-klonische Zuckungen, Schaum vor dem Mund, Zunge blutet, Einnässen.',
-  start: v({ hf: 134, sys: 158, dia: 92, af: 8, spo2: 86, bz: 98, gcs: [1, 1, 4], pupillen: 'weit, träge lichtreagibel', haut: 'zyanotisch, schweißnass', auskultation: 'stridoröse, unregelmäßige Atemgeräusche' }),
+  start: v({ hf: 134, sys: 158, dia: 92, af: 8, spo2: 86, bz: 98, co2: 58, gcs: [1, 1, 4], pupillen: 'weit, träge lichtreagibel', haut: 'zyanotisch, schweißnass', auskultation: 'stridoröse, unregelmäßige Atemgeräusche' }),
   sampler: { s: 'Krampfanfall, nach Angaben einer Begleiterin seit etwa sechs Minuten.', a: 'Keine Allergien.', m: 'Levetiracetam, hat es im Urlaub vergessen.', p: 'Epilepsie seit dem 17. Lebensjahr.', l: 'Unbekannt.', e: 'Beim Einkaufen plötzlich zu Boden gestürzt, seitdem Krämpfe.', r: 'Medikamentenpause, Schlafmangel.' },
   befunde: { 'm-bz': 'Blutzucker 98 mg/dl: keine Hypoglykämie.', 'd-pupillen': 'Weit, träge lichtreagibel, Blickdeviation nach links.', 'a-atemweg': 'Kiefer verkrampft, kein Platz für einen Guedeltubus. Speichel im Mund.' },
   antwort: { 'med-midazolam': { text: 'Midazolam wird nasal gegeben. Nach etwa zwei Minuten lassen die Zuckungen nach, die Patientin bleibt tief bewusstlos und atmet selbst.', art: 'gut', flag: 'benzo' },
@@ -274,7 +274,7 @@ export const FAELLE: Fall[] = [
   melde: 'Atemnot und Brustschmerz, weiblich, 56 Jahre',
   lage: 'Die Patientin sitzt auf dem Bettrand, zwei Tage nach einer Kniegelenksoperation. Das rechte Bein ist dicker als das linke.',
   ersterEindruck: 'Wach, blass, deutlich atemnötig, hustet. Atmet schnell und flach, hat plötzlich einsetzende Beschwerden.',
-  start: v({ hf: 122, sys: 102, dia: 68, af: 30, spo2: 87, temp: 37.6, haut: 'blass, kaltschweißig, Halsvenen gestaut', auskultation: 'beidseits belüftet, keine Rasselgeräusche, kein Giemen', ekg: 'Sinustachykardie, rechtsventrikuläre Belastungszeichen (S in I, Q in III)' }),
+  start: v({ hf: 122, sys: 102, dia: 68, af: 30, spo2: 87, temp: 37.6, co2: 22, haut: 'blass, kaltschweißig, Halsvenen gestaut', auskultation: 'beidseits belüftet, keine Rasselgeräusche, kein Giemen', ekg: 'Sinustachykardie, rechtsventrikuläre Belastungszeichen (S in I, Q in III)' }),
   sampler: { s: 'Plötzliche Atemnot, stechender Schmerz rechts beim Einatmen, Husten, Angst.', a: 'Keine.', m: 'Schmerzmittel, Thromboseprophylaxe wurde zu Hause nicht gespritzt.', p: 'Kniegelenksersatz vor zwei Tagen, Übergewicht, Pille in der Vorgeschichte.', l: 'Frühstück.', e: 'Beschwerden nach dem Aufstehen schlagartig begonnen.', r: 'Operation, Immobilisation, Übergewicht.' },
   befunde: { 'b-auskultation': 'Beidseits belüftet, seitengleich, keine Nebengeräusche: auffällig unauffällig bei starker Atemnot.', 'e-entkleiden': 'Rechtes Bein deutlich umfangsvermehrt, überwärmt, Wadendruckschmerz.', 'm-12kanal': 'Sinustachykardie, SIQIII-Typ, inkompletter Rechtsschenkelblock, T-Negativierung in V1 bis V3.', 'm-co2': 'Endtidales CO₂ 22 mmHg: niedrig trotz schneller Atmung.' },
   antwort: { 'v-lagerung': { text: 'Sitzende Lagerung mit erhöhtem Oberkörper erleichtert die Atmung.', art: 'gut' },
@@ -328,9 +328,11 @@ export const FAELLE: Fall[] = [
     'm-rr': { text: 'Bei fehlendem Kreislauf ist eine Blutdruckmessung sinnlos und kostet Zeit.', art: 'schlecht' },
     'med-adrenalin-iv': { text: 'Adrenalin 1 mg: bei defibrillierbarem Rhythmus erst nach dem dritten Schock.', art: 'neutral', flag: 'adrenalin' } },
   verlauf: (z, f) => { const x = { ...f.start }; const s = z.flags['v-schock'] !== undefined, hdm = z.flags['v-reanimation'] !== undefined;
-    if (s && hdm && hat(z, 'med-adrenalin-iv')) { x.ekg = 'Sinusrhythmus nach Defibrillation, Puls tastbar'; x.hf = 96; x.sys = 104; x.dia = 62; x.spo2 = 92; x.af = 12; x.gcs = [1, 1, 4]; x.haut = 'rosiger'; }
+    const rosc = s && hdm && hat(z, 'med-adrenalin-iv');
+    if (rosc) { x.ekg = 'Sinusrhythmus nach Defibrillation, Puls tastbar'; x.hf = 96; x.sys = 104; x.dia = 62; x.spo2 = 92; x.af = 12; x.gcs = [1, 1, 4]; x.haut = 'rosiger'; x.co2 = 38; }
     else if (s && hdm) { x.ekg = 'Kammerflimmern, feiner als zuvor'; }
-    if (hdm) { x.co2 = 14; x.spo2 = 0; } if (z.t > 20 && !s) { x.ekg = 'Asystolie'; } return x; },
+    // Unter Thoraxkompression bleibt das endtidale CO₂ niedrig: Es zeigt den erzeugten Auswurf an und springt bei Rückkehr des Kreislaufs
+    if (hdm && !rosc) { x.co2 = 14; x.spo2 = 0; } if (z.t > 20 && !s) { x.ekg = 'Asystolie'; } return x; },
   schritte: [{ id: 'a-atemweg', t: 'Reaktion und Atmung geprüft (höchstens 10 Sekunden)', punkte: 3, bis: 2 }, { id: 'v-reanimation', t: 'Thoraxkompressionen begonnen', punkte: 5, bis: 3 }, { id: 't-notarzt', t: 'Notarzt und Rettungsmittel nachgefordert', punkte: 2, bis: 4 },
     { id: 'v-aed', t: 'Defibrillator angebracht, Rhythmus geprüft', punkte: 4, bis: 5 }, { id: 'v-schock', t: 'Defibrilliert', punkte: 5, bis: 6 }, { id: 'v-beatmung', t: 'Beatmung im Verhältnis 30:2 oder kontinuierlich bei Atemweg', punkte: 3 },
     { id: 'v-zugang', t: 'Zugang geschaffen', punkte: 2 }, { id: 'med-adrenalin-iv', t: 'Adrenalin nach dem dritten Schock', punkte: 3 }, { id: 'med-amiodaron', t: 'Amiodaron bei anhaltendem Kammerflimmern', punkte: 2 }, { id: 'm-co2', t: 'Kapnografie zur Qualitätskontrolle', punkte: 2 }, { id: 't-voranmeldung', t: 'Klinik voranmelden', punkte: 1 }],
