@@ -107,7 +107,21 @@ for (const z of fs.readFileSync('content/pharma.txt', 'utf8').split('\n')) {
   stoffe.push(o);
 }
 fs.writeFileSync('public/daten/pharma.json', JSON.stringify(stoffe));
+// Gewebe
+const HF = ['k', 'name', 'lat', 'gruppe', 'merkmale', 'vorkommen', 'funktion', 'klinik', 'q'];
+const gewebe = [];
+for (const z of fs.readFileSync('content/histologie.txt', 'utf8').split('\n')) {
+  if (!z.trim() || z[0] === '#') continue;
+  const sp = z.split('|').map((x) => x.trim());
+  if (sp.length !== HF.length) { fehler2.push(`histologie ${sp[0]}: ${sp.length} statt ${HF.length} Felder`); continue; }
+  const o = {}; HF.forEach((f, i) => (o[f] = sp[i]));
+  o.q.split(',').map((x) => x.trim()).forEach((x) => quellen[x] || fehler2.push(`histologie ${o.k}: Quelle ${x} unbekannt`));
+  gewebe.push(o);
+}
+const gezeichnet = fs.readFileSync('src/histo/zeichnen.ts', 'utf8');
+for (const g of gewebe) if (!new RegExp(`\\n  ${g.k}: \\(`).test(gezeichnet)) fehler2.push(`histologie ${g.k}: kein Schnittbild in src/histo/zeichnen.ts`);
+fs.writeFileSync('public/daten/histologie.json', JSON.stringify(gewebe));
 if (fehler2.length) { console.error(fehler2.join('\n')); process.exit(1); }
 fs.writeFileSync('public/daten/labor.json', JSON.stringify({ werte, faelle: laborfaelle }));
-console.log(`${Object.keys(details).length} Strukturdetails, ${werte.length} Laborwerte, ${laborfaelle.length} Laborfälle, ${stoffe.length} Wirkstoffe`);
+console.log(`${Object.keys(details).length} Strukturdetails, ${werte.length} Laborwerte, ${laborfaelle.length} Laborfälle, ${stoffe.length} Wirkstoffe, ${gewebe.length} Gewebe`);
 console.log(`${module.length} Module, ${lektionen.length} Lektionen, ${lektionen.reduce((a, l) => a + l.fragen.length, 0)} Aufgaben, ${begriffe.length} Lexikonbegriffe`);

@@ -220,3 +220,28 @@ small,.klein,.stufen span,.spiele small,.faelle small{font-size:.9rem}
 .abhoeren{margin-top:10px}
 .abhoeren .reihe{gap:8px}
 @media(max-width:620px){.pbildzeile{grid-template-columns:110px minmax(0,1fr);gap:12px}}
+
+/* Histologie-Labor */
+.histoseite{max-width:1240px;margin:0 auto}
+.histolayout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:22px;align-items:start}
+.histoliste section{margin-bottom:12px}
+.histoliste h3{font-size:.82rem;text-transform:uppercase;letter-spacing:.04em;color:var(--ink2);margin:0 0 4px}
+.histoliste ul{margin:0;padding:0;display:grid;gap:2px}
+.histoliste li{list-style:none}
+.histoliste button{width:100%;text-align:left;padding:6px 9px;border-radius:8px;font-size:.95rem}
+.histoliste button:hover{background:var(--flaeche)}
+.histoliste [aria-pressed=true]{background:var(--blauh);color:var(--blau);font-weight:600}
+.histowerk{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+.histofeld{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--rand);background:#fdf7f8}
+.histofeld canvas{display:block;width:100%;height:auto;cursor:grab;touch-action:none}
+.histofeld canvas:active{cursor:grabbing}
+.hmarke{position:absolute;transform:translate(-50%,-50%);pointer-events:none;display:flex;align-items:center;gap:6px}
+.hmarke i{width:10px;height:10px;border-radius:50%;background:#fff;border:2px solid #2b2d42;flex:none}
+.hmarke b{background:#1d2433e8;color:#fff;font-size:.8rem;font-weight:600;padding:3px 7px;border-radius:7px;white-space:nowrap}
+.histotext{margin-top:18px}
+.histotext h3{font-size:1rem;margin:14px 0 2px;color:var(--blau)}
+.histotext .lat{font-style:italic;color:var(--ink2);margin:0 0 10px}
+.histoquiz{max-width:760px}
+.histoquiz canvas{width:100%;height:auto;border-radius:14px;border:1px solid var(--rand);display:block;margin:10px 0}
+.histoaufloesung{margin-top:12px;padding:14px;border-radius:12px;background:var(--flaeche);display:grid;gap:8px;justify-items:start}
+@media(max-width:900px){.histolayout{grid-template-columns:minmax(0,1fr)}.histoliste ul{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}.hmarke b{font-size:.8rem;max-width:150px;white-space:normal}}
