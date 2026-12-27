@@ -2,6 +2,8 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import type { Ebene, Struktur } from '../lib/typen';
 import { farbe } from './farben';
+import { baueMaterial, bewegung, stufeRaten, umgebung, type Stufe } from './material';
+import { Verdeckung } from './nachbearbeitung';
 
 export const EBENEN: Ebene[] = ['haut', 'muskeln', 'gefaesse', 'nerven', 'lymphe', 'organe', 'skelett'];
 const Q = 0.05;
@@ -47,7 +49,8 @@ function ladeEbene(e: Ebene, alle: Struktur[]): Promise<Daten> {
   }
   return p;
 }
-interface EbeneSzene { mesh: THREE.Mesh; mat: THREE.MeshStandardMaterial; tex: THREE.DataTexture; teile: Struktur[]; d: Daten; farben: THREE.Color[] }
+interface EbeneSzene { mesh: THREE.Mesh; mat: THREE.MeshPhysicalMaterial; tex: THREE.DataTexture; achsen: THREE.DataTexture; zentren: THREE.DataTexture; anim: THREE.DataTexture; teile: Struktur[]; d: Daten; farben: THREE.Color[] }
+export interface Bewegt { art: 1 | 2 | 3 | 4 | 5 | 6; staerke: number; frequenz: number; phase?: number }
 export type Zustand = 'normal' | 'markiert' | 'geist' | 'aus';
 const CODE: Record<Zustand, number> = { aus: 0, geist: 85, normal: 170, markiert: 255 };
 
@@ -55,17 +58,26 @@ export class Koerper {
   szene = new THREE.Scene(); kamera = new THREE.PerspectiveCamera(28, 1, 10, 12000); renderer: THREE.WebGLRenderer; steuerung: OrbitControls;
   ebenen = new Map<Ebene, EbeneSzene>(); alle: Struktur[] = []; perId = new Map<string, Struktur>();
   sichtbar = new Set<Ebene>(); deckkraft: Partial<Record<Ebene, number>> = {}; versteckt = new Set<string>(); isoliert: Set<string> | null = null; markiert = new Set<string>(); /** Nicht markierte Teile nur angedeutet zeichnen */ geist = false; /** Letzter Trefferpunkt in Modellkoordinaten */ punkt = new THREE.Vector3();
+  /** Dreht die Kamera langsam um das Modell */ buehne = false;
+  /** Laufende Bewegungen je Struktur */ bewegt = new Map<string, Bewegt>(); /** 0 = angehalten, 1 = Echtzeit */ tempo = 1; private letzte = 0;
   private schmutzig = true; private raf = 0; private flug: { t: number; vonZ: THREE.Vector3; zuZ: THREE.Vector3; vonP: THREE.Vector3; zuP: THREE.Vector3 } | null = null;
   schnitt = { achse: null as null | 'x' | 'y' | 'z', wert: 0 }; private ebene = new THREE.Plane(new THREE.Vector3(-1, 0, 0), 0);
   beiFrame: (() => void) | null = null; private ro: ResizeObserver;
-  private schluessel = new THREE.DirectionalLight('#fff4ea', 2.4);
-  constructor(public canvas: HTMLCanvasElement, opt: { alpha?: boolean; preserve?: boolean } = {}) {
-    this.renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: opt.alpha ?? true, preserveDrawingBuffer: opt.preserve, powerPreference: 'high-performance' });
-    this.renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); this.renderer.localClippingEnabled = true;
-    this.renderer.toneMapping = THREE.ACESFilmicToneMapping; this.renderer.toneMappingExposure = 1.12;
-    const kante = new THREE.DirectionalLight('#bcd3ff', 1.5); kante.position.set(-900, 500, -1400);
+  private schluessel = new THREE.DirectionalLight('#fff4ea', 1.9);
+  stufe: Stufe; ao: Verdeckung | null = null;
+  constructor(public canvas: HTMLCanvasElement, opt: { alpha?: boolean; preserve?: boolean; stufe?: Stufe } = {}) {
+    this.stufe = opt.stufe ?? stufeRaten();
+    this.renderer = new THREE.WebGLRenderer({ canvas, antialias: this.stufe !== 'sparsam', alpha: opt.alpha ?? true, preserveDrawingBuffer: opt.preserve, powerPreference: 'high-performance' });
+    const maxPr = this.stufe === 'hoch' ? 2 : this.stufe === 'mittel' ? 1.5 : 1;
+    this.renderer.setPixelRatio(Math.min(devicePixelRatio, maxPr)); this.renderer.localClippingEnabled = true;
+    this.renderer.toneMapping = THREE.ACESFilmicToneMapping; this.renderer.toneMappingExposure = 1.0;
+    if (this.stufe !== 'sparsam') { this.ao = new Verdeckung(this.renderer, this.stufe === 'hoch' ? 16 : 10, this.stufe === 'hoch' ? 1 : 0.5); this.ao.staerke(1.6); }
+    // Studio-Umgebung: sorgt für weiche Reflexe und Tiefe statt flacher Flächen
+    this.szene.environment = umgebung(this.renderer); this.szene.environmentIntensity = 0.62;
+    const kante = new THREE.DirectionalLight('#bcd3ff', 1.1); kante.position.set(-900, 500, -1400);
+    const unten = new THREE.DirectionalLight('#ffd9c4', 0.35); unten.position.set(300, -800, 600);
     this.schluessel.position.set(-500, 700, 1200);
-    this.kamera.add(this.schluessel, kante); this.szene.add(this.kamera, new THREE.HemisphereLight('#eef3ff', '#6b5a52', 1.35));
+    this.kamera.add(this.schluessel, kante, unten); this.szene.add(this.kamera, new THREE.HemisphereLight('#eef3ff', '#6b5a52', 0.5));
     this.steuerung = new OrbitControls(this.kamera, canvas); const s = this.steuerung;
     s.enableDamping = true; s.dampingFactor = 0.12; s.minDistance = 90; s.maxDistance = 6000; s.zoomToCursor = true; s.addEventListener('change', () => (this.schmutzig = true));
     s.addEventListener('start', () => (this.flug = null));
@@ -73,15 +85,44 @@ export class Koerper {
     this.ro = new ResizeObserver(() => this.groesse()); this.ro.observe(canvas.parentElement ?? canvas); this.groesse();
     const lauf = (t: number) => { this.raf = requestAnimationFrame(lauf); this.tick(t); }; this.raf = requestAnimationFrame(lauf);
   }
-  groesse() { const p = this.canvas.parentElement ?? this.canvas, w = p.clientWidth || 1, h = p.clientHeight || 1; this.renderer.setSize(w, h, false); this.canvas.style.width = '100%'; this.canvas.style.height = '100%'; this.kamera.aspect = w / h; this.kamera.updateProjectionMatrix(); this.schmutzig = true; }
+  groesse() { const p = this.canvas.parentElement ?? this.canvas, w = p.clientWidth || 1, h = p.clientHeight || 1; this.renderer.setSize(w, h, false); this.canvas.style.width = '100%'; this.canvas.style.height = '100%'; this.kamera.aspect = w / h; this.kamera.updateProjectionMatrix(); this.ao?.groesse(w, h); this.schmutzig = true; }
+  /** Bewegungen je Struktur setzen (leere Karte: alles ruhig) */
+  setzeBewegung(b: Map<string, Bewegt>) {
+    this.bewegt = b;
+    for (const z of this.ebenen.values()) {
+      const a = z.anim.image.data as Float32Array; a.fill(0);
+      z.teile.forEach((s, i) => { const x = b.get(s.id); if (x) a.set([x.art, x.staerke, x.phase ?? 0, x.frequenz], i * 4); });
+      z.anim.needsUpdate = true;
+    }
+    this.schmutzig = true;
+  }
+  /** Erregungsfront: breitet sich kugelförmig vom Ursprung aus (Reizleitung) */
+  starteErregung(ursprung: THREE.Vector3, tempo = 300, weite = 260) { this.erregung = { p: ursprung.clone(), tempo, weite, t: 0 }; }
+  stoppeErregung() { this.erregung = null; }
+  private erregung: { p: THREE.Vector3; tempo: number; weite: number; t: number } | null = null;
   private tick(t: number) {
+    const dt = this.letzte ? Math.min(0.1, (t - this.letzte) / 1000) : 0; this.letzte = t;
+    if (this.bewegt.size && this.tempo > 0) { bewegung.zeit.value += dt * this.tempo; this.schmutzig = true; }
+    if (this.erregung) {
+      const er = this.erregung; er.t += dt * Math.max(this.tempo, 0.0001);
+      const r = er.t * er.tempo;
+      if (r > er.weite) { er.t = 0; }
+      bewegung.erregung.value.set(er.p.x, er.p.y, er.p.z, r);
+      this.schmutzig = true;
+    } else if (bewegung.erregung.value.w >= 0) bewegung.erregung.value.w = -1;
+    if (this.buehne && !this.flug) { this.drehe(dt * 0.45); }
     const f = this.flug;
     if (f) { if (!f.t) f.t = t; const u = Math.min(1, (t - f.t) / 650), k = 1 - (1 - u) ** 3; this.steuerung.target.lerpVectors(f.vonZ, f.zuZ, k); this.kamera.position.lerpVectors(f.vonP, f.zuP, k); if (u >= 1) this.flug = null; this.schmutzig = true; }
     this.steuerung.update();
-    if (this.schmutzig) { this.schmutzig = false; this.renderer.render(this.szene, this.kamera); this.beiFrame?.(); }
+    if (this.schmutzig) { this.schmutzig = false; this.male(); this.beiFrame?.(); }
+  }
+  private male() {
+    this.kamera.updateMatrixWorld();
+    if (this.ao) this.ao.rendere(this.szene, this.kamera, this.renderer.toneMappingExposure);
+    else this.renderer.render(this.szene, this.kamera);
   }
   zeichne() { this.schmutzig = true; }
-  jetzt() { this.steuerung.update(); this.renderer.render(this.szene, this.kamera); }
+  jetzt() { this.steuerung.update(); this.male(); }
   async lade(ebenen: Ebene[]) {
     if (!this.alle.length) { this.alle = await ladeStrukturen(); this.alle.forEach((s) => this.perId.set(s.id, s)); }
     await Promise.all(ebenen.filter((e) => !this.ebenen.has(e)).map(async (e) => {
@@ -89,17 +130,19 @@ export class Koerper {
       const teile = this.alle.filter((s) => s.e === e), g = new THREE.BufferGeometry();
       g.setAttribute('position', new THREE.BufferAttribute(d.pos, 3)); g.setAttribute('normal', new THREE.BufferAttribute(d.nor, 4, true)); g.setAttribute('teil', new THREE.BufferAttribute(new Float32Array(d.part), 1)); g.setIndex(new THREE.BufferAttribute(d.idx, 1));
       const tex = new THREE.DataTexture(new Uint8Array(teile.length * 4), teile.length, 1, THREE.RGBAFormat); tex.needsUpdate = true;
-      const mat = new THREE.MeshStandardMaterial({ roughness: e === 'skelett' ? 0.72 : e === 'haut' ? 0.62 : 0.5, metalness: 0, side: THREE.DoubleSide });
-      mat.onBeforeCompile = (sh) => {
-        sh.uniforms.zustand = { value: tex };
-        sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nattribute float teil; uniform sampler2D zustand; varying vec4 vZ;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvZ = texelFetch(zustand, ivec2(int(teil + .5), 0), 0);').replace('#include <project_vertex>', '#include <project_vertex>\nif (vZ.a < .1) gl_Position = vec4(2., 2., 2., 1.);');
-        sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec4 vZ;').replace('#include <color_fragment>', `#include <color_fragment>
-          vec3 fz = pow(vZ.rgb, vec3(2.2));
-          if (vZ.a < .5) { ivec2 px = ivec2(gl_FragCoord.xy) % 4; if ((px.x + px.y * 2) % 4 != 0) discard; fz = mix(fz, vec3(dot(fz, vec3(.33))), .8); }
-          diffuseColor.rgb = fz;`).replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\nif (vZ.a > .9) totalEmissiveRadiance += vZ.rgb * vec3(.28);');
-      };
+      // Hauptachse jedes Teils: Richtung der Faserstruktur
+      const ad = new Uint8Array(teile.length * 4);
+      teile.forEach((s, i) => { const a = s.pa ?? [0, 1, 0]; for (let k = 0; k < 3; k++) ad[i * 4 + k] = Math.round((a[k] * 0.5 + 0.5) * 255); ad[i * 4 + 3] = 255; });
+      const achsen = new THREE.DataTexture(ad, teile.length, 1, THREE.RGBAFormat); achsen.needsUpdate = true;
+      // Schwerpunkt und halbe Länge je Teil: Bezugspunkt für Bewegungen
+      const zd = new Float32Array(teile.length * 4);
+      teile.forEach((s, i) => { const c = [(s.b[0] + s.b[3]) / 2, (s.b[1] + s.b[4]) / 2, (s.b[2] + s.b[5]) / 2]; zd.set(c, i * 4); zd[i * 4 + 3] = Math.max(8, Math.hypot(s.b[3] - s.b[0], s.b[4] - s.b[1], s.b[5] - s.b[2]) / 2); });
+      const zentren = new THREE.DataTexture(zd, teile.length, 1, THREE.RGBAFormat, THREE.FloatType); zentren.minFilter = zentren.magFilter = THREE.NearestFilter; zentren.needsUpdate = true;
+      const anim = new THREE.DataTexture(new Float32Array(teile.length * 4), teile.length, 1, THREE.RGBAFormat, THREE.FloatType); anim.minFilter = anim.magFilter = THREE.NearestFilter; anim.needsUpdate = true;
+      const mat = baueMaterial(e, tex, achsen, zentren, anim, this.stufe);
       const mesh = new THREE.Mesh(g, mat); mesh.frustumCulled = false; mesh.renderOrder = e === 'haut' ? 5 : e === 'muskeln' ? 4 : 0; this.szene.add(mesh);
-      this.ebenen.set(e, { mesh, mat, tex, teile, d, farben: teile.map((s) => new THREE.Color(farbe(s))) });
+      this.ebenen.set(e, { mesh, mat, tex, achsen, zentren, anim, teile, d, farben: teile.map((s) => new THREE.Color(farbe(s))) });
+      if (this.bewegt.size) this.setzeBewegung(this.bewegt);
     }));
     this.aktualisiere();
   }
@@ -109,10 +152,12 @@ export class Koerper {
     if (this.isoliert && !this.isoliert.has(s.id)) return 'aus';
     return this.sichtbar.has(s.e) ? (this.geist ? 'geist' : 'normal') : this.isoliert?.has(s.id) ? 'normal' : 'aus';
   }
+  /** Abweichende Farbe für einzelne Strukturen, etwa im Krankheitsvergleich */
+  farbwahl = new Map<string, string>();
   aktualisiere() {
     for (const [e, z] of this.ebenen) {
       const a = z.tex.image.data as Uint8Array; let einer = false;
-      z.teile.forEach((s, i) => { const st = this.zustand(s), c = z.farben[i]; let hex = c.getHex(THREE.SRGBColorSpace); if (st === 'markiert') hex = 0x1f9ed6; a.set([hex >> 16, (hex >> 8) & 255, hex & 255, CODE[st]], i * 4); if (st !== 'aus') einer = true; });
+      z.teile.forEach((s, i) => { const st = this.zustand(s), eigen = this.farbwahl.get(s.id), c = eigen ? new THREE.Color(eigen) : z.farben[i]; let hex = c.getHex(THREE.SRGBColorSpace); if (st === 'markiert') hex = 0x1f9ed6; a.set([hex >> 16, (hex >> 8) & 255, hex & 255, CODE[st]], i * 4); if (st !== 'aus') einer = true; });
       z.tex.needsUpdate = true; z.mesh.visible = einer;
       const o = this.deckkraft[e] ?? 1, tr = o < 1; if (z.mat.transparent !== tr) { z.mat.transparent = tr; z.mat.needsUpdate = true; } z.mat.opacity = o;
       const cp = this.schnitt.achse ? [this.ebene] : null; if (!!z.mat.clippingPlanes !== !!cp) z.mat.needsUpdate = true; z.mat.clippingPlanes = cp;
@@ -169,5 +214,5 @@ export class Koerper {
     const f: { x: number; y: number; v: THREE.Vector3 }[] = []; for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) { const x = x0 + ((i + 0.5) / n) * (x1 - x0), y = y0 + ((j + 0.5) / n) * (y1 - y0); if (this.treffer(r.left + x, r.top + y)?.id === s.id) f.push({ x, y, v: this.punkt.clone() }); }
     if (!f.length) return null; const mx = f.reduce((a, p) => a + p.x, 0) / f.length, my = f.reduce((a, p) => a + p.y, 0) / f.length; f.sort((a, b) => Math.hypot(a.x - mx, a.y - my) - Math.hypot(b.x - mx, b.y - my)); return { v: f[0].v, anteil: f.length / (n * n) };
   }
-  ende() { cancelAnimationFrame(this.raf); this.ro.disconnect(); this.steuerung.dispose(); for (const z of this.ebenen.values()) { z.mesh.geometry.dispose(); z.mat.dispose(); z.tex.dispose(); } this.renderer.dispose(); }
+  ende() { cancelAnimationFrame(this.raf); this.ro.disconnect(); this.steuerung.dispose(); for (const z of this.ebenen.values()) { z.mesh.geometry.dispose(); z.mat.dispose(); z.tex.dispose(); z.achsen.dispose(); z.zentren.dispose(); z.anim.dispose(); } this.ao?.ende(); this.renderer.dispose(); }
 }

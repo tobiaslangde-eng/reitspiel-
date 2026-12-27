@@ -1,6 +1,7 @@
-<!doctype html><meta charset="utf-8"><style>body{margin:0;background:transparent}#b{width:100vw;height:100vh}</style><div id="b"><canvas id="c"></canvas></div>
+<!doctype html><meta charset="utf-8"><style>body{margin:0;background:#f7f7f6}#b{width:100vw;height:100vh}</style><div id="b"><canvas id="c"></canvas></div>
 <script type="module">
 import { Koerper } from '/src/modell/koerper.ts'; import * as THREE from 'three';
-const k = new Koerper(document.getElementById('c'), { alpha: true, preserve: true }); window.k = k; window.THREE = THREE;
+const stufe = new URLSearchParams(location.search).get('stufe') || 'hoch';
+const k = new Koerper(document.getElementById('c'), { alpha: true, preserve: true, stufe }); window.k = k; window.THREE = THREE;
 await k.lade(['skelett','muskeln','organe','gefaesse','nerven','haut','lymphe']); window.bereit = true;
 </script>

@@ -1,9 +1,10 @@
 import { useEffect, useState } from 'preact/hooks';
 import type { Index } from './typen';
 import { bonus, neuesProfil, pruefeAbzeichen, verbuche, type Eintrag, type Note, type Profil } from './lernen';
-interface Alles { v: 1; aktiv: string; profile: Record<string, Profil>; thema: 'system' | 'light' | 'dark'; latein: boolean; ruhig: boolean }
+export type Grafik = 'auto' | 'hoch' | 'mittel' | 'sparsam';
+interface Alles { v: 1; aktiv: string; profile: Record<string, Profil>; thema: 'system' | 'light' | 'dark'; latein: boolean; ruhig: boolean; grafik: Grafik; sprache: 'de' | 'lat' | 'en' }
 const S = 'anatomie-physiologie-v1';
-const leer = (): Alles => ({ v: 1, aktiv: '', profile: {}, thema: 'system', latein: false, ruhig: false });
+const leer = (): Alles => ({ v: 1, aktiv: '', profile: {}, thema: 'system', latein: false, ruhig: false, grafik: 'auto', sprache: 'de' });
 export let speicherOk = true;
 function lies(): Alles { try { const t = localStorage.getItem(S); if (t) { const a = JSON.parse(t) as Alles; if (a?.v === 1 && a.profile) return { ...leer(), ...a }; } } catch { speicherOk = false; } return leer(); }
 let alles = lies(); const hoerer = new Set<() => void>(); let timer = 0;
@@ -16,7 +17,8 @@ addEventListener('storage', (e) => { if (e.key === S && e.newValue && !timer) { 
 export function useAlles() { const [, n] = useState(0); useEffect(() => { const h = () => n((x) => x + 1); hoerer.add(h); return () => { hoerer.delete(h); }; }, []); return alles; }
 export const usePr = () => { const a = useAlles(); return a.profile[a.aktiv]; };
 export const profil = () => alles.profile[alles.aktiv];
-export const einstellung = (t: Partial<Pick<Alles, 'thema' | 'latein' | 'ruhig'>>) => setze({ ...alles, ...t });
+export const einstellung = (t: Partial<Pick<Alles, 'thema' | 'latein' | 'ruhig' | 'grafik' | 'sprache'>>) => setze({ ...alles, ...t });
+export const einstellungen = () => alles;
 export const lege = (name: string, stufe: number, ziel: number) => { const p = neuesProfil(name.trim() || 'Ich', stufe, ziel); setze({ ...alles, aktiv: p.id, profile: { ...alles.profile, [p.id]: p } }); };
 export const wechsle = (id: string) => setze({ ...alles, aktiv: id });
 export function loesche(id: string) { const { [id]: _, ...rest } = alles.profile; setze({ ...alles, profile: rest, aktiv: alles.aktiv === id ? (Object.keys(rest)[0] ?? '') : alles.aktiv }); }

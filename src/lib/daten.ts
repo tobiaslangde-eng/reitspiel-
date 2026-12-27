@@ -1,4 +1,4 @@
-import type { Begriff, Frage, Index, Lektion, Struktur } from './typen';
+import type { Detail, Begriff, Frage, Index, Lektion, Struktur } from './typen';
 const basis = import.meta.env.BASE_URL, puffer = new Map<string, Promise<unknown>>();
 export function hole<T>(pfad: string): Promise<T> {
   let p = puffer.get(pfad);
@@ -8,6 +8,7 @@ export function hole<T>(pfad: string): Promise<T> {
 export const ladeIndex = () => hole<Index>('daten/index.json');
 export const ladeModul = (m: string) => hole<Lektion[]>(`daten/module/${m}.json`);
 export const ladeLexikon = () => hole<Begriff[]>('daten/lexikon.json');
+export const ladeDetails = () => hole<Record<string, Detail>>('daten/details.json');
 export const ladeAlle = async () => { const ix = await ladeIndex(); return (await Promise.all(ix.module.map((m) => ladeModul(m.id)))).flat(); };
 export const ladeFragen = async (module?: string[]): Promise<Frage[]> => (module?.length ? (await Promise.all(module.map(ladeModul))).flat() : await ladeAlle()).flatMap((l) => l.fragen);
 /** Ordnet eine 3D-Struktur dem passenden Lernmodul zu */

@@ -34,6 +34,7 @@ for (const datei of fs.readdirSync('content/module').filter((f) => f.endsWith('.
     (L.teile[TEILE[teil]] ??= []).push({ st, art, t: art === 'p' ? t : t.slice(2) });
   }
 }
+const fehler2 = [];
 const ids = new Set(lektionen.map((l) => l.id)), bilder = new Set(fs.readdirSync('public/bilder').map((f) => f.replace('.webp', '')));
 const schemata = new Set([...fs.readFileSync('src/schemata.tsx', 'utf8').matchAll(/^  (\w+): \{ titel/gm)].map((m) => m[1]));
 const pruefeBild = (b, o) => { if (b.startsWith('schema:') ? !schemata.has(b.slice(7)) : !bilder.has(b)) fehler.push(`${o}: Bild ${b} fehlt`); };
@@ -52,4 +53,20 @@ fs.mkdirSync('public/daten/module', { recursive: true });
 fs.writeFileSync('public/daten/index.json', JSON.stringify({ stand: STAND, quellen, module }));
 for (const m of module) fs.writeFileSync(`public/daten/module/${m.id}.json`, JSON.stringify(lektionen.filter((l) => l.m === m.id)));
 fs.writeFileSync('public/daten/lexikon.json', JSON.stringify(begriffe));
+// Ausführliche Strukturangaben für das Anatomielabor
+const FELDER = ['lage', 'arterie', 'vene', 'lymphe', 'nerv', 'nachbarn', 'notfall', 'quelle'];
+const details = {};
+for (const z of fs.readFileSync('content/anatomie/details.txt', 'utf8').split('\n')) {
+  if (!z.trim() || z[0] === '#') continue;
+  const sp = z.split('|').map((x) => x.trim());
+  if (sp.length !== FELDER.length + 1) { fehler2.push(`details ${sp[0]}: ${sp.length - 1} statt ${FELDER.length} Felder`); continue; }
+  const d = {}; FELDER.forEach((f, i) => { const w = sp[i + 1]; if (w && w !== '-' && w !== '–') d[f] = w; });
+  if (d.quelle) d.quelle.split(',').map((x) => x.trim()).forEach((k) => quellen[k] || fehler2.push(`details ${sp[0]}: Quelle ${k} unbekannt`));
+  details[sp[0]] = d;
+}
+const bekannt = new Set(JSON.parse(fs.readFileSync('public/daten/anatomie.json', 'utf8')).map((s) => s.k));
+for (const k of Object.keys(details)) if (!bekannt.has(k)) fehler2.push(`details: Struktur ${k} gibt es im Modell nicht`);
+if (fehler2.length) { console.error(fehler2.join('\n')); process.exit(1); }
+fs.writeFileSync('public/daten/details.json', JSON.stringify(details));
+console.log(`${Object.keys(details).length} Strukturdetails`);
 console.log(`${module.length} Module, ${lektionen.length} Lektionen, ${lektionen.reduce((a, l) => a + l.fragen.length, 0)} Aufgaben, ${begriffe.length} Lexikonbegriffe`);

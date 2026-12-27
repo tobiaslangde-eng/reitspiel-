@@ -1,5 +1,6 @@
 export type Ebene = 'skelett' | 'muskeln' | 'organe' | 'gefaesse' | 'nerven' | 'haut' | 'lymphe';
-export interface Struktur { id: string; k: string; e: Ebene; s: '' | 'L' | 'R'; de: string; lat: string; v: string; f: string; c: string; n: number; t: number; b: number[]; schema?: 1 }
+export interface Detail { lage?: string; arterie?: string; vene?: string; lymphe?: string; nerv?: string; nachbarn?: string; notfall?: string; quelle?: string }
+export interface Struktur { id: string; k: string; e: Ebene; s: '' | 'L' | 'R'; de: string; lat: string; v: string; f: string; c: string; n: number; t: number; b: number[]; pa?: number[]; schema?: 1 }
 export interface Antwort { t: string; r: boolean; e: string }
 export interface Frage {
   id: string; m: string; l: string; art: 'mc' | 'luecke' | 'reihe' | 'fehler'; st: number; q: string; e: string;
