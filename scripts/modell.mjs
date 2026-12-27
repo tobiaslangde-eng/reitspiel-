@@ -71,6 +71,6 @@ for (const f of fs.readdirSync(path.join(quelle, 'stl'))) {
 }
 for (const z of ergaenzungen(quelle, ladeSTL).filter((z) => z.e === ebene)) { const { mesh, ...info } = z; schreibe(mesh, { ...info, schema: 1 }); }
 const gz = zlib.gzipSync(Uint8Array.from(bytes), { level: 9 });
-fs.writeFileSync(`public/modell/${ebene}.bin`, gz);
+fs.writeFileSync(`public/modell/${ebene}.json`, JSON.stringify(gz.toString('base64'))); // Base64 in JSON: wird überall als normale Seitendatei ausgeliefert
 fs.writeFileSync(path.join(TMP, ebene + '.json'), JSON.stringify(liste));
 console.log(ebene, liste.length, 'Teile', Math.round(tris / 1000) + 'k Dreiecke', Math.round(gz.length / 1024) + ' KB');

@@ -50,4 +50,4 @@ function App() {
   </>;
 }
 render(<App />, document.getElementById('app')!);
-if ('serviceWorker' in navigator && location.protocol === 'https:' && import.meta.env.PROD && !/claude/.test(location.hostname)) navigator.serviceWorker.register('./sw.js').catch(() => { /* App läuft auch ohne Offline-Speicher */ });
+try { if ('serviceWorker' in navigator && location.protocol === 'https:' && import.meta.env.PROD && !/claude/.test(location.hostname)) navigator.serviceWorker.register('./sw.js').catch(() => { /* App läuft auch ohne Offline-Speicher */ }); } catch { /* Umgebung erlaubt keinen Offline-Speicher */ }

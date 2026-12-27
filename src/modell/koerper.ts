@@ -12,7 +12,8 @@ export const basisPfad = import.meta.env.BASE_URL;
 export const ladeStrukturen = () => (strukturen ??= fetch(`${basisPfad}daten/anatomie.json`).then((r) => { if (!r.ok) throw new Error('Anatomiedaten nicht erreichbar'); return r.json(); }).catch((e) => { strukturen = null; throw e; }));
 
 async function entpacke(r: Response): Promise<Uint8Array> {
-  const roh = new Uint8Array(await r.arrayBuffer());
+  const b64 = (await r.json()) as string, bin = atob(b64), roh = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) roh[i] = bin.charCodeAt(i);
   if (roh[0] !== 0x1f || roh[1] !== 0x8b) return roh; // bereits durch den Server entpackt
   return new Uint8Array(await new Response(new Blob([roh]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
 }
@@ -20,7 +21,7 @@ async function entpacke(r: Response): Promise<Uint8Array> {
 function ladeEbene(e: Ebene, alle: Struktur[]): Promise<Daten> {
   let p = cache.get(e);
   if (!p) {
-    p = fetch(`${basisPfad}modell/${e}.bin`).then(async (r) => {
+    p = fetch(`${basisPfad}modell/${e}.json`).then(async (r) => {
       if (!r.ok) throw new Error(`Ebene ${e} nicht erreichbar`);
       const b = await entpacke(r), teile = alle.filter((s) => s.e === e);
       const nv = teile.reduce((a, s) => a + s.n, 0), ni = teile.reduce((a, s) => a + s.t, 0);

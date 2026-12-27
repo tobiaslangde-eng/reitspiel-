@@ -32,7 +32,7 @@ npm run build     # Inhalte, Typprüfung, Produktionsbau nach dist/
 Weitere Skripte, die nur bei Änderungen am Modell oder an den Bildern nötig sind:
 
 ```bash
-npm run modell <pfad-zu-BodyParts3D_data>   # erzeugt public/modell/*.bin und public/daten/anatomie.json
+npm run modell <pfad-zu-BodyParts3D_data>   # erzeugt public/modell/*.json und public/daten/anatomie.json
 npm run bilder                              # rendert public/bilder/*.webp (benötigt laufenden Dev-Server auf Port 5199)
 ```
 
