@@ -4,7 +4,7 @@ Lunge und Niere halten den pH-Wert in einem engen Bereich.
 ## puffer | pH-Wert, Puffer und Regulation | 3 | 12 | schema:puffer | lung,kidney | atmung.gasaustausch,niere.nephron
 Schon kleine pH-Änderungen stören Enzyme, Herz und Gefäße.
 @a
-N Arterielle Werte: pH 7,35–7,45; paCO₂ 35–45 mmHg; Standardbicarbonat 22–26 mmol/l; Base Excess −2 bis +3 mmol/l.
+N Arterielle Werte: pH 7,35–7,45; paCO₂ 35–45 mmHg; Standardbicarbonat 22–26 mmol/l; Base Excess −2 bis +2 mmol/l.
 Der pH ist der negative dekadische Logarithmus der H⁺-Konzentration: niedriger pH heißt mehr Säure.
 @f
 Drei Verteidigungslinien:

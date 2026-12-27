@@ -50,7 +50,7 @@ export const AKTIONEN: Aktion[] = [
   { id: 'med-heparin', t: 'Heparin i.v.', gruppe: 'medikament', qual: 5 },
   { id: 'med-nitro', t: 'Nitrat sublingual', gruppe: 'medikament', qual: 4, hinweis: 'Nicht bei Hypotonie, Rechtsherzinfarkt oder PDE-5-Hemmern' },
   { id: 'med-morphin', t: 'Opioid zur Analgesie', gruppe: 'medikament', qual: 4 },
-  { id: 'med-adrenalin-im', t: 'Adrenalin 0,5 mg intramuskulär', gruppe: 'medikament', qual: 3, hinweis: 'Anaphylaxie: in den lateralen Oberschenkel' },
+  { id: 'med-adrenalin-im', t: 'Adrenalin 0,3–0,5 mg intramuskulär', gruppe: 'medikament', qual: 3, hinweis: 'Anaphylaxie: in den lateralen Oberschenkel' },
   { id: 'med-adrenalin-iv', t: 'Adrenalin 1 mg i.v. (Reanimation)', gruppe: 'medikament', qual: 4 },
   { id: 'med-amiodaron', t: 'Amiodaron 300 mg i.v.', gruppe: 'medikament', qual: 4 },
   { id: 'med-salbutamol', t: 'Salbutamol inhalativ', gruppe: 'medikament', qual: 3 },

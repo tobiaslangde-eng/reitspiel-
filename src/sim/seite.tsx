@@ -17,7 +17,7 @@ const Lauf = ({ l, label }: { l: ReturnType<typeof useLauf>; label: string }) =>
 
 const SIMS: SimDef[] = [
   { id: 'hzv', titel: 'Herzfrequenz und Herzzeitvolumen', frage: 'Warum bringt eine sehr hohe Frequenz weniger Auswurf?', modul: 'herz', stufe: 2,
-    annahmen: ['Schlagvolumen in Ruhe 70 ml, Systole fest bei 0,28 s', 'Die Füllung hängt nur von der Diastolendauer ab', 'Keine Anpassung von Vorlast oder Sympathikus'],
+    annahmen: ['Die Systole verkürzt sich mit steigender Frequenz (etwa 0,38 × √Zykluslänge)', 'Die Füllung hängt nur von der Diastolendauer ab und folgt einer Sättigungskurve', 'Keine Anpassung von Vorlast oder Sympathikus'],
     inhalt: () => { const [sv, setSv] = useState(70), [k, setK] = useState(1); const hf = reihe(37, (i) => 40 + i * 5);
       const d = hf.map((f) => M.hzv(f, sv, k)); const serien: Serie[] = [{ name: 'Herzzeitvolumen', werte: d.map((x) => x.hzv), einheit: 'l/min', k: 1, flaeche: true }, { name: 'Schlagvolumen', werte: d.map((x) => x.sv), einheit: 'ml', k: 0 }];
       const best = hf[d.reduce((a, x, i) => (x.hzv > d[a].hzv ? i : a), 0)];

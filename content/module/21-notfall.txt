@@ -90,7 +90,7 @@ AED|automatisierter externer Defibrillator||Gerät, das schockbare Rhythmen erke
 - Asystolie :: Hier gibt es nichts zu ordnen.
 - PEA :: Die elektrische Aktivität ist geordnet, die Pumpe steht.
 - Sinusrhythmus mit Puls :: Hier liegt kein Kreislaufstillstand vor.
-R 1 Ordne die Basismaßnahmen :: Eigenschutz prüfen > Ansprechen und schütteln > Um Hilfe rufen > Atemweg öffnen und Atmung prüfen > Notruf 112 > 30 Kompressionen > 2 Beatmungen :: Ein AED wird eingesetzt, sobald er da ist. Seit ERC 2025 soll der Notruf bei nicht ansprechbarer Person früh erfolgen, auch schon während der Atemkontrolle.
+R 1 Ordne die Basismaßnahmen :: Eigenschutz prüfen > Ansprechen und schütteln > Um Hilfe rufen > Atemweg öffnen und Atmung prüfen > Notruf 112 > 30 Kompressionen > 2 Beatmungen :: Ein AED wird eingesetzt, sobald er da ist. Der Notruf erfolgt so früh wie möglich, bei mehreren Helfern parallel zur Atemkontrolle.
 X 1 Während der Analyse des AED drückt man weiter. :: Während der Analyse darf niemand den Patienten berühren. :: Direkt nach dem Schock wird sofort weitergedrückt.
 
 ## bewusstsein | Bewusstseinsstörungen, GCS und Krampfanfall | 2 | 13 | gehirn | nerven | nerven.gehirn,notfall.abcde

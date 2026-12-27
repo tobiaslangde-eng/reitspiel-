@@ -110,7 +110,7 @@ Hautzeichen können fehlen. **Biphasische** Verläufe mit erneuten Symptomen nac
 @r
 - Auslöser entfernen, Hilfe rufen
 - Lagerung: flach mit erhöhten Beinen, bei Atemnot sitzend, bei Bewusstlosigkeit Seitenlage; nicht abrupt aufrichten
-- **Adrenalin intramuskulär** in die Außenseite des Oberschenkels ist Therapie der ersten Wahl (Erwachsene meist 0,5 mg; Autoinjektoren 0,3 mg), Wiederholung nach etwa 5 Minuten möglich
+- **Adrenalin intramuskulär** in die Außenseite des Oberschenkels ist Therapie der ersten Wahl (Erwachsene 0,3–0,5 mg ab 30–50 kg, Autoinjektoren 0,3 mg), Wiederholung bei ausbleibender Besserung nach etwa 5–10 Minuten
 - Sauerstoff, Volumen; Antihistaminika und Kortikoide sind nachgeordnet
 ! Medikamentengabe nur im Rahmen von Qualifikation, Freigabe oder Anordnung. Patienten dürfen ihren eigenen Autoinjektor nutzen, man kann dabei helfen.
 @s
