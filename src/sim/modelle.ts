@@ -116,3 +116,114 @@ export function ekgKurve(opt: { hf: number; pq?: number; qrs?: number; pWelle?: 
     return v;
   });
 }
+
+/**
+ * Druck-Volumen-Schleife des linken Ventrikels.
+ * Zwei-Elemente-Modell: Die endsystolische Druck-Volumen-Beziehung (ESPVR) ist eine
+ * Gerade, die enddiastolische (EDPVR) eine Exponentialkurve. Die Nachlast wird als
+ * arterielle Elastanz beschrieben. Das ist das klassische Lehrbuchmodell nach Suga
+ * und Sagawa, kein patientenindividuelles Modell.
+ */
+export function pvSchleife(opt: { edv: number; ees: number; ea: number; v0?: number }) {
+  const { edv, ees, ea } = opt, v0 = opt.v0 ?? 15;
+  const edpVon = (v: number) => 1.1 * (Math.exp(0.028 * (v - 60)) - 1) + 2;
+  // Arbeitspunkt: Schnitt von ESPVR (p = ees·(v − v0)) und Nachlastgerade (p = ea·(edv − v))
+  const esv = (ees * v0 + ea * edv) / (ees + ea);
+  const pes = ees * (esv - v0), sv = edv - esv, ef = (sv / edv) * 100;
+  const edp = edpVon(edv);                                            // enddiastolischer Druck
+  const schlagarbeit = sv * pes * 1.33e-4;                            // Joule: Volumen in m³ mal Druck in Pascal
+  // Punkte der Schleife: Füllung, isovolumetrische Anspannung, Auswurf, Entspannung
+  const punkte: [number, number][] = [];
+  for (let v = esv; v <= edv; v += (edv - esv) / 40) punkte.push([v, edpVon(v)]);
+  const oeffnet = ea * (edv - edv * 0.995) + pes * 0.62;              // Aortenklappe öffnet beim diastolischen Druck
+  for (let i = 0; i <= 12; i++) punkte.push([edv, edpVon(edv) + ((oeffnet - edpVon(edv)) * i) / 12]);
+  for (let v = edv; v >= esv; v -= (edv - esv) / 40) {
+    const f = (edv - v) / Math.max(1, edv - esv);
+    // Während des Auswurfs steigt der Druck zunächst über den endsystolischen Wert
+    punkte.push([v, oeffnet + (pes - oeffnet) * f + 0.16 * pes * Math.sin(Math.PI * f)]);
+  }
+  for (let i = 12; i >= 0; i--) punkte.push([esv, (pes * i) / 12]);
+  return { esv, pes, sv, ef, edp, schlagarbeit, punkte, oeffnet };
+}
+
+/**
+ * Wärmehaushalt des Körpers über die Zeit, in Minutenschritten.
+ * Bilanz aus Wärmeproduktion (Grundumsatz, Arbeit, Kältezittern) und Abgabe über
+ * Strahlung, Konvektion und Verdunstung. Die Isolation fasst Kleidung und Wind in
+ * einem Wert zusammen (grob an der Einheit clo orientiert).
+ */
+export function waerme(opt: { umgebung: number; isolation: number; arbeit: number; nass: boolean; minuten: number; start?: number; masse?: number }) {
+  const { umgebung, isolation, arbeit, nass, minuten } = opt;
+  const masse = opt.masse ?? 75, kapazitaet = 3.47 * masse;            // kJ je Grad
+  const t: number[] = [opt.start ?? 37], haut: number[] = [33], zittern: number[] = [0], schweiss: number[] = [0];
+  for (let i = 1; i <= minuten; i++) {
+    const kern = t[i - 1];
+    const zitterLeistung = Math.max(0, Math.min(350, (36.6 - kern) * 420));     // W
+    // Zittern verbraucht Glykogen: Nach etwa einer Stunde lässt es nach, unter 30 °C hört es auf
+    const ausdauer = Math.exp(-Math.max(0, i - 60) / 150);
+    const zitternEff = kern < 30 ? 0 : zitterLeistung * ausdauer;
+    const produktion = 80 + arbeit + zitternEff;                                 // W
+    // Wärmeabgabe über Haut und Kleidung: je besser isoliert, desto geringer der Strom
+    const hautTemp = kern - (kern - umgebung) * (0.3 + isolation * 0.18);
+    // Nasse Kleidung verliert den größten Teil ihrer Isolationswirkung
+    const trocken = ((kern - umgebung) * 7) / (0.5 + isolation * (nass ? 0.25 : 1));
+    const schwitzen = Math.max(0, Math.min(600, (kern - 37.1) * 900 + Math.max(0, arbeit - 60) * 0.6));
+    const verdunstung = (nass ? 120 : 10) + schwitzen * (nass ? 1.2 : 1);
+    const bilanz = produktion - trocken - verdunstung;                           // W = J/s
+    t.push(kern + (bilanz * 60) / (kapazitaet * 1000));
+    haut.push(hautTemp); zittern.push(zitternEff); schweiss.push(schwitzen);
+  }
+  const ende = t[t.length - 1];
+  const stufe = ende >= 35 ? 'normal' : ende >= 32 ? 'HT I: wach, Kältezittern' : ende >= 28 ? 'HT II: schläfrig, Zittern lässt nach' : ende >= 24 ? 'HT III: bewusstlos, Rhythmusstörungen möglich' : 'HT IV: Kreislaufstillstand möglich';
+  return { t, haut, zittern, schweiss, ende, stufe };
+}
+
+/**
+ * Glomeruläre Filtration und Clearance.
+ * Der effektive Filtrationsdruck ist der Kapillardruck minus Kapseldruck minus
+ * kolloidosmotischem Druck. Die Autoregulation hält den Kapillardruck zwischen etwa
+ * 80 und 180 mmHg Mitteldruck weitgehend konstant.
+ */
+export function niere(opt: { map: number; onkotisch?: number; kapsel?: number; kf?: number; nephrone?: number; kreatininProduktion?: number }) {
+  const { map } = opt, onkotisch = opt.onkotisch ?? 28, kapsel = opt.kapsel ?? 12;
+  const kf = opt.kf ?? 7.5, anteil = (opt.nephrone ?? 100) / 100;           // ml/min je mmHg bei allen Nephronen
+  // Die Autoregulation hält den Kapillardruck zwischen etwa 70 und 180 mmHg konstant
+  const pGlom = klemm(map < 70 ? 55 - (70 - map) * 0.63 : map > 180 ? 55 + (map - 180) * 0.1 : 55, 10, 75);
+  const autoreg = pGlom / 55;
+  const netto = Math.max(0, pGlom - kapsel - onkotisch);
+  const gfr = netto * kf * anteil;
+  const kreaProduktion = opt.kreatininProduktion ?? 1.4;                    // mg/min, etwa 2 g/Tag
+  const kreatinin = gfr > 0.5 ? klemm((kreaProduktion * 100) / gfr, 0.4, 20) : 20;
+  const harnstoff = klemm(1800 / Math.max(3, gfr), 10, 300);
+  const urin = klemm(gfr * 0.0085 * 60, 0, 220);                            // ml/h, etwa 0,85 % Endharn
+  const stadium = gfr >= 90 ? 'G1: normal' : gfr >= 60 ? 'G2: leicht eingeschränkt' : gfr >= 45 ? 'G3a' : gfr >= 30 ? 'G3b' : gfr >= 15 ? 'G4: schwer eingeschränkt' : 'G5: Nierenversagen';
+  return { gfr, netto, pGlom, kreatinin, harnstoff, urin, stadium, autoreg };
+}
+
+/**
+ * Regelkreis der Schilddrüse mit negativer Rückkopplung, in Tagesschritten.
+ * TSH treibt die T4-Bildung, T4 hemmt die TSH-Ausschüttung. Die Störung sitzt
+ * entweder in der Schilddrüse (primär) oder in der Hypophyse (sekundär).
+ */
+export function schilddruese(opt: { leistung: number; hypophyse?: number; tage: number; ziel?: number; dosis?: number; autonom?: number }) {
+  const { leistung, tage } = opt, hypophyse = opt.hypophyse ?? 1, ziel = opt.ziel ?? 1.2, dosis = opt.dosis ?? 0, autonom = opt.autonom ?? 0;
+  const tsh: number[] = [1.5], t4: number[] = [1.2];
+  for (let d = 1; d <= tage; d++) {
+    const letzterT4 = t4[d - 1];
+    // TSH steigt, wenn T4 unter dem Sollwert liegt; die Hypophyse kann selbst geschwächt sein
+    const sollTsh = klemm(1.5 * Math.exp((ziel - letzterT4) * 3.6), 0.01, 150) * hypophyse;
+    const neuTsh = tsh[d - 1] + (sollTsh - tsh[d - 1]) * 0.22;             // Halbwertszeit etwa 1 Stunde, Trägheit durch Speicher
+    // Autonomes Gewebe bildet Hormon ohne Antrieb durch TSH, ebenso wirkt eine Tablette
+    const bildung = neuTsh * 0.08 * leistung + autonom * 0.1 + dosis * 0.09;
+    const abbau = letzterT4 * 0.1;                                          // Halbwertszeit T4 etwa 7 Tage
+    t4.push(Math.max(0, letzterT4 + (bildung - abbau) * 0.1));
+    tsh.push(neuTsh);
+  }
+  const endTsh = tsh[tsh.length - 1], endT4 = t4[t4.length - 1];
+  const lage = endT4 < 0.8 && endTsh > 4 ? 'primäre Hypothyreose: TSH hoch, freies T4 niedrig'
+    : endTsh > 4 ? 'latente Hypothyreose: TSH hoch, freies T4 noch im Bereich'
+      : endT4 > 1.8 && endTsh < 0.4 ? 'Hyperthyreose: TSH niedrig, freies T4 hoch'
+        : endT4 < 0.8 && endTsh < 2 ? 'sekundäre Hypothyreose: die Hypophyse treibt nicht an'
+          : 'Werte im Bereich';
+  return { tsh, t4, endTsh, endT4, lage };
+}

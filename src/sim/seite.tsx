@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'preact/hooks';
 import type { SeitenProps } from '../main';
 import { aendere, gibXp, profil, usePr } from '../lib/store';
 import { Icon, Kopf, Text, zahl } from '../lib/ui';
-import { Diagramm, Kasten, Regler, Werte, type Marke, type Serie } from './diagramm';
+import { Diagramm, Kasten, Regler, Werte, XY, type Marke, type Serie } from './diagramm';
 import * as M from './modelle';
 
 export interface SimDef { id: string; titel: string; frage: string; modul: string; stufe: number; annahmen: string[]; inhalt: () => preact.JSX.Element }
@@ -108,6 +108,73 @@ const SIMS: SimDef[] = [
         <div class="ekgpapier"><Diagramm x={x} serien={[{ name: a.t, werte: t, einheit: 'mV', k: 2 }]} xtitel="Sekunden" ytitel="mV" ymin={-0.6} ymax={1.6} xformat={(n) => zahl(n, 1)} hoehe={240} /></div>
         <Kasten titel={a.t}><p>{a.e}</p></Kasten>
         <Kasten titel="Systematisch auswerten"><ol class="punkte"><li>Rhythmus: regelmäßig oder unregelmäßig?</li><li>Frequenz: 300 geteilt durch große Kästchen zwischen zwei R-Zacken</li><li>P-Welle: vorhanden, vor jedem QRS?</li><li>PQ-Zeit: 120–200 ms (3–5 kleine Kästchen)</li><li>QRS: schmal (unter 120 ms) oder breit?</li><li>ST-Strecke und T-Welle: gehoben, gesenkt, negativ?</li></ol><p class="klein">Ein Kästchen entspricht bei 50 mm/s 20 ms, bei 25 mm/s 40 ms.</p></Kasten></>; } },
+  { id: 'pvschleife', titel: 'Vorlast, Nachlast und Kontraktilität', frage: 'Was ändert sich in der Druck-Volumen-Schleife?', modul: 'herz', stufe: 4,
+    annahmen: ['Zwei-Elemente-Modell nach Suga und Sagawa: endsystolische Beziehung als Gerade, enddiastolische als Exponentialkurve', 'Die Nachlast wird als arterielle Elastanz zusammengefasst, nicht als Druckverlauf im Gefäßsystem', 'Keine Klappenfehler, keine Rhythmusstörung, keine Regulation durch den Körper'],
+    inhalt: () => { const [edv, setEdv] = useState(120), [ees, setEes] = useState(2.5), [ea, setEa] = useState(1.3), [hf, setHf] = useState(70);
+      const d = M.pvSchleife({ edv, ees, ea }), norm = M.pvSchleife({ edv: 120, ees: 2.5, ea: 1.3 });
+      const vmax = Math.max(edv, 120) + 20, pmax = Math.max(d.pes, norm.pes) * 1.4;
+      const espvr: [number, number][] = [[15, 0], [Math.min(vmax, 15 + pmax / ees), Math.min(pmax, ees * (vmax - 15))]];
+      const edpvr: [number, number][] = Array.from({ length: 30 }, (_, i) => { const v = 20 + (i * (vmax - 20)) / 29; return [v, 1.1 * (Math.exp(0.028 * (v - 60)) - 1) + 2] as [number, number]; });
+      return <><div class="simregler">
+        <Regler name="Vorlast (enddiastolisches Volumen)" wert={edv} min={70} max={200} schritt={5} einheit="ml" setze={setEdv} norm={[100, 140]} />
+        <Regler name="Kontraktilität (endsystolische Elastanz)" wert={ees} min={0.6} max={4} schritt={0.1} k={1} einheit="mmHg/ml" setze={setEes} norm={[2, 3]} />
+        <Regler name="Nachlast (arterielle Elastanz)" wert={ea} min={0.6} max={3.2} schritt={0.1} k={1} einheit="mmHg/ml" setze={setEa} norm={[1, 1.6]} />
+        <Regler name="Herzfrequenz" wert={hf} min={40} max={160} schritt={5} einheit="/min" setze={setHf} norm={[60, 90]} /></div>
+        <XY kurven={[{ name: 'Eingestellte Schleife', punkte: d.punkte }, { name: 'Normale Schleife', punkte: norm.punkte, gestrichelt: true }, { name: 'Endsystolische Beziehung', punkte: espvr, gestrichelt: true }, { name: 'Enddiastolische Beziehung', punkte: edpvr, gestrichelt: true }]}
+          xtitel="Volumen des linken Ventrikels (ml)" ytitel="Druck (mmHg)" xmin={0} ymin={0} ymax={Math.round(pmax)}
+          marken={[{ x: d.esv, y: d.pes, text: 'endsystolisch' }, { x: edv, y: d.edp, text: 'enddiastolisch' }]} />
+        <Werte kinder={[['Schlagvolumen', zahl(d.sv, 0), 'ml'], ['Auswurffraktion', zahl(d.ef, 0), '%'], ['Endsystolisches Volumen', zahl(d.esv, 0), 'ml'], ['Enddiastolischer Druck', zahl(d.edp, 0), 'mmHg'], ['Herzzeitvolumen', zahl((d.sv * hf) / 1000, 1), 'l/min'], ['Schlagarbeit', zahl(d.schlagarbeit, 2), 'J']]} />
+        <Kasten titel="Was du siehst"><p>Die Fläche der Schleife ist die Arbeit, die der Ventrikel pro Schlag leistet. Mehr Vorlast schiebt die Schleife nach rechts und vergrößert das Schlagvolumen (Frank-Starling-Mechanismus). Mehr Nachlast macht sie höher und schmaler: Der Druck steigt, das Schlagvolumen fällt. Eine höhere Kontraktilität stellt die endsystolische Gerade steiler, die Schleife wird breiter.</p>
+          <p>{d.edp > 18 ? `Der enddiastolische Druck liegt bei ${zahl(d.edp, 0)} mmHg. Ab etwa 18–20 mmHg staut sich das Blut in die Lunge zurück: Das ist die Rückwärtsherzinsuffizienz mit Luftnot und feuchten Rasselgeräuschen.` : `Der enddiastolische Druck liegt bei ${zahl(d.edp, 0)} mmHg und damit im unkritischen Bereich.`} {d.ef < 40 ? 'Die Auswurffraktion unter 40 % entspricht einer systolischen Herzinsuffizienz.' : ''}</p>
+          <p class="hinweis">Daraus folgt die Therapielogik bei akuter Linksherzinsuffizienz: Nitrate senken die Vorlast, bei hohem Druck auch die Nachlast; Katecholamine erhöhen die Kontraktilität. Umgekehrt braucht ein Rechtsherzinfarkt Volumen, weil dort die Vorlast fehlt.</p></Kasten></>; } },
+  { id: 'waerme', titel: 'Wärmehaushalt und Auskühlung', frage: 'Wie schnell kühlt ein Mensch aus?', modul: 'patho', stufe: 3,
+    annahmen: ['Wärmebilanz aus Produktion (Grundumsatz 80 W, Arbeit, Kältezittern bis 350 W mit nachlassender Ausdauer) und Abgabe über Haut und Verdunstung', 'Die Isolation fasst Kleidung, Wind und Unterlage in einem Wert zusammen; nasse Kleidung erhöht den Verlust stark', 'Ein Körper mit 75 kg und einer Wärmekapazität von 3,47 kJ je Kilogramm und Grad; keine Durchblutungsumverteilung im Detail'],
+    inhalt: () => { const [um, setUm] = useState(8), [iso, setIso] = useState(0.8), [arbeit, setArbeit] = useState(0), [nass, setNass] = useState(false); const lauf = useLauf(240, 5);
+      const d = M.waerme({ umgebung: um, isolation: iso, arbeit, nass, minuten: 240 });
+      const x = reihe(241, (i) => i), jetzt = Math.min(240, lauf.t);
+      return <><div class="simregler">
+        <Regler name="Umgebungstemperatur" wert={um} min={-20} max={40} einheit="°C" setze={setUm} />
+        <Regler name="Isolation durch Kleidung" wert={iso} min={0} max={3} schritt={0.1} k={1} einheit="clo" setze={setIso} norm={[0.8, 1.5]} />
+        <Regler name="Körperliche Arbeit" wert={arbeit} min={0} max={400} schritt={10} einheit="W" setze={setArbeit} /></div>
+        <label class="schalter"><input type="checkbox" checked={nass} onChange={(e) => setNass(e.currentTarget.checked)} /><span><b>Nasse Kleidung</b><small>Wasser leitet Wärme viel besser als Luft und verdunstet zusätzlich.</small></span></label>
+        <Diagramm x={x} serien={[{ name: 'Körperkerntemperatur', werte: d.t, einheit: '°C', k: 1 }, { name: 'Hauttemperatur', werte: d.haut, einheit: '°C', k: 1 }]}
+          xtitel="Minuten" ytitel="Temperatur (°C)" marken={[{ bei: 35, text: 'Hypothermie ab 35 °C' }, { bei: 32, text: '32 °C' }, ...(lauf.t > 0 ? [{ bei: jetzt, text: `${jetzt} min`, achse: 'x' as const }] : [])]} />
+        <Diagramm x={x} serien={[{ name: 'Wärme durch Kältezittern', werte: d.zittern, einheit: 'W', k: 0, flaeche: true }, { name: 'Wärmeabgabe durch Schwitzen', werte: d.schweiss, einheit: 'W', k: 0 }]}
+          xtitel="Minuten" ytitel="Leistung (W)" ymin={0} hoehe={180} />
+        <Lauf l={lauf} label="Vier Stunden abspielen" />
+        <Werte kinder={[['Nach 1 Stunde', zahl(d.t[60], 1), '°C'], ['Nach 4 Stunden', zahl(d.ende, 1), '°C'], [`Kerntemperatur bei ${jetzt} min`, zahl(d.t[jetzt], 1), '°C'], ['Zittern dann', zahl(d.zittern[jetzt], 0), 'W'], ['Beurteilung nach 4 Stunden', d.stufe]]} />
+        <Kasten titel="Was du siehst"><p>Der Körper hält seine Kerntemperatur zunächst durch engere Hautgefäße und Kältezittern. Das Zittern kostet viel Energie: Nach etwa einer Stunde lässt es nach, weil die Glykogenspeicher sinken, und unter etwa 30 °C Kerntemperatur hört es ganz auf. Ab dann fällt die Temperatur schneller. Nasse Kleidung verkürzt die Zeit bis zur Unterkühlung drastisch, weil sie die Isolation aufhebt und Wasser verdunstet.</p>
+          <p class="hinweis">Im Einsatz heißt das: nasse Kleidung entfernen, vor Wind und Boden schützen, vorsichtig bewegen. Bei tiefer Unterkühlung ist der Kreislauf empfindlich, grobe Bewegung kann Kammerflimmern auslösen. Die Stadieneinteilung (HT I bis IV) richtet sich nach Bewusstsein und Vitalzeichen, nicht allein nach einer Zahl.</p></Kasten></>; } },
+  { id: 'niere', titel: 'Nierenfunktion und Filtration', frage: 'Wovon hängt die glomeruläre Filtrationsrate ab?', modul: 'niere', stufe: 3,
+    annahmen: ['Filtrationsdruck = Kapillardruck − Kapseldruck − kolloidosmotischer Druck, multipliziert mit dem Filtrationskoeffizienten', 'Autoregulation hält den Kapillardruck zwischen etwa 70 und 180 mmHg Mitteldruck konstant', 'Kreatinin steigt im Modell sofort; im Körper dauert das Tage, deshalb hinkt der Laborwert dem Schaden hinterher'],
+    inhalt: () => { const [map, setMap] = useState(93), [onk, setOnk] = useState(28), [kapsel, setKapsel] = useState(12), [neph, setNeph] = useState(100);
+      const x = reihe(29, (i) => 30 + i * 5), kurve = x.map((m) => M.niere({ map: m, onkotisch: onk, kapsel, nephrone: neph }).gfr);
+      const d = M.niere({ map, onkotisch: onk, kapsel, nephrone: neph });
+      return <><div class="simregler">
+        <Regler name="Mitteldruck" wert={map} min={30} max={170} einheit="mmHg" setze={setMap} norm={[70, 105]} />
+        <Regler name="Kolloidosmotischer Druck (Eiweiß im Blut)" wert={onk} min={14} max={38} einheit="mmHg" setze={setOnk} norm={[25, 30]} />
+        <Regler name="Druck in der Bowman-Kapsel" wert={kapsel} min={8} max={45} einheit="mmHg" setze={setKapsel} norm={[10, 15]} />
+        <Regler name="Arbeitende Nephrone" wert={neph} min={5} max={100} schritt={5} einheit="%" setze={setNeph} norm={[80, 100]} /></div>
+        <Diagramm x={x} serien={[{ name: 'Filtrationsrate', werte: kurve, einheit: 'ml/min', k: 0, flaeche: true }]} xtitel="Mitteldruck (mmHg)" ytitel="GFR (ml/min)" marken={[{ bei: 60, text: 'unter 60: eingeschränkt' }, { bei: map, text: 'eingestellt', achse: 'x' }]} />
+        <Werte kinder={[['Filtrationsrate', zahl(d.gfr, 0), 'ml/min'], ['Effektiver Filtrationsdruck', zahl(d.netto, 0), 'mmHg'], ['Kreatinin (Schätzung)', zahl(d.kreatinin, 2), 'mg/dl'], ['Harnstoff (Schätzung)', zahl(d.harnstoff, 0), 'mg/dl'], ['Urinmenge', zahl(d.urin, 0), 'ml/h'], ['Stadium', d.stadium]]} />
+        <Kasten titel="Was du siehst"><p>Filtriert wird nur, was vom Kapillardruck nach Abzug von Kapseldruck und Eiweißdruck übrig bleibt. Normal sind das etwa 15 mmHg, hier {zahl(d.netto, 0)} mmHg. Drei Wege führen zum Nierenversagen: zu wenig Druck davor (Schock, Blutverlust), ein Abflusshindernis dahinter (Harnstau, der den Kapseldruck hebt) und Schäden an den Nephronen selbst.</p>
+          <p>Unterhalb von etwa 70 mmHg Mitteldruck versagt die Autoregulation: Die Filtration bricht rasch ein. Deshalb ist anhaltende Hypotonie, etwa im Schock, eine häufige Ursache des akuten Nierenversagens. Umgekehrt bleibt die Urinmenge über einen weiten Druckbereich konstant, solange die Regelung greift.</p>
+          <p class="hinweis">Das Kreatinin im Modell folgt der Filtration sofort. Im Körper braucht es Tage, bis sich ein neuer Gleichgewichtswert einstellt: Direkt nach einem Schaden kann der Laborwert noch normal sein. Umgekehrt sagt ein Kreatinin von 1,3 mg/dl bei einer 85-jährigen Person mit wenig Muskelmasse mehr aus als bei einem jungen Sportler.</p></Kasten></>; } },
+  { id: 'schilddruese', titel: 'Hormonregelkreis der Schilddrüse', frage: 'Wie findet ein Regelkreis sein Gleichgewicht?', modul: 'endokrin', stufe: 3,
+    annahmen: ['Vereinfachter Regelkreis aus TSH und freiem T4 mit negativer Rückkopplung, Tagesschritte', 'Halbwertszeit von T4 etwa sieben Tage; TRH, T3 und die Bindung an Transportproteine bleiben außen vor', 'Die Zahlenwerte sind angelehnt an übliche Referenzbereiche, aber nicht aus Messdaten abgeleitet'],
+    inhalt: () => { const [leistung, setL] = useState(1), [hypo, setHypo] = useState(1), [auto, setAuto] = useState(0), [dosis, setDosis] = useState(0);
+      const tage = 180, d = M.schilddruese({ leistung, hypophyse: hypo, autonom: auto, dosis, tage });
+      const x = reihe(tage + 1, (i) => i);
+      return <><div class="simregler">
+        <Regler name="Leistung des Schilddrüsengewebes" wert={leistung} min={0} max={2} schritt={0.05} k={2} einheit="×" setze={setL} norm={[0.8, 1.3]} />
+        <Regler name="Antrieb durch die Hypophyse" wert={hypo} min={0} max={1.6} schritt={0.05} k={2} einheit="×" setze={setHypo} norm={[0.8, 1.2]} />
+        <Regler name="Autonomes Gewebe (ohne TSH-Steuerung)" wert={auto} min={0} max={3} schritt={0.1} k={1} einheit="×" setze={setAuto} norm={[0, 0.2]} />
+        <Regler name="Levothyroxin" wert={dosis} min={0} max={2} schritt={0.25} k={2} einheit="×100 µg" setze={setDosis} /></div>
+        <Diagramm x={x} serien={[{ name: 'TSH', werte: d.tsh, einheit: 'mU/l', k: 2 }, { name: 'Freies T4', werte: d.t4, einheit: 'ng/dl', k: 2 }]} xtitel="Tage" ytitel="mU/l bzw. ng/dl" marken={[{ bei: 4, text: 'TSH 4' }, { bei: 0.4, text: 'TSH 0,4' }]} />
+        <Werte kinder={[['TSH nach 180 Tagen', zahl(d.endTsh, 2), 'mU/l'], ['Freies T4', zahl(d.endT4, 2), 'ng/dl'], ['Beurteilung', d.lage]]} />
+        <Kasten titel="Was du siehst"><p>Fällt die Hormonleistung, steigt TSH und treibt das verbliebene Gewebe stärker an. Dadurch bleibt das freie T4 lange im Bereich: Das ist die latente Hypothyreose, bei der nur der TSH-Wert auffällt. Erst wenn kaum noch Gewebe arbeitet, sinkt auch T4 messbar.</p>
+          <p>Die Konstellation verrät den Ort der Störung: TSH hoch und T4 niedrig spricht für die Schilddrüse selbst, TSH niedrig und T4 niedrig für die Hypophyse. Autonomes Gewebe bildet Hormon ohne Antrieb; dann ist T4 hoch und TSH gedrückt.</p>
+          <p class="hinweis">Weil T4 eine Halbwertszeit von etwa einer Woche hat, lohnt eine Kontrolle erst nach sechs bis acht Wochen. Stell eine Dosis ein und sieh, wie träge sich die Kurven verschieben. Die Darstellung erklärt den Regelkreis; sie ist keine Grundlage für eine Dosierung.</p></Kasten></>; } },
   { id: 'schock', titel: 'Blutverlust und Schock', frage: 'Warum ist der Blutdruck ein später Wert?', modul: 'patho', stufe: 3,
     annahmen: ['Erwachsener mit 5 Litern Blutvolumen, Einteilung in Anlehnung an ATLS', 'Keine Gerinnungsstörung, keine Begleitverletzung, keine Therapie'],
     inhalt: () => { const [alter, setAlter] = useState<'jung' | 'alt'>('jung'), [bb, setBb] = useState(false), lauf = useLauf(2500, 50);

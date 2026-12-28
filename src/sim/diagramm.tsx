@@ -37,3 +37,32 @@ export function Regler({ name, wert, min, max, schritt = 1, einheit, setze, k = 
 }
 export const Werte = ({ kinder }: { kinder: [string, string, string?][] }) => <dl class="simwerte">{kinder.map(([t, v, u]) => <div><dt>{t}</dt><dd>{v}{u && <small> {u}</small>}</dd></div>)}</dl>;
 export const Kasten = ({ titel, children }: { titel: string; children: ComponentChildren }) => <section class="simkasten"><h3>{titel}</h3>{children}</section>;
+
+export interface Kurve { name: string; punkte: [number, number][]; gestrichelt?: boolean; punktZeigen?: boolean }
+/**
+ * Diagramm mit zwei frei gewählten Achsen, zum Beispiel für eine Druck-Volumen-Schleife.
+ * Es zeichnet Kurven aus Wertepaaren und bietet dieselben Daten als Tabelle an.
+ */
+export function XY({ kurven, xtitel, ytitel, xmin, xmax, ymin, ymax, hoehe = 300, marken = [] }:
+{ kurven: Kurve[]; xtitel: string; ytitel: string; xmin?: number; xmax?: number; ymin?: number; ymax?: number; hoehe?: number; marken?: { x: number; y: number; text: string }[] }) {
+  const [tab, setTab] = useState(false), huelle = useRef<HTMLDivElement>(null), [breit, setBreit] = useState(680);
+  useEffect(() => { const e = huelle.current!; const ro = new ResizeObserver(() => setBreit(Math.max(300, Math.round(e.clientWidth || 680)))); ro.observe(e); return () => ro.disconnect(); }, []);
+  const alle = kurven.flatMap((k) => k.punkte);
+  const W = breit, H = breit < 460 ? Math.round(hoehe * 0.9) : hoehe, L = 54, R = 16, T = 16, B = 40;
+  const sx = nett(xmin ?? Math.min(...alle.map((p) => p[0])), xmax ?? Math.max(...alle.map((p) => p[0])));
+  const sy = nett(ymin ?? Math.min(0, ...alle.map((p) => p[1])), ymax ?? Math.max(...alle.map((p) => p[1])));
+  const px = (v: number) => L + ((v - sx.lo) / (sx.hi - sx.lo || 1)) * (W - L - R);
+  const py = (v: number) => T + (1 - (v - sy.lo) / (sy.hi - sy.lo || 1)) * (H - T - B);
+  const tx: number[] = []; for (let v = sx.lo; v <= sx.hi + 1e-9; v += sx.s) tx.push(v);
+  const ty: number[] = []; for (let v = sy.lo; v <= sy.hi + 1e-9; v += sy.s) ty.push(v);
+  if (tab) return <div class="dia" ref={huelle}><div class="tabelle"><table><caption>{ytitel} über {xtitel}</caption><thead><tr><th>Kurve</th><th>{xtitel}</th><th>{ytitel}</th></tr></thead>
+    <tbody>{kurven.flatMap((k) => k.punkte.filter((_, i) => i % Math.ceil(k.punkte.length / 12) === 0).map((p) => <tr><td>{k.name}</td><td>{zahl(p[0], 0)}</td><td>{zahl(p[1], 0)}</td></tr>))}</tbody></table></div>
+    <button class="link" onClick={() => setTab(false)}>Diagramm zeigen</button></div>;
+  return <div class="dia" ref={huelle}><svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`${ytitel} über ${xtitel}. ${kurven.map((k) => `${k.name} mit ${k.punkte.length} Punkten`).join(', ')}. ${marken.map((m) => `${m.text} bei ${zahl(m.x, 0)} und ${zahl(m.y, 0)}`).join('. ')}`}>
+    {ty.map((v) => <g><line x1={L} x2={W - R} y1={py(v)} y2={py(v)} class="dgrid" /><text x={L - 8} y={py(v) + 4} text-anchor="end" class="dachse">{zahl(v, sy.s < 1 ? 1 : 0)}</text></g>)}
+    {tx.map((v) => <text x={px(v)} y={H - 20} text-anchor="middle" class="dachse">{zahl(v, sx.s < 1 ? 1 : 0)}</text>)}
+    <text x={4} y={11} class="dachse">{ytitel}</text><text x={W - R} y={H - 6} text-anchor="end" class="dachse">{xtitel}</text>
+    {kurven.map((k, i) => <path d={k.punkte.map((p, j) => `${j ? 'L' : 'M'}${px(p[0]).toFixed(1)} ${py(p[1]).toFixed(1)}`).join('')} fill="none" stroke={FARBEN[i % 6]} stroke-width="2" stroke-linejoin="round" stroke-dasharray={k.gestrichelt ? '6 4' : undefined} />)}
+    {marken.map((m) => <g><circle cx={px(m.x)} cy={py(m.y)} r="4" fill="var(--text)" /><text x={px(m.x) + 7} y={py(m.y) - 6} class="dachse">{m.text}</text></g>)}</svg>
+    <div class="dfuss">{kurven.length > 1 && <ul class="legende">{kurven.map((k, i) => <li><i style={{ background: FARBEN[i % 6] }} />{k.name}</li>)}</ul>}<button class="link" onClick={() => setTab(true)}>Als Tabelle</button></div></div>;
+}

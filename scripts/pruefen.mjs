@@ -236,4 +236,54 @@ test('Auskultation: Geraeuschart wird aus dem Befund abgeleitet', () => {
   assert.equal(herzArt('Systolikum über der Aorta', 80), 'systolikum');
 });
 
+test('Druck-Volumen-Schleife: Vorlast, Nachlast und Kontraktilität wirken richtig', () => {
+  const norm = M.pvSchleife({ edv: 120, ees: 2.5, ea: 1.3 });
+  assert.ok(norm.ef > 50 && norm.ef < 70, `Auswurffraktion ${norm.ef.toFixed(0)} % im erwarteten Bereich`);
+  assert.ok(norm.edp > 4 && norm.edp < 14, `enddiastolischer Druck ${norm.edp.toFixed(0)} mmHg`);
+  assert.ok(norm.pes > 80 && norm.pes < 110, `endsystolischer Druck ${norm.pes.toFixed(0)} mmHg`);
+  assert.ok(M.pvSchleife({ edv: 150, ees: 2.5, ea: 1.3 }).sv > norm.sv, 'mehr Vorlast gibt mehr Schlagvolumen');
+  assert.ok(M.pvSchleife({ edv: 120, ees: 2.5, ea: 2.6 }).sv < norm.sv, 'mehr Nachlast senkt das Schlagvolumen');
+  assert.ok(M.pvSchleife({ edv: 120, ees: 1.2, ea: 1.3 }).ef < 45, 'geringe Kontraktilität senkt die Auswurffraktion');
+  const schwach = M.pvSchleife({ edv: 180, ees: 0.9, ea: 1.8 });
+  assert.ok(schwach.edp > 20, 'der dilatierte Ventrikel staut zurück');
+  assert.ok(norm.punkte.length > 60 && norm.punkte.every(([v, p]) => v > 0 && p >= 0), 'die Schleife besteht aus gültigen Punkten');
+});
+test('Wärmehaushalt: Gleichgewicht, Auskühlung und Zittern', () => {
+  const ruhe = M.waerme({ umgebung: 22, isolation: 1, arbeit: 0, nass: false, minuten: 240 });
+  assert.ok(Math.abs(ruhe.ende - 37) < 0.3, `bei 22 Grad und Kleidung bleibt die Kerntemperatur stabil (${ruhe.ende.toFixed(2)})`);
+  const kalt = M.waerme({ umgebung: 5, isolation: 0.6, arbeit: 0, nass: false, minuten: 240 });
+  const nass = M.waerme({ umgebung: 5, isolation: 0.6, arbeit: 0, nass: true, minuten: 240 });
+  assert.ok(nass.ende < kalt.ende - 0.5, 'nasse Kleidung kühlt schneller aus');
+  assert.ok(kalt.zittern[30] > 0, 'in der Kälte setzt Kältezittern ein');
+  const tief = M.waerme({ umgebung: -10, isolation: 0.2, arbeit: 0, nass: true, minuten: 300, start: 32 });
+  assert.ok(tief.ende < 32, 'unter Hypothermie fällt die Temperatur weiter');
+  assert.ok(M.waerme({ umgebung: 5, isolation: 2.5, arbeit: 0, nass: false, minuten: 240 }).ende > kalt.ende, 'bessere Isolation schützt');
+});
+test('Niere: Filtrationsdruck, Autoregulation und Clearance', () => {
+  const n = M.niere({ map: 93 });
+  assert.ok(n.gfr > 90 && n.gfr < 130, `GFR ${n.gfr.toFixed(0)} ml/min im Normbereich`);
+  assert.ok(n.kreatinin > 0.6 && n.kreatinin < 1.4, `Kreatinin ${n.kreatinin.toFixed(2)} mg/dl`);
+  assert.ok(Math.abs(M.niere({ map: 140 }).gfr - n.gfr) < 1, 'die Autoregulation hält die Filtration konstant');
+  assert.ok(M.niere({ map: 55 }).gfr < n.gfr * 0.4, 'unter 70 mmHg bricht die Filtration ein');
+  assert.equal(M.niere({ map: 35 }).gfr, 0, 'ohne Druck keine Filtration');
+  assert.ok(M.niere({ map: 93, kapsel: 35 }).gfr < n.gfr * 0.6, 'Harnstau senkt die Filtration');
+  assert.ok(M.niere({ map: 93, nephrone: 25 }).kreatinin > 3, 'wenige Nephrone treiben das Kreatinin hoch');
+  assert.ok(M.niere({ map: 93, nephrone: 25 }).stadium.startsWith('G'), 'ein Stadium wird benannt');
+});
+test('Schilddrüse: Regelkreis mit negativer Rückkopplung', () => {
+  const normal = M.schilddruese({ leistung: 1, tage: 200 });
+  assert.ok(Math.abs(normal.endTsh - 1.5) < 0.3 && Math.abs(normal.endT4 - 1.2) < 0.2, 'gesund bleibt der Arbeitspunkt stabil');
+  const latent = M.schilddruese({ leistung: 0.3, tage: 200 });
+  assert.ok(latent.endTsh > normal.endTsh && latent.endT4 > 0.8, 'bei Restleistung hält TSH das freie T4 oben');
+  const manifest = M.schilddruese({ leistung: 0.06, tage: 200 });
+  assert.ok(manifest.endTsh > 8 && manifest.endT4 < 0.8, 'ohne Gewebe sinkt T4 trotz hohem TSH');
+  assert.ok(manifest.lage.startsWith('primäre'), manifest.lage);
+  const sekundaer = M.schilddruese({ leistung: 1, hypophyse: 0.08, tage: 200 });
+  assert.ok(sekundaer.endT4 < 0.8 && sekundaer.endTsh < 2 && sekundaer.lage.startsWith('sekundäre'), sekundaer.lage);
+  const hyper = M.schilddruese({ leistung: 1, autonom: 2.5, tage: 200 });
+  assert.ok(hyper.endT4 > 1.8 && hyper.endTsh < 0.4, 'autonomes Gewebe drückt das TSH');
+  const ersetzt = M.schilddruese({ leistung: 0.06, dosis: 1.25, tage: 200 });
+  assert.ok(ersetzt.endT4 > 0.9 && ersetzt.endTsh < 4, 'die Ersatztherapie normalisiert die Werte');
+});
+
 await run;
