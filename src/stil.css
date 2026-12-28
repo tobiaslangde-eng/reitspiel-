@@ -272,3 +272,19 @@ small,.klein,.stufen span,.spiele small,.faelle small{font-size:.9rem}
 .rtreffer .lat{font-style:italic;color:var(--ink2);margin:0}
 .rhinweis{margin-top:22px;max-width:70ch}
 @media(max-width:900px){.radiolayout{grid-template-columns:minmax(0,1fr)}}
+
+/* Praktische Prüfung an Stationen */
+.pxbild{display:block;width:100%;max-width:640px;height:auto;border-radius:12px;background:#f6eef3}
+.pxekg{overflow-x:auto;max-width:100%;margin:.6rem 0}
+/* Der Streifen behält seinen Maßstab: lieber waagerecht schieben als Beschriftung schrumpfen */
+.pxekg svg{max-width:none}
+.pxlabor table{font-variant-numeric:tabular-nums}
+.pxfall{background:var(--flaeche);border-radius:12px;padding:.9rem 1rem;margin:.6rem 0}
+.pxfall p{margin:.2rem 0}
+.pxfrage{font-weight:600;margin:1rem 0 .5rem}
+.pxrunde .antworten{margin-bottom:1rem}
+.nachlesen li,.pxrunde{min-width:0}
+/* Breite Befunde (EKG-Streifen) dürfen das Raster der Auswertung nicht aufziehen */
+.auswertung{grid-template-columns:minmax(0,1fr)}
+.auswertung>*,.nachlesen>li>*{min-width:0}
+.auswertung .pxlabor,.auswertung .pxfall{max-width:100%}

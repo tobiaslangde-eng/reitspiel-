@@ -5,7 +5,7 @@ import { antworte } from '../lib/store';
 import { mische } from '../lib/lernen';
 import { Balken, Icon, Kopf, Quellen, Wahl, zahl } from '../lib/ui';
 
-function pfad(werte: number[], abtast: number, mmS: number, mmV: number, basis: number): string {
+export function pfad(werte: number[], abtast: number, mmS: number, mmV: number, basis: number): string {
   let d = '', letzt = -9;
   for (let i = 0; i < werte.length; i++) {
     const x = (i / abtast) * mmS, y = basis - werte[i] * mmV;
@@ -16,7 +16,7 @@ function pfad(werte: number[], abtast: number, mmS: number, mmV: number, basis: 
 }
 
 /** Ein EKG-Streifen auf Millimeterpapier */
-function Streifen({ werte, abtast, sek, mmS, mmV, hoehe, name, kalibrierung, messbar, mess, setMess }: {
+export function Streifen({ werte, abtast, sek, mmS, mmV, hoehe, name, kalibrierung, messbar, mess, setMess }: {
   werte: number[]; abtast: number; sek: number; mmS: number; mmV: number; hoehe: number; name: string; kalibrierung?: boolean;
   messbar?: boolean; mess?: [number, number] | null; setMess?: (m: [number, number] | null) => void;
 }) {

@@ -6,7 +6,7 @@ import { antworte } from '../lib/store';
 import { Icon, Kopf, Quellen, Wahl, zahl } from '../lib/ui';
 
 interface Wert { k: string; name: string; einheit: string; m: string; w: string; kind: string; gruppe: string; bedeutung: string; hoch: string; tief: string; q: string }
-interface Fall { id: string; titel: string; person: string; klinik: string; v: Record<string, string>; auff: string[]; deutung: string; q: string }
+interface Fall { id: string; titel: string; person: string; klinik: string; v: Record<string, string>; auff: string[]; dx: string; deutung: string; q: string }
 
 const GRUPPEN: [string, string][] = [['blutbild', 'Blutbild'], ['elektrolyte', 'Elektrolyte'], ['entzuendung', 'Entzündung'], ['leber', 'Leber, Galle, Pankreas'], ['niere', 'Niere'], ['gerinnung', 'Gerinnung'], ['stoffwechsel', 'Stoffwechsel'], ['hormone', 'Hormone'], ['herz', 'Herz'], ['bga', 'Blutgase']];
 
@@ -91,7 +91,7 @@ function Faelle({ d, ix }: { d: { werte: Wert[]; faelle: Fall[] }; ix: SeitenPro
       : <div class="lwloesung">
         <p><b>{richtig} von {f.auff.length}</b> auffälligen Werten erkannt{falsch.length > 0 && `, ${falsch.length} zusätzlich markiert, die im Bereich liegen`}.</p>
         {verpasst.length > 0 && <p>Übersehen: {verpasst.map((k) => wert(k).name).join(', ')}.</p>}
-        <h3>Deutung</h3><p>{f.deutung}</p>
+        <h3>Deutung</h3><p><b>{f.dx}.</b> {f.deutung}</p>
         <Quellen k={f.q} ix={ix} />
         <h3>Die Werte im Einzelnen</h3>
         <dl>{f.auff.map((k) => { const w = wert(k), v = zahlVon(f.v[k]), hoch = pfeil(v, refFuer(w)) === 'hoch'; return <><dt>{w.name} {zahl(v, v % 1 ? 1 : 0)} {w.einheit !== '–' && w.einheit}</dt><dd>{hoch ? w.hoch || w.bedeutung : w.tief || w.bedeutung}</dd></>; })}</dl>

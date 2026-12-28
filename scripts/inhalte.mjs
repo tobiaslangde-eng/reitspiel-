@@ -81,11 +81,11 @@ for (const z of lz) {
     q.split(',').map((x) => x.trim()).forEach((x) => quellen[x] || fehler2.push(`labor ${k}: Quelle ${x} unbekannt`));
     werte.push({ k, name, einheit, m, w, kind: kind === '-' ? '' : kind, gruppe, bedeutung, hoch: hoch === '–' ? '' : hoch, tief: tief === '–' ? '' : tief, q });
   } else {
-    if (sp.length !== 8) { fehler2.push(`laborfall ${sp[0]}: ${sp.length} statt 8 Felder`); continue; }
-    const [id, titel, person, klinik, roh, auff, deutung, q] = sp;
+    if (sp.length !== 9) { fehler2.push(`laborfall ${sp[0]}: ${sp.length} statt 9 Felder`); continue; }
+    const [id, titel, person, klinik, roh, auff, dx, deutung, q] = sp;
     const v = {}; roh.split(/\s+/).filter(Boolean).forEach((p2) => { const [a, b] = p2.split('='); v[a] = b; });
     q.split(',').map((x) => x.trim()).forEach((x) => quellen[x] || fehler2.push(`laborfall ${id}: Quelle ${x} unbekannt`));
-    laborfaelle.push({ id, titel, person, klinik, v, auff: auff.split(/\s+/).filter(Boolean), deutung, q });
+    laborfaelle.push({ id, titel, person, klinik, v, auff: auff.split(/\s+/).filter(Boolean), dx, deutung, q });
   }
 }
 const kennt = new Set(werte.map((w) => w.k));
