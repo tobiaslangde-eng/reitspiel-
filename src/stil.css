@@ -288,3 +288,18 @@ small,.klein,.stufen span,.spiele small,.faelle small{font-size:.9rem}
 .auswertung{grid-template-columns:minmax(0,1fr)}
 .auswertung>*,.nachlesen>li>*{min-width:0}
 .auswertung .pxlabor,.auswertung .pxfall{max-width:100%}
+
+/* Reisen durch den Körper */
+.reiseseite{max-width:860px;margin:auto}
+.rkopf{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px;margin:0 0 10px}
+.rebene{padding:3px 10px;border-radius:999px;background:var(--flaeche2);font-size:.85rem;font-weight:600}
+.rbuehnebox{overflow-x:auto;border-radius:14px}
+.rbuehne{width:100%;min-width:700px;height:auto;background:var(--flaeche);border-radius:14px}
+.rsteuer{flex-wrap:wrap;gap:10px;margin:.8rem 0}
+.rtext h2{font-size:1.25rem;margin:.6rem 0 .3rem}
+.rfrage{margin:1rem 0;padding:1rem 1.1rem;border-radius:14px;background:var(--flaeche)}
+.rfrage .antworten{margin:.6rem 0}
+.rstationen ol{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));list-style:none;padding:0}
+.rstationen button{display:grid;gap:2px;width:100%;text-align:left;padding:10px 12px;border:1px solid var(--linie);border-radius:10px;background:var(--grund)}
+.rstationen button[aria-current=true]{border-color:var(--blau);background:var(--blauh)}
+.rstationen small{color:var(--ink2)}

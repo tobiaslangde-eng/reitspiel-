@@ -2,10 +2,10 @@
 import type { JSX } from 'preact';
 type XY = [number, number];
 /** Beschriftung mit Führungslinie von p (Struktur) nach q (Text) */
-const L = ({ p, q, t, a }: { p: XY; q: XY; t: string; a?: 'start' | 'end' | 'middle' }) => { const e = a ?? (q[0] < p[0] ? 'end' : 'start'); return <g><path d={`M${p}L${q}`} class="sl" /><circle cx={p[0]} cy={p[1]} r="2.6" class="sd" /><text x={q[0] + (e === 'end' ? -5 : e === 'start' ? 5 : 0)} y={q[1] + 4} text-anchor={e}>{t}</text></g>; };
-const Pf = ({ d, c = 'var(--ink2)' }: { d: string; c?: string }) => <path d={d} stroke={c} class="spf" marker-end="url(#pf)" />;
-const T = ({ x, y, t, s = 14, w = 600, a = 'middle' }: { x: number; y: number; t: string; s?: number; w?: number; a?: 'start' | 'middle' | 'end' }) => <text x={x} y={y} text-anchor={a} style={{ fontSize: s, fontWeight: w }}>{t}</text>;
-const Kasten = ({ x, y, w, h = 54, t, u, f = 'var(--flaeche2)' }: { x: number; y: number; w: number; h?: number; t: string; u?: string; f?: string }) => <g><rect x={x} y={y} width={w} height={h} rx="8" fill={f} /><T x={x + w / 2} y={y + h / 2 + (u ? -2 : 5)} t={t} />{u && <T x={x + w / 2} y={y + h / 2 + 16} t={u} s={12.5} w={400} />}</g>;
+export const L = ({ p, q, t, a }: { p: XY; q: XY; t: string; a?: 'start' | 'end' | 'middle' }) => { const e = a ?? (q[0] < p[0] ? 'end' : 'start'); return <g><path d={`M${p}L${q}`} class="sl" /><circle cx={p[0]} cy={p[1]} r="2.6" class="sd" /><text x={q[0] + (e === 'end' ? -5 : e === 'start' ? 5 : 0)} y={q[1] + 4} text-anchor={e}>{t}</text></g>; };
+export const Pf = ({ d, c = 'var(--ink2)' }: { d: string; c?: string }) => <path d={d} stroke={c} class="spf" marker-end="url(#pf)" />;
+export const T = ({ x, y, t, s = 14, w = 600, a = 'middle' }: { x: number; y: number; t: string; s?: number; w?: number; a?: 'start' | 'middle' | 'end' }) => <text x={x} y={y} text-anchor={a} style={{ fontSize: s, fontWeight: w }}>{t}</text>;
+export const Kasten = ({ x, y, w, h = 54, t, u, f = 'var(--flaeche2)' }: { x: number; y: number; w: number; h?: number; t: string; u?: string; f?: string }) => <g><rect x={x} y={y} width={w} height={h} rx="8" fill={f} /><T x={x + w / 2} y={y + h / 2 + (u ? -2 : 5)} t={t} />{u && <T x={x + w / 2} y={y + h / 2 + 16} t={u} s={12.5} w={400} />}</g>;
 const mito = (x: number, y: number, r = 0) => <g transform={`translate(${x} ${y}) rotate(${r})`}><ellipse rx="32" ry="15" fill="#c96a4a" /><path d="M-24 0q4-14 8 0t8 0 8 0 8 0 8 0 6-4" fill="none" stroke="#f6d3c2" stroke-width="3" /></g>;
 export const EKG_PFAD = 'M20 150h50q14-30 28 0h26l6 10 12-100 14 128 8-38h34q24-52 50 0h80';
 

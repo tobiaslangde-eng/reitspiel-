@@ -13,7 +13,7 @@ export interface Profil {
   gelesen: Record<string, string>; bestanden: Record<string, number>; karten: Record<string, Karte>; elo: Record<string, { r: number; n: number }>;
   log: Record<string, TagesLog>; versuche: Versuch[]; favoriten: string[]; notizen: Record<string, string>; abzeichen: Record<string, string>;
   rekorde: Record<string, number>; pruefungen: Pruefung[]; faelle: Record<string, { best: number; n: number; d: string }>; frei_test: string[]; tagesaufgabe: Record<string, number>;
-  meldungen: Meldung[]; sims: string[]; gesehen: string[]; zuletzt: string; xp: number;
+  meldungen: Meldung[]; sims: string[]; reisen: string[]; gesehen: string[]; zuletzt: string; xp: number;
 }
 export const STUFEN = ['', 'Anfänger', 'Sanitätshelfer', 'Rettungssanitäter', 'Notfallsanitäter', 'Medizinstudium'];
 export const tag = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
@@ -23,7 +23,7 @@ export const tageZwischen = (a: string, b: string) => Math.round((ausTag(b).getT
 
 export const neuesProfil = (name: string, stufe: number, ziel: number): Profil => ({
   id: Math.random().toString(36).slice(2, 10), name, stufe, ziel, erstellt: tag(), frei: stufe >= 3, pruefung: null, gelesen: {}, bestanden: {}, karten: {}, elo: {}, log: {}, versuche: [], favoriten: [], notizen: {},
-  abzeichen: {}, rekorde: {}, pruefungen: [], faelle: {}, frei_test: [], tagesaufgabe: {}, meldungen: [], sims: [], gesehen: [], zuletzt: '', xp: 0,
+  abzeichen: {}, rekorde: {}, pruefungen: [], faelle: {}, frei_test: [], tagesaufgabe: {}, meldungen: [], sims: [], reisen: [], gesehen: [], zuletzt: '', xp: 0,
 });
 
 /** Nächster Abstand nach dem SM-2-Prinzip mit vier Bewertungen */
