@@ -686,3 +686,11 @@ small,.klein,.stufen span,.spiele small,.faelle small{font-size:.9rem}
 .stapelliste{margin-top:26px;text-align:left}
 .stapelliste h2{margin-bottom:8px}
 .stapelliste td+td,.stapelliste th+th{text-align:right;width:84px;font-variant-numeric:tabular-nums}
+/* Miniaturen: Schemabeschriftungen wären zu klein zum Lesen */
+.mgbild svg text,.bgbild svg text,.sbild svg text,.wbild svg text{display:none}
+.stapelliste{overflow-x:auto}
+@media(max-width:700px){
+.stapelliste td+td,.stapelliste th+th{width:52px}
+.leseseite,.lesetext,.lintro{min-width:0}
+.lesetext>*,.lintro>*{min-width:0;overflow-wrap:anywhere}
+}
