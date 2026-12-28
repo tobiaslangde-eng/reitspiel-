@@ -9,6 +9,7 @@ const { AKT } = await import('../src/patient/aktionen.ts');
 const MU = await import('../src/pruefung/muendlich.ts');
 const TM = await import('../src/pruefung/termini.ts');
 const NZ = await import('../src/lib/netz.ts');
+const KA = await import('../src/lib/karriere.ts');
 const E = await import('../src/ekg/modell.ts');
 const { etco2 } = await import('../src/patient/typen.ts');
 const { spiegel, wirkung } = await import('../src/pharma/modell.ts');
@@ -381,6 +382,28 @@ test('Wissensnetz: Schichten und Anordnung', () => {
   const ring = NZ.schichten([{ id: 'a', vor: ['b'] }, { id: 'b', vor: ['a'] }, { id: 'c', vor: [] }]);
   assert.equal(ring.c, 0);
   assert.ok(Number.isFinite(ring.a) && Number.isFinite(ring.b));
+});
+
+test('Karriereweg: Stufen messen den echten Stand', () => {
+  const ix = JSON.parse(fs.readFileSync('public/daten/index.json', 'utf8'));
+  const leer = L.neuesProfil('Test', 1, 20);
+  const k0 = KA.karriere(leer, ix);
+  assert.equal(k0.erreicht, 0, 'ein leeres Profil darf keine Stufe haben');
+  for (const s of k0.stufen) { assert.equal(s.anteil, 0); for (const t of s.teile) assert.equal(t.ist, 0); }
+  assert.equal(k0.stufen.length, 7);
+  // Anforderungen steigen von Stufe zu Stufe
+  const lektionen = k0.stufen.map((s) => s.teile.find((t) => /Lektionen abschließen/.test(t.text))?.soll).filter(Boolean);
+  for (let i = 1; i < lektionen.length; i++) assert.ok(lektionen[i] > lektionen[i - 1], 'Anforderungen steigen nicht');
+  // Ein Profil, das die erste Stufe erfüllt, erreicht genau diese
+  const p1 = { ...leer, bestanden: {}, karten: {} };
+  const lek = ix.module[0].lektionen.concat(ix.module[1].lektionen).slice(0, 3);
+  for (const l of lek) p1.bestanden[l.id] = 100;
+  for (let i = 0; i < 20; i++) p1.karten['x' + i] = { f: '2026-01-01', i: 3, e: 2.5, w: 1, l: 0, t: '2026-01-01' };
+  const k1 = KA.karriere(p1, ix);
+  assert.equal(k1.erreicht, 1, `erwartet Stufe 1, erreicht ${k1.erreicht}`);
+  assert.ok(k1.stufen[1].anteil > 0 && k1.stufen[1].anteil < 1);
+  // Kein Teilwert übersteigt sein Ziel
+  for (const s of k1.stufen) for (const t of s.teile) assert.ok(t.ist <= t.soll);
 });
 
 await run;

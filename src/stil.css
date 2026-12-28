@@ -431,3 +431,27 @@ small,.klein,.stufen span,.spiele small,.faelle small{font-size:.9rem}
 .zettelweg{position:absolute;top:2px;right:2px;color:#2f3a46;opacity:.6;line-height:0;padding:3px}
 .zettelweg:hover{opacity:1}
 .ziehflaeche{position:absolute;inset:0;cursor:grabbing}
+
+/* Karriereweg */
+.karrierekopf{display:grid;grid-template-columns:1fr 1.4fr;gap:32px;align-items:center;padding:18px 0 24px;border-bottom:1px solid var(--linie)}
+.naechste .balken{height:10px;border-radius:5px;background:var(--linie);overflow:hidden;margin:8px 0}
+.naechste .balken i{display:block;height:100%;background:var(--blau)}
+.stufenliste{display:grid;gap:14px;margin:1.4rem 0}
+.stufe{border:1px solid var(--linie);border-radius:14px;padding:16px 18px}
+.stufe.fertig{border-color:#3f7d4e}
+.stufe.aktiv{box-shadow:0 0 0 2px var(--blauh)}
+.skopf{display:grid;grid-template-columns:40px 1fr auto;gap:14px;align-items:start}
+.snr{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--flaeche);font-weight:600}
+.stufe.fertig .snr{background:#e3f0e4;color:#2f6038}
+.skopf h2{font-size:1.1rem}
+.skopf h2 small{font-weight:400;color:var(--ink2);margin-left:8px}
+.skopf p{margin:4px 0 0;color:var(--ink2)}
+.sprozent{font-variant-numeric:tabular-nums;color:var(--ink2)}
+.anforderungen{margin:12px 0 0;display:grid;gap:6px}
+.anforderungen li{display:grid;grid-template-columns:22px 1fr auto;gap:10px;align-items:center;font-size:.95rem}
+.anforderungen li.ok{color:var(--ink)}
+.anforderungen li:not(.ok){color:var(--ink2)}
+.ahaken i{display:block;width:12px;height:12px;border:1.5px solid var(--linie);border-radius:50%;margin-left:3px}
+.azahl{font-variant-numeric:tabular-nums}
+.hinweisblock{display:grid;grid-template-columns:22px 1fr;gap:12px;padding:13px 16px;border-radius:10px;background:var(--blauh);margin:1.4rem 0}
+@media(max-width:700px){.karrierekopf{grid-template-columns:1fr;gap:16px}}
