@@ -6,6 +6,7 @@ const L = await import('../src/lib/lernen.ts');
 const M = await import('../src/sim/modelle.ts');
 const { FAELLE } = await import('../src/patient/faelle.ts');
 const { AKT } = await import('../src/patient/aktionen.ts');
+const MU = await import('../src/pruefung/muendlich.ts');
 const E = await import('../src/ekg/modell.ts');
 const { etco2 } = await import('../src/patient/typen.ts');
 const { spiegel, wirkung } = await import('../src/pharma/modell.ts');
@@ -284,6 +285,31 @@ test('Schilddrüse: Regelkreis mit negativer Rückkopplung', () => {
   assert.ok(hyper.endT4 > 1.8 && hyper.endTsh < 0.4, 'autonomes Gewebe drückt das TSH');
   const ersetzt = M.schilddruese({ leistung: 0.06, dosis: 1.25, tage: 200 });
   assert.ok(ersetzt.endT4 > 0.9 && ersetzt.endTsh < 4, 'die Ersatztherapie normalisiert die Werte');
+});
+
+test('mündliche Prüfung: Stichwortabgleich', () => {
+  const fragen = JSON.parse(fs.readFileSync('public/daten/muendlich.json', 'utf8'));
+  assert.ok(fragen.length >= 15, `nur ${fragen.length} Fragen`);
+  const f = fragen.find((x) => x.id === 'herz-hzv');
+  // Musterantwort muss alle Punkte treffen
+  const voll = MU.bewerte(f, [f.muster]);
+  assert.equal(voll.fehlend.length, 0, `Musterantwort verfehlt ${voll.fehlend.map((k) => f.punkte[k].name)}`);
+  assert.equal(MU.note(voll.anteil), 'sehr gut');
+  // Umlaute, Großschreibung und Satzzeichen dürfen nichts ändern
+  assert.ok(MU.trifft('Die FÜLLUNG der Kammer, also die Vorlast!', f.punkte.find((p) => p.name === 'Vorlast')));
+  // Leere oder sachfremde Antwort trifft nichts
+  const nichts = MU.bewerte(f, ['Ich weiß es leider nicht.']);
+  assert.equal(nichts.getroffen.length, 0);
+  assert.equal(MU.note(nichts.anteil), 'nicht ausreichend');
+  // Antworten auf Nachfragen zählen mit
+  const schritt = MU.bewerte(f, ['Schlagvolumen mal Herzfrequenz.', 'Etwa fünf Liter pro Minute in Ruhe.']);
+  assert.ok(schritt.anteil > 0.4 && schritt.anteil < 1);
+  // Jede Musterantwort jeder Frage muss vollständig sein
+  for (const x of fragen) assert.equal(MU.bewerte(x, [x.muster]).fehlend.length, 0, `${x.id}: Musterantwort unvollständig`);
+  // Auswahl: keine doppelten Module, gewünschte Anzahl
+  let z = 0; const auswahl = MU.waehle(fragen, 3, 4, () => ((z = (z * 9301 + 49297) % 233280) / 233280));
+  assert.equal(auswahl.length, 4);
+  assert.equal(new Set(auswahl.map((x) => x.modul)).size, 4);
 });
 
 await run;

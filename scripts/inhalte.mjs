@@ -121,7 +121,37 @@ for (const z of fs.readFileSync('content/histologie.txt', 'utf8').split('\n')) {
 const gezeichnet = fs.readFileSync('src/histo/zeichnen.ts', 'utf8');
 for (const g of gewebe) if (!new RegExp(`\\n  ${g.k}: \\(`).test(gezeichnet)) fehler2.push(`histologie ${g.k}: kein Schnittbild in src/histo/zeichnen.ts`);
 fs.writeFileSync('public/daten/histologie.json', JSON.stringify(gewebe));
+// Fragen der mündlichen Prüfung
+const muendlich = []; let mf = null;
+for (const roh of fs.readFileSync('content/muendlich.txt', 'utf8').split('\n')) {
+  const z = roh.trim();
+  if (!z || z[0] === '#') continue;
+  if (z[0] === '@') {
+    const [id, modul, stufe, q] = z.slice(1).split('|').map((x) => x.trim());
+    mf = { id, modul, stufe: Number(stufe), q, frage: '', punkte: [], muster: '' };
+    q.split(',').map((x) => x.trim()).forEach((x) => quellen[x] || fehler2.push(`muendlich ${id}: Quelle ${x} unbekannt`));
+    muendlich.push(mf); continue;
+  }
+  if (!mf) { fehler2.push(`muendlich: Zeile ohne Frage: ${z.slice(0, 30)}`); continue; }
+  if (z.startsWith('F:')) mf.frage = z.slice(2).trim();
+  else if (z.startsWith('M:')) mf.muster = z.slice(2).trim();
+  else if (z.startsWith('B:')) {
+    const [name, syn, nach] = z.slice(2).split('|').map((x) => x.trim());
+    if (!name || !syn || !nach) { fehler2.push(`muendlich ${mf.id}: Punkt unvollständig`); continue; }
+    mf.punkte.push({ name, syn: syn.split(',').map((x) => x.trim().toLowerCase()).filter(Boolean), nach });
+  } else fehler2.push(`muendlich ${mf.id}: unbekannte Zeile ${z.slice(0, 20)}`);
+}
+for (const f of muendlich) {
+  if (!f.frage || !f.muster) fehler2.push(`muendlich ${f.id}: Frage oder Musterantwort fehlt`);
+  if (f.punkte.length < 4) fehler2.push(`muendlich ${f.id}: nur ${f.punkte.length} Bewertungspunkte`);
+  if (!(f.stufe >= 1 && f.stufe <= 5)) fehler2.push(`muendlich ${f.id}: Stufe ungültig`);
+  if (!module.some((m) => m.id === f.modul)) fehler2.push(`muendlich ${f.id}: Modul ${f.modul} unbekannt`);
+  const m = f.muster.toLowerCase();
+  for (const p of f.punkte) if (!p.syn.some((x) => m.includes(x))) fehler2.push(`muendlich ${f.id}: Musterantwort enthält "${p.name}" nicht`);
+}
+if (new Set(muendlich.map((f) => f.id)).size !== muendlich.length) fehler2.push('muendlich: doppelte Kennung');
+fs.writeFileSync('public/daten/muendlich.json', JSON.stringify(muendlich));
 if (fehler2.length) { console.error(fehler2.join('\n')); process.exit(1); }
 fs.writeFileSync('public/daten/labor.json', JSON.stringify({ werte, faelle: laborfaelle }));
-console.log(`${Object.keys(details).length} Strukturdetails, ${werte.length} Laborwerte, ${laborfaelle.length} Laborfälle, ${stoffe.length} Wirkstoffe, ${gewebe.length} Gewebe`);
+console.log(`${Object.keys(details).length} Strukturdetails, ${werte.length} Laborwerte, ${laborfaelle.length} Laborfälle, ${stoffe.length} Wirkstoffe, ${gewebe.length} Gewebe, ${muendlich.length} Prüfungsfragen`);
 console.log(`${module.length} Module, ${lektionen.length} Lektionen, ${lektionen.reduce((a, l) => a + l.fragen.length, 0)} Aufgaben, ${begriffe.length} Lexikonbegriffe`);

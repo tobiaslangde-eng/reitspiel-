@@ -1,0 +1,199 @@
+# Fragen für die mündliche Prüfung.
+# Aufbau je Frage:
+#   @ id | modul | stufe | quellen
+#   F: Prüfungsfrage
+#   B: Anzeigename | Synonyme, durch Komma getrennt | Nachfrage des Prüfers, wenn der Punkt fehlt
+#   M: Musterantwort
+# Die Bewertung vergleicht die Antwort mit diesen Stichwörtern. Sie prüft, ob Begriffe
+# vorkommen, und versteht den Sinn eines Satzes nicht. Deshalb ist sie eine Übungshilfe
+# und keine Prüfungsleistung.
+
+@ herz-kreislauf | herz | 2 | physio, prometheus
+F: Beschreiben Sie den Weg des Blutes durch das Herz, beginnend in den Hohlvenen.
+B: Rechter Vorhof | rechter vorhof, rechtem vorhof, rechten vorhof, atrium dextrum | Wo kommt das Blut aus den Hohlvenen zuerst an?
+B: Trikuspidalklappe | trikuspidal, dreizipflig | Welche Klappe liegt zwischen rechtem Vorhof und rechter Kammer?
+B: Rechte Kammer | rechte kammer, rechten kammer, ventriculus dexter | Wohin fließt das Blut aus dem rechten Vorhof?
+B: Lungenarterie | pulmonalis, lungenarterie, lungenschlagader, pulmonalklappe | Über welches Gefäß verlässt das Blut die rechte Kammer?
+B: Lungenvenen | lungenvene, pulmonalvene | Wie kommt das Blut aus der Lunge zurück zum Herzen?
+B: Linke Kammer und Aorta | linke kammer, linken kammer, aorta, hauptschlagader | Welcher Weg führt vom linken Vorhof in den Körperkreislauf?
+M: Aus oberer und unterer Hohlvene gelangt das Blut in den rechten Vorhof, über die Trikuspidalklappe in die rechte Kammer und durch die Pulmonalklappe in den Lungenkreislauf. Über vier Lungenvenen kommt es in den linken Vorhof, über die Mitralklappe in die linke Kammer und durch die Aortenklappe in die Aorta.
+
+@ herz-hzv | herz | 2 | physio
+F: Was ist das Herzzeitvolumen, und wovon hängt es ab?
+B: Definition | herzzeitvolumen ist, menge, liter pro minute, pro minute | Was genau beschreibt das Herzzeitvolumen?
+B: Schlagvolumen mal Frequenz | schlagvolumen, frequenz, herzfrequenz | Aus welchen zwei Größen setzt es sich zusammen?
+B: Normwert | fünf liter, 5 liter, 4,5 bis 5, etwa 5 | Wie groß ist es etwa in Ruhe beim Erwachsenen?
+B: Vorlast | vorlast, preload, füllung, venöser rückstrom | Welche Rolle spielt die Füllung der Kammer?
+B: Nachlast und Kontraktilität | nachlast, afterload, widerstand, kontraktilität | Was beeinflusst das Schlagvolumen außer der Füllung?
+M: Das Herzzeitvolumen ist die Blutmenge, die das Herz pro Minute auswirft: Schlagvolumen mal Herzfrequenz, in Ruhe etwa fünf Liter. Es steigt mit der Vorlast über den Frank-Starling-Mechanismus und mit der Kontraktilität und sinkt bei hoher Nachlast.
+
+@ atmung-gasaustausch | atmung | 2 | physio
+F: Erklären Sie den Gasaustausch in der Lunge.
+B: Alveole | alveole, lungenbläschen | An welcher Stelle der Lunge findet der Austausch statt?
+B: Diffusion | diffusion, diffundiert | Durch welchen physikalischen Vorgang gelangen die Gase durch die Wand?
+B: Partialdruckgefälle | partialdruck, druckgefälle, konzentrationsgefälle | Was ist die treibende Kraft?
+B: Blut-Luft-Schranke | schranke, membran, dünn, endothel, epithel | Welche Schichten liegen zwischen Luft und Blut?
+B: Kohlendioxid gegenläufig | kohlendioxid, co2, kohlenstoffdioxid | Was passiert gleichzeitig mit dem Kohlendioxid?
+M: In den Alveolen diffundiert Sauerstoff entlang des Partialdruckgefälles durch die etwa einen halben Mikrometer dünne Blut-Luft-Schranke aus Alveolarepithel, Basalmembranen und Kapillarendothel ins Blut, Kohlendioxid in die Gegenrichtung. Die Austauschfläche beträgt rund 100 Quadratmeter.
+
+@ atmung-regulation | atmung | 3 | physio
+F: Wie wird die Atmung geregelt?
+B: Atemzentrum | atemzentrum, medulla, hirnstamm, verlängertes mark | Wo sitzt die Steuerzentrale?
+B: Zentrale Chemorezeptoren | zentrale chemorezeptor, chemorezeptoren, liquor | Welche Fühler sitzen im Gehirn?
+B: Kohlendioxid als Hauptreiz | kohlendioxid, co2, ph | Welcher Reiz steuert die Atmung normalerweise am stärksten?
+B: Periphere Rezeptoren | peripher, karotis, glomus, aortenbogen | Welche Messfühler liegen außerhalb des Gehirns?
+B: Sauerstoffmangel als Notfallreiz | sauerstoffmangel, hypoxie, hypoxisch | Wann wird der Sauerstoffmangel selbst zum Antrieb?
+M: Das Atemzentrum in der Medulla oblongata gibt den Rhythmus vor. Zentrale Chemorezeptoren messen den pH im Liquor und reagieren damit vor allem auf das Kohlendioxid, das der stärkste Atemantrieb ist. Periphere Rezeptoren im Glomus caroticum und am Aortenbogen melden den Sauerstoffmangel, der erst unterhalb von etwa 60 mmHg stark antreibt.
+
+@ schock-definition | herz | 3 | physio, herold
+F: Was ist ein Schock, und welche Formen unterscheiden Sie?
+B: Definition | missverhältnis, sauerstoffangebot, bedarf, minderdurchblutung, kreislaufversagen | Was ist die Grunddefinition des Schocks?
+B: Hypovolämisch | hypovoläm, volumenmangel, blutung | Welche Form entsteht durch Volumenverlust?
+B: Kardiogen | kardiogen, pumpversagen, herzinfarkt | Welche Form entsteht durch Pumpversagen?
+B: Distributiv | distributiv, septisch, anaphylak, neurogen, verteilung | Welche Formen beruhen auf einer Fehlverteilung des Blutes?
+B: Obstruktiv | obstruktiv, lungenembolie, tamponade, spannungspneumothorax | Welche Form entsteht durch eine Flussbehinderung?
+B: Zeichen | blass, kaltschweiß, tachykard, rekapillarisierung, laktat | Woran erkennen Sie den Schock klinisch?
+M: Schock ist ein Missverhältnis zwischen Sauerstoffangebot und Bedarf im Gewebe. Unterschieden werden hypovolämischer, kardiogener, distributiver (septisch, anaphylaktisch, neurogen) und obstruktiver Schock. Klinisch zeigen sich Tachykardie, Blässe, Kaltschweißigkeit, verlängerte Rekapillarisierungszeit und ein steigendes Laktat; der Blutdruckabfall kommt spät.
+
+@ abcde | notfall | 2 | erc
+F: Erklären Sie das ABCDE-Schema.
+B: A Atemweg | atemweg, airway | Wofür steht das A?
+B: B Belüftung | belüftung, breathing, atmung, sauerstoffsättigung, auskultation | Wofür steht das B?
+B: C Kreislauf | kreislauf, circulation, blutdruck, puls, blutung | Wofür steht das C?
+B: D Bewusstsein | disability, bewusstsein, neurologie, gcs, pupillen, blutzucker | Wofür steht das D?
+B: E Entkleiden | exposure, entkleiden, umgebung, temperatur, wärmeerhalt | Wofür steht das E?
+B: Vorgehen | nacheinander, abgearbeitet, erst beheben, problem beheben, neu bei a, wiederholen, reihenfolge | In welcher Reihenfolge arbeiten Sie die Punkte ab?
+M: A Atemweg freimachen und sichern, B Belüftung mit Atemfrequenz, Auskultation und Sättigung, C Kreislauf mit Puls, Blutdruck, Rekapillarisierung und Blutungskontrolle, D neurologischer Status mit GCS, Pupillen und Blutzucker, E Entkleiden mit Blick auf Verletzungen und Wärmeerhalt. Jeder Punkt wird abgearbeitet und ein gefundenes Problem sofort behandelt, bevor es weitergeht; nach jeder Maßnahme wird neu bei A begonnen.
+
+@ reanimation | notfall | 2 | erc
+F: Wie läuft die Reanimation eines Erwachsenen ab?
+B: Prüfen | ansprechbar, bewusstlos, atemkontrolle, keine normale atmung, prüfen | Wie stellen Sie den Herz-Kreislauf-Stillstand fest?
+B: Notruf | notruf, 112, hilfe holen, defibrillator holen | Was veranlassen Sie sofort?
+B: Verhältnis 30 zu 2 | 30:2, 30 zu 2, dreißig zu zwei | In welchem Verhältnis arbeiten Sie Kompressionen und Beatmung ab?
+B: Frequenz und Tiefe | 100, 120, fünf zentimeter, 5 cm, 6 cm | Mit welcher Frequenz und Tiefe drücken Sie?
+B: Defibrillation | defi, aed, schock, defibrill | Welche Rolle spielt der Defibrillator?
+B: Unterbrechungen kurz halten | unterbrechung, minimal, kurz, entlastung | Worauf achten Sie bei der Qualität?
+M: Keine Reaktion und keine normale Atmung bedeuten Herz-Kreislauf-Stillstand: Notruf und Defibrillator anfordern, sofort Thoraxkompressionen im Verhältnis 30 zu 2, Frequenz 100 bis 120 pro Minute, Drucktiefe fünf bis sechs Zentimeter, vollständige Entlastung, Unterbrechungen unter fünf Sekunden. Sobald der Defibrillator da ist, Rhythmusanalyse und bei Kammerflimmern oder pulsloser ventrikulärer Tachykardie Schockabgabe.
+
+@ niere-filtration | niere | 3 | physio
+F: Wie entsteht der Primärharn, und was passiert anschließend mit ihm?
+B: Glomerulus | glomerulus, nierenkörperchen, kapillarknäuel | Wo entsteht der Primärharn?
+B: Filtrationsdruck | filtrationsdruck, blutdruck, onkotisch, kapseldruck | Welche Drücke bestimmen die Filtration?
+B: Menge | 180 liter, hundertachtzig, 120 ml, gfr | Wie viel wird pro Tag filtriert?
+B: Rückresorption | rückresorption, resorbiert, tubulus, proximal | Was geschieht im Tubulussystem?
+B: Endharn | 1,5 liter, anderthalb liter, endharn, konzentriert, sammelrohr | Wie viel Harn wird am Ende ausgeschieden?
+M: Im Glomerulus wird Plasma filtriert; treibend ist der Kapillardruck von etwa 55 mmHg abzüglich onkotischem Druck und Kapseldruck. So entstehen rund 180 Liter Primärharn am Tag. Im Tubulussystem werden über 99 Prozent zurückgewonnen, Wasser zuletzt im Sammelrohr unter dem Einfluss von ADH; übrig bleiben etwa anderthalb Liter Endharn.
+
+@ saeure-basen | stoffwechsel | 4 | physio, herold
+F: Erklären Sie die Säure-Basen-Regulation und die Begriffe Azidose und Alkalose.
+B: Normbereich | 7,35, 7,45, 7,4 | In welchem Bereich liegt der pH des Blutes?
+B: Puffer | puffer, bikarbonat, hydrogencarbonat | Welches Puffersystem ist im Blut das wichtigste?
+B: Atmung reguliert schnell | atmung, respiratorisch, abatmen, co2 | Welches Organ reguliert schnell?
+B: Niere reguliert langsam | niere, metabolisch, renal, bikarbonat ausscheid | Welches Organ reguliert langsam?
+B: Respiratorisch versus metabolisch | respiratorisch, metabolisch, unterscheiden | Wie unterscheiden Sie die Ursachen einer Azidose?
+B: Kompensation | kompensation, kompensier, gegenregul | Was bedeutet eine teilweise kompensierte Störung?
+M: Der pH liegt zwischen 7,35 und 7,45. Wichtigster Puffer ist das Bikarbonat-Kohlensäure-System. Die Atmung reguliert innerhalb von Minuten über das Abatmen von Kohlendioxid, die Niere innerhalb von Stunden bis Tagen über Bikarbonat und Protonen. Eine Azidose ist respiratorisch, wenn das pCO2 steigt, und metabolisch, wenn das Bikarbonat fällt; das jeweils andere System versucht zu kompensieren.
+
+@ diabetes-notfall | stoffwechsel | 3 | herold, ddg
+F: Ein Patient mit Diabetes ist bewusstseinsgetrübt. Wie gehen Sie vor und woran denken Sie?
+B: Blutzucker messen | blutzucker, bz messen, glukose messen | Welche Messung steht an erster Stelle?
+B: Hypoglykämie | hypoglyk, unterzucker | Welche Ursache ist am häufigsten und am dringendsten?
+B: Zeichen der Hypoglykämie | schwitzen, zittern, unruhe, heißhunger, kaltschweiß | Welche Zeichen passen zum Unterzucker?
+B: Therapie | glukose, traubenzucker, g40, glukagon | Wie behandeln Sie den Unterzucker?
+B: Ketoazidose | ketoazidose, kussmaul, aceton, dehydratation | Welche hyperglykämische Entgleisung kommt beim Typ 1 vor?
+B: ABCDE und Transport | abcde, überwachung, klinik, transport | Wie sichern Sie die Versorgung insgesamt?
+M: Immer zuerst den Blutzucker messen. Die Hypoglykämie ist die dringendste Ursache: Kaltschweißigkeit, Zittern, Unruhe, Krampfanfall. Beim wachen Patienten orale Glukose, sonst Glukose intravenös oder Glukagon. Bei hohen Werten an die Ketoazidose mit Kussmaul-Atmung, Acetongeruch und Exsikkose zu denken. Daneben konsequent ABCDE, Überwachung und Transport in die Klinik.
+
+@ schlaganfall | nerven | 3 | dgn_stroke, herold
+F: Welche Zeichen sprechen für einen Schlaganfall, und was ist präklinisch wichtig?
+B: Halbseitensymptomatik | halbseit, hemipar, lähmung einer seite, arm, bein | Welche motorischen Zeichen sehen Sie typischerweise?
+B: Fazialisparese | gesicht, mundwinkel, fazialis | Woran erkennen Sie die Beteiligung des Gesichts?
+B: Sprachstörung | sprach, aphasie, sprechstörung, dysarthrie | Welche Sprachauffälligkeit kann auftreten?
+B: FAST oder Test | fast, prehospital, test, skala | Welches einfache Schema nutzen Sie?
+B: Zeitfenster | zeit, lyse, time is brain, symptombeginn, letzter zeitpunkt | Warum ist der Symptombeginn so wichtig?
+B: Transport und Blutzucker | stroke unit, klinik, blutzucker, voranmeldung | Was tun Sie präklinisch konkret?
+M: Typisch sind plötzliche Halbseitenlähmung, hängender Mundwinkel und Sprachstörung; der FAST-Test fasst das zusammen. Entscheidend ist der genaue Symptombeginn, weil die Lyse und die Thrombektomie an Zeitfenster gebunden sind. Präklinisch: ABCDE, Blutzucker messen, Sauerstoff nur bei Bedarf, keine übereilte Blutdrucksenkung, Voranmeldung und zügiger Transport in eine Stroke Unit.
+
+@ muskel-kontraktion | muskeln | 4 | physio
+F: Erklären Sie die Muskelkontraktion auf Ebene des Sarkomers.
+B: Sarkomer | sarkomer, z-scheibe, aktin, myosin | Welche Filamente bilden die kleinste Einheit?
+B: Calcium | calcium, kalzium, sarkoplasmatisch | Welches Ion startet die Kontraktion?
+B: Troponin und Tropomyosin | troponin, tropomyosin, bindungsstelle | Was gibt die Bindungsstelle am Aktin frei?
+B: Querbrückenzyklus | querbrücke, kippen, ruderschlag, gleitfilament | Wie entsteht die Verkürzung?
+B: ATP | atp, energie, lösen | Wozu wird ATP gebraucht?
+M: Im Sarkomer liegen Aktin- und Myosinfilamente zwischen zwei Z-Scheiben. Das Aktionspotenzial setzt Calcium aus dem sarkoplasmatischen Retikulum frei; es bindet an Troponin, Tropomyosin gibt die Bindungsstellen frei. Myosinköpfe binden, kippen und ziehen die Filamente ineinander. ATP löst den Kopf wieder vom Aktin und pumpt das Calcium zurück: Deshalb bleibt der Muskel ohne ATP starr.
+
+@ immun-abwehr | immun | 3 | physio
+F: Wie unterscheiden sich angeborene und erworbene Immunabwehr?
+B: Angeboren schnell | angeboren, unspezifisch, sofort, schnell | Welche Abwehr wirkt sofort?
+B: Zellen der angeborenen Abwehr | makrophage, granulozyt, fresszelle, komplement, natürliche killer | Welche Bestandteile gehören dazu?
+B: Erworben spezifisch | erworben, spezifisch, adaptiv, lymphozyt | Welche Abwehr richtet sich gegen einen bestimmten Erreger?
+B: T- und B-Zellen | t-zelle, b-zelle, plasmazelle, antikörper | Welche Zellen tragen die spezifische Antwort?
+B: Gedächtnis | gedächtnis, memory, zweitkontakt, impfung | Worauf beruht der Schutz nach einer Impfung?
+M: Die angeborene Abwehr wirkt sofort und unspezifisch: Barrieren, Komplement, Granulozyten, Makrophagen, natürliche Killerzellen. Die erworbene Abwehr braucht Tage, ist spezifisch und wird von T- und B-Lymphozyten getragen; Plasmazellen bilden Antikörper. Gedächtniszellen machen die zweite Antwort schneller und stärker, was die Grundlage der Impfung ist.
+
+@ leber-funktion | leber | 3 | physio, herold
+F: Nennen Sie die wichtigsten Aufgaben der Leber.
+B: Stoffwechsel | glykogen, glukose, stoffwechsel, fett, eiweiß | Welche Rolle spielt sie im Energiestoffwechsel?
+B: Entgiftung | entgift, ammoniak, harnstoff, abbau | Wie macht sie Stoffe unschädlich?
+B: Synthese | albumin, gerinnungsfaktor, synthese, eiweiße bilden | Welche Eiweiße stellt sie her?
+B: Galle | galle, gallensäure, bilirubin | Welches Sekret bildet sie?
+B: Speicher | speicher, vitamin, eisen | Was speichert sie?
+B: Pfortader | pfortader, portal, first pass | Welche Besonderheit hat ihre Blutversorgung?
+M: Die Leber steuert den Glukose-, Fett- und Eiweißstoffwechsel, entgiftet über Cytochrom-P450 und Konjugation und baut Ammoniak zu Harnstoff um. Sie bildet Albumin und fast alle Gerinnungsfaktoren, produziert Galle und speichert Glykogen, Vitamine und Eisen. Das Blut aus dem Darm erreicht sie über die Pfortader, woraus sich der First-Pass-Effekt ergibt.
+
+@ pharma-grundlagen | pharma | 4 | pharma
+F: Was beschreiben Pharmakokinetik und Pharmakodynamik?
+B: Kinetik Definition | kinetik, was der körper, aufnahme, verteilung | Was beschreibt die Pharmakokinetik?
+B: ADME | adme, resorption, verteilung, metabolismus, elimination | Welche vier Schritte gehören dazu?
+B: Dynamik Definition | dynamik, wirkung, rezeptor, was der stoff | Was beschreibt die Pharmakodynamik?
+B: Halbwertszeit | halbwertszeit, hwz | Welche Größe sagt, wie lange ein Stoff bleibt?
+B: Therapeutische Breite | therapeutische breite, abstand, toxisch | Welche Größe beschreibt die Sicherheit eines Wirkstoffs?
+M: Die Pharmakokinetik beschreibt, was der Körper mit dem Stoff macht: Resorption, Verteilung, Metabolismus und Elimination. Die Pharmakodynamik beschreibt, was der Stoff im Körper macht, also die Bindung an Rezeptoren oder Enzyme und die daraus folgende Wirkung. Die Halbwertszeit bestimmt Dosierintervall und Abklingen, die therapeutische Breite den Abstand zwischen wirksamer und toxischer Dosis.
+
+@ ekg-befundung | herz | 4 | herold, physio
+F: Wie befunden Sie ein EKG systematisch?
+B: Frequenz | frequenz, 300 durch, herzfrequenz | Womit beginnen Sie?
+B: Rhythmus | rhythmus, regelmäßig, unregelmäßig | Was prüfen Sie als Nächstes?
+B: P-Welle und Überleitung | p-welle, vorhof, pq, überleitung | Woran erkennen Sie den Sinusrhythmus?
+B: Lagetyp | lagetyp, herzachse, indifferenz | Welche Größe bestimmen Sie aus den Extremitätenableitungen?
+B: QRS-Breite | qrs, breite, schenkelblock, schmal | Was sagt die Kammerkomplexbreite?
+B: Erregungsrückbildung | st-strecke, st-hebung, t-welle, qt | Worauf achten Sie am Ende?
+M: Systematisch: Frequenz, Rhythmus, P-Welle und PQ-Zeit, Lagetyp, QRS-Breite und schließlich die Erregungsrückbildung mit ST-Strecke, T-Welle und QT-Zeit. Erst danach wird der Befund in den klinischen Zusammenhang gestellt, denn ein EKG wird nie allein, sondern immer mit Beschwerden und Verlauf beurteilt.
+
+@ haut-verbrennung | sinne | 2 | verbrennung, herold
+F: Wie beurteilen und versorgen Sie eine Verbrennung?
+B: Grade | erstgradig, zweitgradig, drittgradig, grad | Wie teilen Sie die Tiefe ein?
+B: Neunerregel | neunerregel, handfläche, prozent, körperoberfläche | Wie schätzen Sie die Ausdehnung ab?
+B: Kühlen begrenzt | kühlen, nicht zu lange, handwarm, auskühlung | Was gilt beim Kühlen?
+B: Wärmeerhalt | wärme, auskühlung, unterkühlung, decke | Welche Gefahr besteht bei großflächigen Verbrennungen?
+B: Volumen und Analgesie | infusion, volumen, schmerz, analgesie | Was brauchen Patienten mit großer Verbrennungsfläche?
+B: Inhalationstrauma | inhalation, atemweg, ruß, gesicht, heiserkeit | Woran denken Sie bei Bränden in geschlossenen Räumen?
+M: Eingeteilt wird nach Tiefe in Grad 1 bis 3 und nach Ausdehnung mit der Neunerregel oder der Handflächenregel. Kühlen nur kleinflächig, kurz und handwarm, sonst droht Auskühlung; Wärmeerhalt hat Vorrang. Großflächige Verbrennungen brauchen Volumen und eine wirksame Schmerztherapie. Bei Feuer in geschlossenen Räumen immer an ein Inhalationstrauma und an eine Kohlenmonoxidvergiftung denken.
+
+@ zelle-transport | zelle | 3 | physio, biochemie
+F: Welche Transportwege durch die Zellmembran kennen Sie?
+B: Diffusion | diffusion, passiv, gefälle | Welcher Transport braucht keine Energie?
+B: Osmose | osmose, wasser | Wie bewegt sich Wasser?
+B: Erleichterte Diffusion | erleichterte, kanal, carrier, transportprotein | Wie kommen größere oder geladene Teilchen passiv durch?
+B: Aktiver Transport | aktiv, atp, pumpe, natrium-kalium | Welcher Transport arbeitet gegen das Gefälle?
+B: Endozytose | endozytose, exozytose, vesikel, phagozytose | Wie werden große Teilchen aufgenommen?
+M: Passiv laufen Diffusion entlang des Konzentrationsgefälles, Osmose für Wasser und erleichterte Diffusion über Kanäle und Carrier ab. Aktiver Transport arbeitet unter ATP-Verbrauch gegen das Gefälle, zum Beispiel die Natrium-Kalium-Pumpe. Große Teilchen werden über Endozytose aufgenommen und über Exozytose abgegeben.
+
+@ wirbelsaeule | muskeln | 2 | prometheus
+F: Beschreiben Sie den Aufbau der Wirbelsäule.
+B: Abschnitte | halswirbel, brustwirbel, lendenwirbel, kreuzbein, steißbein | Welche Abschnitte unterscheiden Sie?
+B: Wirbelzahl | sieben, zwölf, fünf, 7, 12, 5 | Wie viele Wirbel hat jeder Abschnitt?
+B: Doppel-S-Form | doppel-s, lordose, kyphose, schwingung | Welche Form hat sie von der Seite?
+B: Bandscheiben | bandscheibe, zwischenwirbel, gallertkern | Was liegt zwischen den Wirbelkörpern?
+B: Rückenmarkskanal | wirbelkanal, rückenmark, spinalkanal | Was verläuft im Inneren?
+M: Die Wirbelsäule besteht aus 7 Hals-, 12 Brust- und 5 Lendenwirbeln sowie Kreuz- und Steißbein. Von der Seite bildet sie eine doppelte S-Form aus Lordosen und Kyphosen, die Stöße abfedert. Zwischen den Wirbelkörpern liegen Bandscheiben mit Gallertkern und Faserring; im Wirbelkanal verläuft das Rückenmark, das bis etwa L1 reicht.
+
+@ hygiene | orientierung | 1 | rki, who
+F: Warum ist Händehygiene so wichtig, und wann führen Sie sie durch?
+B: Übertragungsweg | hände, übertragung, kontakt, erreger | Auf welchem Weg werden Erreger am häufigsten übertragen?
+B: Händedesinfektion | desinfektion, einreiben, alkohol | Welche Maßnahme ist wirksamer als Waschen?
+B: Einwirkzeit | 30 sekunden, einwirkzeit, dreißig | Wie lange muss das Mittel einwirken?
+B: Fünf Momente | vor patientenkontakt, nach patientenkontakt, vor aseptisch, nach kontakt, fünf momente | Zu welchen Zeitpunkten desinfizieren Sie?
+B: Handschuhe ersetzen nichts | handschuh, ersetzt nicht, zusätzlich | Welche Rolle spielen Handschuhe?
+M: Hände sind der wichtigste Übertragungsweg für Krankheitserreger. Die alkoholische Händedesinfektion ist wirksamer und hautschonender als Waschen; die Einwirkzeit beträgt mindestens 30 Sekunden. Die Weltgesundheitsorganisation nennt fünf Momente: vor Patientenkontakt, vor aseptischer Tätigkeit, nach Kontakt mit potenziell infektiösem Material, nach Patientenkontakt und nach Kontakt mit seiner Umgebung. Handschuhe ersetzen die Desinfektion nicht.

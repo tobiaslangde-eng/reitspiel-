@@ -26,3 +26,5 @@ ddg | Deutsche Diabetes Gesellschaft: Praxisempfehlungen | https://www.ddg.info/
 ern_hyponatriaemie | Spasovski G et al.: Clinical practice guideline on diagnosis and treatment of hyponatraemia (2014) |
 bp3d | BodyParts3D, © The Database Center for Life Science, CC BY-SA 2.1 JP; Mitsuhashi N et al., Nucleic Acids Res 2009;37:D782–5 | https://doi.org/10.1093/nar/gkn613
 labor | Thomas L (Hrsg.): Labor und Diagnose, TH-Books; Referenzbereiche sind labor- und methodenabhängig |
+rki | Robert Koch-Institut: Empfehlungen der Kommission für Krankenhaushygiene und Infektionsprävention (KRINKO), Händehygiene | https://www.rki.de/
+who | World Health Organization: Guidelines on Hand Hygiene in Health Care, Five Moments | https://www.who.int/

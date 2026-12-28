@@ -303,3 +303,19 @@ small,.klein,.stufen span,.spiele small,.faelle small{font-size:.9rem}
 .rstationen button{display:grid;gap:2px;width:100%;text-align:left;padding:10px 12px;border:1px solid var(--linie);border-radius:10px;background:var(--grund)}
 .rstationen button[aria-current=true]{border-color:var(--blau);background:var(--blauh)}
 .rstationen small{color:var(--ink2)}
+
+/* Mündliche Prüfung */
+.muendlich{max-width:760px;margin:auto}
+.mhinweis{margin:0 0 1rem}
+.pruefer{background:var(--flaeche);border-radius:14px;padding:1rem 1.1rem;margin:1rem 0}
+.pname{display:flex;align-items:center;gap:7px;color:var(--ink2);font-size:.9rem;margin:0 0 .4rem}
+.pfrage{font:600 1.15rem/1.4 var(--titel);margin:0 0 .6rem}
+.pnach{margin:.4rem 0 .7rem;padding-left:12px;border-left:3px solid var(--blau)}
+.antwortfeld textarea{width:100%;padding:11px 13px;border:1px solid var(--linie);border-radius:11px;background:var(--grund);resize:vertical}
+.antwortfeld label{display:block;margin:0 0 6px;font-weight:600}
+.antwortfeld .reihe{margin-top:.7rem;gap:10px}
+.knopf.aktiv{border-color:var(--rot);color:var(--rot)}
+.rueckmeldung{margin:1rem 0;padding:1rem 1.1rem;border-radius:14px;background:var(--flaeche)}
+.rueckmeldung h2{font-size:1.1rem;margin:0 0 .5rem}
+.schalter{display:flex;align-items:center;gap:8px}
+.warn{color:var(--rot)}
