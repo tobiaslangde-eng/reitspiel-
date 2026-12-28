@@ -475,3 +475,17 @@ small,.klein,.stufen span,.spiele small,.faelle small{font-size:.9rem}
 .uebungskarte{position:sticky;bottom:12px;margin:1.4rem 0;padding:18px 20px;border:1px solid var(--linie);border-radius:16px;background:var(--grund);box-shadow:0 6px 24px rgba(0,0,0,.1);display:grid;gap:10px;justify-items:start}
 .uebungskarte .kfrage{font:600 1.3rem/1.35 var(--titel);margin:0}
 .uebungskarte .kantwort{margin:0}
+
+/* Lernbegleiter */
+.tutorwahl{margin:0 0 12px;flex-wrap:wrap}
+.vorausliste{list-style:disc;padding-left:22px;margin:.6rem 0}
+.vorausliste li{margin-bottom:6px}
+.gespraech{display:grid;gap:12px;margin:1rem 0;max-height:min(60dvh,560px);overflow-y:auto}
+.blase{padding:12px 16px;border-radius:14px;max-width:min(680px,92%)}
+.blase p{margin:0 0 .5em}
+.blase p:last-child{margin:0}
+.blase.ich{justify-self:end;background:var(--blauh)}
+.blase.tutor{background:var(--flaeche)}
+.tutorform{display:grid;gap:8px;margin:1rem 0}
+.tutorform label{font-weight:600}
+.tutorform textarea{width:100%;padding:11px 14px;border:1px solid var(--linie);border-radius:12px;background:var(--grund);resize:vertical}
