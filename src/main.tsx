@@ -1,6 +1,6 @@
 import { render, type ComponentType } from 'preact';
 import { useEffect, useState } from 'preact/hooks';
-import '@fontsource-variable/source-serif-4/wght.css'; import '@fontsource-variable/source-serif-4/wght-italic.css'; import '@fontsource-variable/inter/wght.css'; import './stil.css';
+import '@fontsource-variable/manrope/wght.css'; import '@fontsource-variable/inter/wght.css'; import '@fontsource-variable/inter/wght-italic.css'; import './stil.css';
 import { ladeIndex } from './lib/daten'; import type { Index } from './lib/typen';
 import { aendere, profil, setzeIndex, speicherOk, useAlles, useHinweise } from './lib/store'; import { minute } from './lib/lernen'; import { Icon } from './lib/ui';
 import { Start } from './views/start'; import { Willkommen, ProfilSeite } from './views/profil'; import { Lernen, ModulSeite, LektionSeite } from './views/lernen';
@@ -19,17 +19,18 @@ const BEDARF: Record<string, () => Promise<S>> = {
   statistik: spaeter(() => import('./views/statistik').then((m) => m.Statistik)), journal: spaeter(() => import('./views/journal').then((m) => m.JournalSeite)), info: spaeter(() => import('./views/info').then((m) => m.Info)),
 };
 const NAV: [string, string, string, string[], string][] = [
-  ['start', 'Bibliothek', 'buch', ['lernen', 'modul', 'lektion'], 'Buch'],
+  ['start', 'Übersicht', 'start', [], 'Start'],
+  ['lernen', 'Lernbibliothek', 'buch', ['modul', 'lektion'], 'Lernen'],
   ['koerper', 'Anatomieatlas', 'koerper', ['struktur', 'anatomie'], 'Atlas'],
   ['sim', 'Physiologie', 'sim', ['animation', 'reise'], 'Physio'],
-  ['klinik', 'Klinische Fälle', 'klinik', ['patient', 'station', 'ekg', 'labor', 'pharmalabor', 'histologie', 'schnittbild'], 'Klinik'],
-  ['pruefung', 'Prüfungen', 'pruefung', ['ueben', 'spiel', 'karten', 'praxis', 'muendlich', 'duell', 'tutor'], 'Prüfen'],
+  ['patient', 'Patientensimulator', 'patient', ['klinik', 'station', 'ekg', 'labor', 'pharmalabor', 'histologie', 'schnittbild'], 'Fälle'],
+  ['pruefung', 'Prüfungen', 'pruefung', ['ueben', 'spiel', 'praxis', 'muendlich', 'duell', 'tutor'], 'Prüfen'],
+  ['karten', 'Karteikarten', 'karten', [], 'Karten'],
   ['lexikon', 'Lexikon', 'lupe', ['begriff', 'suche', 'terminologie'], 'Lexikon'],
-  ['journal', 'Lernjournal', 'lektion', ['statistik', 'netz', 'tafel', 'karriere', 'unterlagen'], 'Journal'],
+  ['statistik', 'Lernstatistik', 'statistik', ['journal', 'netz', 'tafel', 'karriere', 'unterlagen'], 'Statistik'],
 ];
-// Auf dem Smartphone bleibt die untere Leiste kompakt; das Lexikon steckt dort in der Suche der Kopfzeile.
-const UNTEN = ['start', 'koerper', 'sim', 'klinik', 'pruefung', 'journal'];
-
+// Auf dem Smartphone bleibt die untere Leiste kompakt; der Rest steht im Menü „Mehr“.
+const UNTEN = ['start', 'lernen', 'koerper', 'patient', 'pruefung'];
 const lies = () => { const h = decodeURIComponent(location.hash.slice(1)) || 'start', i = h.indexOf('-'); return { s: i < 0 ? h : h.slice(0, i), arg: i < 0 ? '' : h.slice(i + 1), h }; };
 
 function Bedarf({ s, arg, ix }: SeitenProps & { s: string }) {
@@ -42,6 +43,7 @@ function Bedarf({ s, arg, ix }: SeitenProps & { s: string }) {
 function App() {
   const a = useAlles(), h = useHinweise(), [r, setR] = useState(lies), [ix, setIx] = useState<Index | null>(null), [f, setF] = useState('');
   const [schmal, setSchmal] = useState(() => { try { return !!localStorage.getItem('nav-schmal'); } catch { return false; } });
+  const [menue, setMenue] = useState(false);
   const lade = () => { setF(''); ladeIndex().then((i) => { setzeIndex(i); setIx(i); }, (e) => setF(e.message)); };
   useEffect(() => { lade(); const w = () => { setR(lies()); scrollTo(0, 0); requestAnimationFrame(() => document.getElementById('inhalt')?.focus({ preventScroll: true })); }; addEventListener('hashchange', w); return () => removeEventListener('hashchange', w); }, []);
   // Lernzeit zählen, solange die App sichtbar ist und in den letzten zwei Minuten benutzt wurde
@@ -69,7 +71,19 @@ function App() {
         <main id="inhalt" tabIndex={-1} class={`seite s-${s}`}>{Sofort ? <Sofort arg={r.arg} ix={ix} key={r.h} /> : <Bedarf s={s} arg={r.arg} ix={ix} />}</main>
       </div>
     </div>
-    {nav('unten')}
+    <nav class="unten" aria-label="Hauptbereiche">
+      {NAV.filter(([z]) => UNTEN.includes(z)).map(([z, t, i, , kurz]) => <a href={`#${z}`} aria-current={akt === z ? 'page' : undefined} aria-label={t}><Icon n={i} s={21} /><span>{kurz}</span></a>)}
+      <button class={menue ? 'an' : ''} aria-expanded={menue} onClick={() => setMenue(!menue)}><Icon n={menue ? 'zu' : 'mehr'} s={21} /><span>Mehr</span></button>
+    </nav>
+    {menue && <div class="mehrmenue" role="dialog" aria-label="Weitere Bereiche" onClick={() => setMenue(false)}>
+      <div class="mehrliste" onClick={(e) => e.stopPropagation()}>
+        <h2>Weitere Bereiche</h2>
+        <ul>{NAV.filter(([z]) => !UNTEN.includes(z)).map(([z, t, i]) => <li><a href={`#${z}`} onClick={() => setMenue(false)}><Icon n={i} s={20} /><span>{t}</span></a></li>)}
+          <li><a href="#journal" onClick={() => setMenue(false)}><Icon n="lektion" s={20} /><span>Lernjournal</span></a></li>
+          <li><a href="#profil" onClick={() => setMenue(false)}><Icon n="person" s={20} /><span>Profil und Einstellungen</span></a></li>
+          <li><a href="#info" onClick={() => setMenue(false)}><Icon n="info" s={20} /><span>Quellen und Qualität</span></a></li></ul>
+        <button class="knopf" onClick={() => setMenue(false)}>Schließen</button>
+      </div></div>}
     <div class="hinweise" role="status" aria-live="polite">{h.map((x) => <p key={x.id} class={x.art}>{x.art === 'abz' && <Icon n="haken" s={18} />}{x.t}</p>)}</div>
   </>;
 }

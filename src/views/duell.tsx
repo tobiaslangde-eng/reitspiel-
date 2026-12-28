@@ -78,7 +78,7 @@ export function DuellSeite({ ix }: SeitenProps) {
   };
 
   if (phase === 'aufbau') return <>
-    <Kopf nr="Teil V · Übungen" titel="Duell" text="Zwei Personen, ein Gerät: abwechselnd je zehn Fragen, Punkte für richtige Antworten und für Tempo." />
+    <Kopf nr="Übungen" titel="Duell" text="Zwei Personen, ein Gerät: abwechselnd je zehn Fragen, Punkte für richtige Antworten und für Tempo." />
     <section class="duellaufbau">
       <div class="reihe">
         <label>Spieler 1<input value={namen[0]} onInput={(e) => setNamen([(e.target as HTMLInputElement).value, namen[1]])} /></label>
@@ -97,7 +97,7 @@ export function DuellSeite({ ix }: SeitenProps) {
   </>;
 
   if (phase === 'uebergabe') return <>
-    <Kopf nr="Teil V · Übungen" titel="Duell" text={`Runde ${runde + 1} von ${RUNDEN}`} />
+    <Kopf nr="Übungen" titel="Duell" text={`Runde ${runde + 1} von ${RUNDEN}`} />
     <div class="uebergabe gross">
       <p class="klein">Gerät weitergeben an</p>
       <p class="grossname">{spieler[dran].name}</p>
@@ -117,7 +117,7 @@ export function DuellSeite({ ix }: SeitenProps) {
     </>;
   }
 
-  if (!frage) return <><Kopf nr="Teil V · Übungen" titel="Duell" /><p>Für diesen Themenbereich sind nicht genug Fragen vorhanden. <button class="knopf" onClick={() => setPhase('aufbau')}>Zurück</button></p></>;
+  if (!frage) return <><Kopf nr="Übungen" titel="Duell" /><p>Für diesen Themenbereich sind nicht genug Fragen vorhanden. <button class="knopf" onClick={() => setPhase('aufbau')}>Zurück</button></p></>;
   return <>
     <Kopf titel={`Runde ${runde + 1} · ${spieler[dran].name}`} text={`${spieler.map((s) => `${s.name} ${s.punkte}`).join(' · ')}`} />
     {phase === 'frage' && <div class="uhr"><div class="uhrbalken"><i style={{ width: `${(rest / ZEIT) * 100}%` }} /></div><span>{rest} s</span></div>}

@@ -41,7 +41,7 @@ export function NetzSeite({ ix }: SeitenProps) {
     setVerbinde(null);
   };
   return <>
-    <Kopf nr="Persönlicher Teil" titel="Wissensnetz" text="Wie die Module zusammenhängen: Pfeile zeigen, worauf ein Thema aufbaut. Eigene Verbindungen lassen sich ergänzen." />
+    <Kopf nr="Lernjournal" titel="Wissensnetz" text="Wie die Module zusammenhängen: Pfeile zeigen, worauf ein Thema aufbaut. Eigene Verbindungen lassen sich ergänzen." />
     <div class="netzleiste">
       <div class="wahl" role="group" aria-label="Vergrößerung">
         <button onClick={() => setZoom(Math.max(0.5, +(zoom - 0.15).toFixed(2)))} aria-label="Verkleinern">−</button>

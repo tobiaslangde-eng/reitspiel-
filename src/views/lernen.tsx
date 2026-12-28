@@ -5,14 +5,50 @@ import { STUFEN, erledigt, istOffen, mische, modulAnteil, wissen } from '../lib/
 import { ladeFragen, ladeModul } from '../lib/daten';
 import { aendere, gibXp, melde, usePr } from '../lib/store';
 import { Balken, Bild, Favorit, FehlerMelden, Icon, Kopf, Laden, Notiz, Text, Wahl, datum } from '../lib/ui';
+import { themenKlasse } from './start';
 import { Runde } from './frage';
 
 const Zeile = ({ l }: { l: LektionKurz }) => { const p = usePr(), ok = erledigt(p, l.id); return <li><a class="lzeile" href={`#lektion-${l.id}`}><span class={`punkt ${ok ? 'ok' : p.gelesen[l.id] ? 'halb' : ''}`}>{ok && <Icon n="haken" s={16} />}</span><span><b>{l.titel}</b><small>{l.intro}</small></span><small class="meta">{l.min} min<br />{l.st > p.stufe ? `ab ${STUFEN[l.st]}` : ''}<span class="nurleser">{ok ? 'abgeschlossen' : p.gelesen[l.id] ? 'gelesen' : 'offen'}</span></small></a></li>; };
 
+/** Piktogramm je Modul, einheitliche Linienführung wie in der Navigation */
+const MICON: Record<string, string> = {
+  orientierung: 'koerper', zelle: 'lupe', herz: 'herz', blut: 'puls', atmung: 'lunge', nerven: 'gehirn', muskeln: 'muskel',
+  skelett: 'knochen', verdauung: 'magen', leber: 'leber', niere: 'niere', endokrin: 'hormon', immun: 'schild', sinne: 'auge',
+  genital: 'person', stoffwechsel: 'sim', elektrolyte: 'tropfen', saeurebasen: 'sim', pharma: 'medikament', patho: 'klinik', notfall: 'patient',
+};
+
 export function Lernen({ ix }: SeitenProps) {
-  const p = usePr(), gruppen = [...new Set(ix.module.map((m) => m.gruppe))], [g, setG] = useState('Alle');
-  return <><Kopf nr="Teil I · Bibliothek" titel="Lernen" text={`21 Module mit ${ix.module.reduce((a, m) => a + m.lektionen.length, 0)} Lektionen. Jede endet mit einem Wissenscheck.`} /><Wahl name="Bereich" klasse="rollt" wert={g} optionen={[['Alle', 'Alle'], ...gruppen.map((x) => [x, x] as [string, string])]} setze={setG} />
-    {gruppen.filter((x) => g === 'Alle' || g === x).map((x) => <section class="gruppe"><h2>{x}</h2><ul class="module">{ix.module.filter((m) => m.gruppe === x).map((m) => { const offen = istOffen(p, m, ix), a = modulAnteil(p, m); return <li><a href={`#modul-${m.id}`} class={offen ? '' : 'zu'}><span class="mbild"><Bild n={m.bild} alt="" /></span><span class="mtext"><b>{m.titel}</b><i lang="la">{m.lat}</i><small>{offen ? `${m.lektionen.filter((l) => erledigt(p, l.id)).length} von ${m.lektionen.length} Lektionen` : <><Icon n="schloss" s={15} /> Noch gesperrt</>}</small><Balken w={a} label={`${m.titel}: Fortschritt`} /></span></a></li>; })}</ul></section>)}</>;
+  const p = usePr(), gruppen = [...new Set(ix.module.map((m) => m.gruppe))], [g, setG] = useState('Alle'), [q, setQ] = useState('');
+  const suche = q.trim().toLowerCase();
+  const passt = (m: Modul) => !suche || `${m.titel} ${m.lat} ${m.intro} ${m.lektionen.map((l) => l.titel).join(' ')}`.toLowerCase().includes(suche);
+  const treffer = ix.module.filter((m) => (g === 'Alle' || m.gruppe === g) && passt(m));
+  return <>
+    <Kopf titel="Lernbibliothek" text={`${ix.module.length} Module mit ${ix.module.reduce((a, m) => a + m.lektionen.length, 0)} Lektionen. Jedes Modul endet mit einem Wissenscheck.`} />
+    <div class="bibfilter">
+      <label class="suchfeld"><Icon n="suche" s={20} /><input type="search" value={q} onInput={(e) => setQ(e.currentTarget.value)} placeholder="Modul, Organ oder Lektion suchen" aria-label="Bibliothek durchsuchen" /></label>
+      <Wahl name="Bereich" klasse="rollt" wert={g} optionen={[['Alle', 'Alle'], ...gruppen.map((x) => [x, x] as [string, string])]} setze={setG} />
+    </div>
+    {suche && <p class="klein">{treffer.length} {treffer.length === 1 ? 'Modul' : 'Module'} gefunden.</p>}
+    {gruppen.filter((x) => treffer.some((m) => m.gruppe === x)).map((x) => <section class="gruppe">
+      <h2>{x}</h2>
+      <ul class="modulgitter">{treffer.filter((m) => m.gruppe === x).map((m) => {
+        const offen = istOffen(p, m, ix), anteil = modulAnteil(p, m), fertig = m.lektionen.filter((l) => erledigt(p, l.id)).length;
+        const stufe = Math.min(...m.lektionen.map((l) => l.st)), minuten = m.lektionen.reduce((a, l) => a + l.min, 0);
+        return <li class={themenKlasse(m.id)}><a href={`#modul-${m.id}`} class={offen ? '' : 'zu'}>
+          <span class="mgbild"><Bild n={m.bild} alt="" /></span>
+          <span class="mgtext">
+            <span class="mgkopf"><Icon n={MICON[m.id] ?? 'lektion'} s={18} /><b>{m.titel}</b></span>
+            <i class="lat" lang="la">{m.lat}</i>
+            <small class="mgintro">{m.intro}</small>
+            <span class="mgmeta">{offen ? <>{m.lektionen.length} Lektionen · {STUFEN[stufe]} · {minuten} min</> : <><Icon n="schloss" s={14} /> Noch gesperrt</>}</span>
+            <Balken w={anteil} label={`${m.titel}: Fortschritt`} />
+            <small>{offen ? `${fertig} von ${m.lektionen.length} geschafft · ${Math.round(wissen(p, m) * 100)} % sitzen sicher` : 'Grundlagen zuerst'}</small>
+          </span>
+        </a></li>;
+      })}</ul>
+    </section>)}
+    {!treffer.length && <p class="leer">Dazu gibt es kein Modul. Vielleicht hilft die <a href={`#lexikon-${encodeURIComponent(q.trim())}`}>Suche im Lexikon</a>.</p>}
+  </>;
 }
 function Einstufung({ m, ix, fertig }: { m: Modul; ix: SeitenProps['ix']; fertig: () => void }) {
   const p = usePr(); const vor = m.vor.length ? m.vor : [m.id];
@@ -23,10 +59,10 @@ export function ModulSeite({ arg, ix }: SeitenProps) {
   if (!m) return <div class="leer"><h1>Modul nicht gefunden</h1><a class="haupt" href="#lernen">Alle Module</a></div>;
   if (test) return <Einstufung m={m} ix={ix} fertig={() => setT(false)} />;
   const offen = istOffen(p, m, ix), a = modulAnteil(p, m), folge = ix.module.filter((x) => x.vor.includes(m.id));
-  return <><Kopf titel={m.titel} zurueck={['lernen', 'Alle Module']}><Favorit id={`m:${m.id}`} name={m.titel} /></Kopf><div class="modulkopf"><div class="mgross"><Bild n={m.bild} alt="" faul={false} /></div><div><p class="vorspann"><Text t={m.intro} /></p><p><i lang="la">{m.lat}</i></p><dl class="werte"><div><dt>Lektionen</dt><dd>{Math.round(a * m.lektionen.length)} / {m.lektionen.length}</dd></div><div><dt>Wissensstand</dt><dd>{Math.round(wissen(p, m) * 100)} %</dd></div></dl><div class="reihe"><a class="knopf" href={`#spiel-mc-${m.id}`}>Modul üben</a><a class="knopf" href={`#pruefung-${m.id}`}>{p.abzeichen[`modul:${m.id}`] ? 'Abschlussprüfung bestanden' : 'Abschlussprüfung'}</a></div></div></div>
+  return <div class={themenKlasse(m.id)}><Kopf nr={m.gruppe} titel={m.titel} zurueck={['lernen', 'Alle Module']}><Favorit id={`m:${m.id}`} name={m.titel} /></Kopf><div class="modulkopf"><div class="mgross"><Bild n={m.bild} alt="" faul={false} /></div><div><p class="vorspann"><Text t={m.intro} /></p><p><i lang="la">{m.lat}</i></p><dl class="werte"><div><dt>Lektionen</dt><dd>{Math.round(a * m.lektionen.length)} / {m.lektionen.length}</dd></div><div><dt>Wissensstand</dt><dd>{Math.round(wissen(p, m) * 100)} %</dd></div></dl><div class="reihe"><a class="knopf" href={`#spiel-mc-${m.id}`}>Modul üben</a><a class="knopf" href={`#pruefung-${m.id}`}>{p.abzeichen[`modul:${m.id}`] ? 'Abschlussprüfung bestanden' : 'Abschlussprüfung'}</a></div></div></div>
     {!offen && <div class="sperre"><Icon n="schloss" /><div><h2>Erst die Grundlagen</h2><p>Dieses Modul öffnet sich, wenn du mindestens die Hälfte dieser Module geschafft hast:</p><ul>{m.vor.map((v) => { const x = ix.module.find((y) => y.id === v)!; return <li><a href={`#modul-${v}`}>{x.titel}</a> ({Math.round(modulAnteil(p, x) * 100)} %)</li>; })}</ul><button class="haupt" onClick={() => setT(true)}>Einstufungstest machen</button></div></div>}
     <section><h2>Lektionen</h2>{offen ? <ol class="lektionen">{m.lektionen.map((l) => <Zeile l={l} />)}</ol> : <ol class="lektionen gesperrt">{m.lektionen.map((l) => <li><span class="lzeile"><span class="punkt" /><span><b>{l.titel}</b><small>{l.intro}</small></span></span></li>)}</ol>}</section>
-    {folge.length > 0 && <section><h2>Darauf baut auf</h2><p>{folge.map((x, i) => <>{i > 0 && ', '}<a href={`#modul-${x.id}`}>{x.titel}</a></>)}</p></section>}</>;
+    {folge.length > 0 && <section><h2>Darauf baut auf</h2><p>{folge.map((x, i) => <>{i > 0 && ', '}<a href={`#modul-${x.id}`}>{x.titel}</a></>)}</p></section>}</div>;
 }
 const GRUPPEN: [string, [string, string][]][] = [['Anatomie', [['aufbau', 'Aufbau'], ['lage', 'Lage im Körper'], ['blut', 'Blutversorgung'], ['nerv', 'Innervation']]], ['Physiologie', [['funktion', 'Funktion'], ['zusammenhang', 'Zusammenspiel mit anderen Organen']]], ['Pathologie und Pathophysiologie', [['krank', 'Typische Erkrankungen']]], ['Klinik', [['klinik', 'Klinische Bedeutung'], ['rettung', 'Im Rettungsdienst']]]];
 export function Absaetze({ a, alles, stufe, begriffe, aufBegriff }: { a: Absatz[]; alles: boolean; stufe: number; begriffe?: Begriff[]; aufBegriff?: (b: Begriff) => void }) {

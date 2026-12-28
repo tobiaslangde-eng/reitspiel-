@@ -20,7 +20,7 @@ export function JournalSeite({ ix }: SeitenProps) {
     ['Eigene Karteikarten', p.eigene.length, 'eigene'], ['Skizzen auf der Tafel', p.tafel.striche.length ? 1 : 0, 'tafel'], ['Prüfungsprotokolle', p.pruefungen.length, 'protokolle'],
   ];
   return <>
-    <Kopf nr="Persönlicher Teil" titel="Lernjournal" text="Ein Arbeitsheft neben dem Fachbuch: Was du markierst, notierst, dir merkst oder selbst schreibst, sammelt sich hier." />
+    <Kopf nr="Lernjournal" titel="Lernjournal" text="Ein Arbeitsheft neben dem Fachbuch: Was du markierst, notierst, dir merkst oder selbst schreibst, sammelt sich hier." />
     <section class="journalkopf">
       <dl class="werte zeile4">
         {zeilen.map(([t, n, z]) => <div><dt>{t}</dt><dd><a href={`#journal-${z}`}>{n}</a></dd></div>)}

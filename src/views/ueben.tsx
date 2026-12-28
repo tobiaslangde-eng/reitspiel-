@@ -20,7 +20,7 @@ const ARTEN: [string, string, string, string, boolean][] = [
 ];
 export function Ueben({ ix }: SeitenProps) {
   const p = usePr(), [m, setM] = useState(''), n = Object.keys(p.karten).filter((id) => p.karten[id].f <= tag() && !id.startsWith('s:') && !id.startsWith('b:')).length;
-  return <><Kopf nr="Teil V · Übungen" titel="Üben" text={`Die Schwierigkeit richtet sich nach deiner Stufe (${STUFEN[p.stufe]}) und deinen bisherigen Antworten.`} />
+  return <><Kopf nr="Übungen" titel="Üben" text={`Die Schwierigkeit richtet sich nach deiner Stufe (${STUFEN[p.stufe]}) und deinen bisherigen Antworten.`} />
     {n > 0 && <a class="faellig" href="#spiel-wiederholung"><Icon n="wdh" /><span><b>{n} {n === 1 ? 'Aufgabe ist' : 'Aufgaben sind'} heute fällig</b><small>Wiederholen, kurz bevor du sie vergisst, bringt am meisten.</small></span><Icon n="pfeil" /></a>}
     <label class="feld modulwahl">Thema<select value={m} onChange={(e) => setM(e.currentTarget.value)}><option value="">Alle offenen Module</option>{ix.module.filter((x) => istOffen(p, x, ix)).map((x) => <option value={x.id}>{x.titel}</option>)}</select></label>
     <ul class="spiele">{ARTEN.map(([z, t, u, i, mod]) => <li><a href={`#${z}${mod && m ? `-${m}` : ''}`}><Icon n={i} s={28} /><span><b>{t}</b><small>{u}</small></span></a></li>)}</ul></>;

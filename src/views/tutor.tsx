@@ -77,9 +77,9 @@ export function TutorSeite({ ix }: SeitenProps) {
     } finally { setLaeuft(false); abbruch.current = null; }
   };
 
-  if (sample === undefined) return <><Kopf nr="Teil V · Übungen" titel="Lernbegleiter" text="Zugang wird geprüft …" /><p role="status">Einen Moment.</p></>;
+  if (sample === undefined) return <><Kopf nr="Übungen" titel="Lernbegleiter" text="Zugang wird geprüft …" /><p role="status">Einen Moment.</p></>;
   if (sample === null) return <>
-    <Kopf nr="Teil V · Übungen" titel="Lernbegleiter" text="Freie Fragen an ein Sprachmodell, mündliches Abfragen und Lernpläne." />
+    <Kopf nr="Übungen" titel="Lernbegleiter" text="Freie Fragen an ein Sprachmodell, mündliches Abfragen und Lernpläne." />
     <div class="warnblock"><Icon n="info" s={18} /><span>
       <b>In dieser Umgebung nicht verfügbar.</b> Der Lernbegleiter nutzt ausschließlich einen Zugang, den die Umgebung bereitstellt, in der diese Anwendung läuft. Die Anwendung speichert selbst keinen Schlüssel und baut keine eigene Verbindung zu einem Anbieter auf.
     </span></div>
@@ -95,7 +95,7 @@ export function TutorSeite({ ix }: SeitenProps) {
   </>;
 
   return <>
-    <Kopf nr="Teil V · Übungen" titel="Lernbegleiter" text="Freie Fragen, Erklärungen auf dem eigenen Niveau, Abfragen und Lernpläne." />
+    <Kopf nr="Übungen" titel="Lernbegleiter" text="Freie Fragen, Erklärungen auf dem eigenen Niveau, Abfragen und Lernpläne." />
     <div class="wahl tutorwahl" role="group" aria-label="Was soll der Lernbegleiter tun?">
       {MODI.map((m) => <button aria-pressed={modus.id === m.id} onClick={() => { setModus(m); setVerlauf([]); }}>{m.titel}</button>)}
     </div>

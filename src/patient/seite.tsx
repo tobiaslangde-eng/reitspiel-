@@ -45,9 +45,12 @@ const SICHT: Record<string, string[]> = { 'm-ekg': ['m-ekg'], 'm-12kanal': ['m-e
 
 export function PatientSeite({ arg, ix }: SeitenProps) {
   const p = usePr(), f = FAELLE.find((x) => x.id === arg);
-  if (!f) return <><Kopf nr="Teil IV · Klinik" titel="Patientensimulator" zurueck={['klinik', 'Klinik']} text="Vierzehn Einsätze. Du untersuchst nach ABCDE, erhebst Anamnese, entscheidest über Maßnahmen, und die Werte verändern sich mit dem Verlauf und deinen Entscheidungen." />
+  if (!f) return <><Kopf nr="Klinik" titel="Patientensimulator" zurueck={['klinik', 'Klinik']} text="Vierzehn Einsätze. Du untersuchst nach ABCDE, erhebst Anamnese, entscheidest über Maßnahmen, und die Werte verändern sich mit dem Verlauf und deinen Entscheidungen." />
     <p class="hinweis"><Icon n="info" s={20} /><span>Jede Maßnahme ist mit der üblichen Mindestqualifikation gekennzeichnet. Invasive Maßnahmen setzen Ausbildung, Schulung und die Freigabe der ärztlichen Leitung voraus. Maßgeblich sind immer die Vorgaben deines Rettungsdienstbereichs.</span></p>
-    <ul class="faelle">{FAELLE.map((x) => { const e = p.faelle[x.id]; return <li><a href={`#patient-${x.id}`}><span class="fkopf"><b>{x.titel}</b>{e && <span class={`fbest ${e.best >= 70 ? 'gut' : ''}`}>{e.best} %</span>}</span><small>{x.melde}</small><small class="klein">{STUFEN[x.stufe]}{e && `, ${e.n}× geübt`}</small></a></li>; })}</ul></>;
+    <div class="tabelle fallregister"><table><caption class="nurleser">Einsätze</caption>
+      <thead><tr><th>Nr.</th><th>Einsatz</th><th>Meldebild</th><th>Ab Stufe</th><th>Bestes Ergebnis</th></tr></thead>
+      <tbody>{FAELLE.map((x, i) => { const e = p.faelle[x.id]; return <tr><td class="fnr">{String(i + 1).padStart(2, '0')}</td><td><a href={`#patient-${x.id}`}>{x.titel}</a></td><td class="fmelde">{x.melde}</td><td>{STUFEN[x.stufe]}</td><td>{e ? <span class={e.best >= 70 ? 'tgut' : 'tschlecht'}>{e.best} %{e.n > 1 ? `, ${e.n}×` : ''}</span> : <span class="klein">noch offen</span>}</td></tr>; })}</tbody>
+    </table></div></>;
   return <Einsatz f={f} ix={ix} key={f.id} />;
 }
 function Einsatz({ f, ix }: { f: Fall; ix: SeitenProps['ix'] }) {

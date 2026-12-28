@@ -213,7 +213,7 @@ const SIMS: SimDef[] = [
 export function SimSeite({ arg, ix }: SeitenProps) {
   const p = usePr(), s = SIMS.find((x) => x.id === arg);
   useEffect(() => { if (!s) return; if (!profil().sims.includes(s.id)) { aendere((p) => ({ ...p, sims: [...p.sims, s.id] })); gibXp(10, 'Simulation erkundet'); } }, [arg]);
-  if (!s) return <><Kopf nr="Teil III · Physiologie" titel="Simulationen" text="Stell Werte ein und sieh, wie der Körper reagiert. Die Modelle sind vereinfacht; ihre Annahmen stehen bei jeder Simulation." zurueck={['klinik', 'Klinik']} />
+  if (!s) return <><Kopf nr="Physiologie" titel="Simulationen" text="Stell Werte ein und sieh, wie der Körper reagiert. Die Modelle sind vereinfacht; ihre Annahmen stehen bei jeder Simulation." zurueck={['klinik', 'Klinik']} />
     <ul class="spiele">{SIMS.map((x) => <li><a href={`#sim-${x.id}`}><Icon n="sim" s={28} /><span><b>{x.titel}</b><small>{x.frage}</small></span></a></li>)}</ul></>;
   const modul = ix.module.find((m) => m.id === s.modul);
   return <article class="simseite"><Kopf titel={s.titel} text={s.frage} zurueck={['sim', 'Simulationen']} />

@@ -31,6 +31,7 @@
   },
   "devDependencies": {
     "@fontsource-variable/inter": "^6.0.1",
+    "@fontsource-variable/manrope": "^6.0.0",
     "@fontsource-variable/source-serif-4": "^6.0.1",
     "@preact/preset-vite": "^2.10.6",
     "@types/three": "^0.188.0",

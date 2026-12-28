@@ -109,10 +109,10 @@ export function MuendlichSeite({ ix }: SeitenProps) {
 
   const letzteNachfrage = r && r.nachgefragt.length ? r.frage.punkte[r.nachgefragt[r.nachgefragt.length - 1]] : null;
 
-  if (fehler && !alle) return <><Kopf nr="Teil V · Prüfungen" titel="Mündliche Prüfung" text="" zurueck={['pruefung', 'Prüfungszentrum']} /><p>{fehler}</p></>;
+  if (fehler && !alle) return <><Kopf nr="Prüfungen" titel="Mündliche Prüfung" text="" zurueck={['pruefung', 'Prüfungszentrum']} /><p>{fehler}</p></>;
 
   if (!lauf) return <>
-    <Kopf nr="Teil V · Prüfungen" titel="Mündliche Prüfung" text="Ein virtueller Prüfer stellt offene Fragen, hört zu und fragt nach, wenn etwas fehlt. Sprechen oder tippen – beides geht." zurueck={['pruefung', 'Prüfungszentrum']} />
+    <Kopf nr="Prüfungen" titel="Mündliche Prüfung" text="Ein virtueller Prüfer stellt offene Fragen, hört zu und fragt nach, wenn etwas fehlt. Sprechen oder tippen – beides geht." zurueck={['pruefung', 'Prüfungszentrum']} />
     <section class="karte mhinweis">
       <h2>Wie bewertet wird</h2>
       <p>Zu jeder Frage sind die erwarteten Punkte hinterlegt. Die Prüfung vergleicht Ihre Antwort mit diesen Stichwörtern und ihren Synonymen. <b>Sie versteht den Sinn Ihrer Sätze nicht</b>: Eine inhaltlich richtige Antwort mit anderen Worten kann als unvollständig gelten, und ein genanntes Stichwort zählt auch dann, wenn der Satz darum herum falsch ist. Nutzen Sie die Musterantwort zum Abgleich.</p>
