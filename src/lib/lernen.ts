@@ -112,8 +112,37 @@ export function lernplan(p: Profil, ix: Index, tage = 7, heute = tag()): Plantag
 }
 /** Wählt n Aufgaben: Fälliges und früher Falsches zuerst, dann passend zur geschätzten Fähigkeit */
 export function waehle(p: Profil, fragen: Frage[], n: number, zufall = Math.random, heute = tag()): Frage[] {
-  return fragen.map((f) => { const k = p.karten[f.id], r = p.elo[f.m]?.r ?? p.stufe, faelligJa = k && k.f <= heute; return { f, w: (faelligJa ? -4 - Math.min(2, k.l) : k ? 2.5 : 0) + Math.abs(f.st - r) + zufall() * 1.6 }; }).sort((a, b) => a.w - b.w).slice(0, n).map((x) => x.f);
+  const gewaehlt = fragen.map((f) => { const k = p.karten[f.id], r = p.elo[f.m]?.r ?? p.stufe, faelligJa = k && k.f <= heute; return { f, w: (faelligJa ? -4 - Math.min(2, k.l) : k ? 2.5 : 0) + Math.abs(f.st - r) + zufall() * 1.6 }; }).sort((a, b) => a.w - b.w).slice(0, n).map((x) => x.f);
+  return verzahne(gewaehlt);
 }
+/**
+ * Verzahnt eine Aufgabenfolge: Aufeinanderfolgende Aufgaben sollen möglichst aus
+ * verschiedenen Modulen und Lektionen stammen. Das Durchmischen der Themen
+ * (Interleaving) erschwert das Üben kurzfristig und verbessert das Behalten,
+ * weil bei jeder Aufgabe erst das passende Vorgehen abgerufen werden muss.
+ * Die Reihenfolge nach Dringlichkeit bleibt so weit wie möglich erhalten.
+ */
+export function verzahne(fragen: Frage[]): Frage[] {
+  // Nach Modul gruppieren, Reihenfolge innerhalb der Gruppe bleibt erhalten.
+  const gruppen = new Map<string, Frage[]>();
+  for (const f of fragen) gruppen.set(f.m, [...(gruppen.get(f.m) ?? []), f]);
+  const raus: Frage[] = [];
+  let zuletzt = '';
+  while (raus.length < fragen.length) {
+    // Aus der größten Gruppe nehmen, die nicht die zuletzt verwendete ist: So
+    // bleibt am Ende keine Reihe gleicher Themen übrig.
+    const offen = [...gruppen.entries()].filter(([, v]) => v.length);
+    const wahl = offen.filter(([m]) => m !== zuletzt).sort((a, b) => b[1].length - a[1].length)[0] ?? offen[0];
+    const [m, liste] = wahl;
+    const vor = raus[raus.length - 1];
+    let i = vor && vor.m === m ? liste.findIndex((f) => f.l !== vor.l) : 0;
+    if (i < 0) i = 0;
+    raus.push(liste.splice(i, 1)[0]);
+    zuletzt = m;
+  }
+  return raus;
+}
+
 export function mische<T>(a: readonly T[], zufall = Math.random): T[] { const r = [...a]; for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(zufall() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; }
 export const samen = (s: string) => { let h = 1779033703; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 3432918353); return () => { h = Math.imul(h ^ (h >>> 16), 2246822507); h = Math.imul(h ^ (h >>> 13), 3266489909); h ^= h >>> 16; return (h >>> 0) / 4294967296; }; };
 /** Fachbegriff-Frage mit Erklärung für jede Antwort aus dem Lexikon */

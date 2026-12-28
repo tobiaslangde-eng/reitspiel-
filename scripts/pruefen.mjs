@@ -431,4 +431,29 @@ test('Eigene Unterlagen: Text lesen und Karten vorschlagen', async () => {
   await assert.rejects(() => EI.textAusDocx(new TextEncoder().encode('kein zip').buffer));
 });
 
+test('Interleaving: Themen werden durchmischt', () => {
+  // Blockweise Folge: fünf Aufgaben je Modul hintereinander
+  const block = [];
+  for (const m of ['herz', 'atmung', 'niere']) for (let i = 0; i < 5; i++) block.push({ id: `${m}-${i}`, m, l: `${m}-l${i % 2}`, art: 'mc', st: 2, q: '', e: '' });
+  const nachbarnGleich = (f) => f.filter((x, i) => i > 0 && f[i - 1].m === x.m).length;
+  assert.equal(nachbarnGleich(block), 12, 'Testaufbau stimmt nicht');
+  const v = L.verzahne(block);
+  assert.equal(v.length, block.length, 'es gehen Aufgaben verloren');
+  assert.deepEqual(new Set(v.map((x) => x.id)), new Set(block.map((x) => x.id)), 'andere Aufgaben als vorher');
+  assert.ok(nachbarnGleich(v) <= 2, `zu viele gleiche Nachbarn: ${nachbarnGleich(v)}`);
+  // Nur ein Modul: die Reihenfolge bleibt vollständig, Lektionen werden getrennt
+  const eins = block.filter((x) => x.m === 'herz');
+  const v2 = L.verzahne(eins);
+  assert.equal(v2.length, eins.length);
+  assert.ok(v2.filter((x, i) => i > 0 && v2[i - 1].l === x.l).length <= 2);
+  // Leere Liste und Einzelaufgabe
+  assert.deepEqual(L.verzahne([]), []);
+  assert.equal(L.verzahne([block[0]]).length, 1);
+  // waehle liefert ebenfalls eine durchmischte Folge
+  const leer = L.neuesProfil('T', 3, 20);
+  const gewaehlt = L.waehle(leer, block, 9, () => 0.5);
+  assert.equal(gewaehlt.length, 9);
+  assert.ok(gewaehlt.filter((x, i) => i > 0 && gewaehlt[i - 1].m === x.m).length <= 2, 'waehle mischt die Themen nicht');
+});
+
 await run;

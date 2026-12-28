@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { SeitenProps } from '../main';
 import type { Frage, Index } from '../lib/typen';
-import { STUFEN, begriffFrage, eingabePasst, faellig, istOffen, mische, samen, serie, tag, waehle } from '../lib/lernen';
+import { STUFEN, begriffFrage, eingabePasst, faellig, istOffen, mische, samen, serie, tag, verzahne, waehle } from '../lib/lernen';
 import { ladeAlle, ladeFragen, ladeLexikon, ladeModul } from '../lib/daten';
 import { aendere, antworte, gibXp, melde, profil, usePr } from '../lib/store';
 import { Balken, Icon, Kopf, Laden, Text } from '../lib/ui';
@@ -36,7 +36,7 @@ export function Spiel({ arg, ix }: SeitenProps) {
   if (!titel[art]) return <div class="leer"><h1>Übung nicht gefunden</h1><a class="haupt" href="#ueben">Zur Übersicht</a></div>;
   return <Laden k={arg} p={async () => {
     const p = profil();
-    if (art === 'wiederholung') { const ids = new Set(faellig(p, '')); return (await ladeAlle()).flatMap((l) => l.fragen).filter((f) => ids.has(f.id)).sort((a, b) => (p.karten[a.id].f < p.karten[b.id].f ? -1 : 1)).slice(0, 20); }
+    if (art === 'wiederholung') { const ids = new Set(faellig(p, '')); return verzahne((await ladeAlle()).flatMap((l) => l.fragen).filter((f) => ids.has(f.id)).sort((a, b) => (p.karten[a.id].f < p.karten[b.id].f ? -1 : 1)).slice(0, 20)); }
     const { module, fragen } = await pool(ix, art === 'tag' ? '' : m);
     if (art === 'tag') { const z = samen(tag() + p.id); return mische(fragen.filter((f) => f.st <= p.stufe + 1), z).slice(0, 5); }
     if (art === 'mc') { const lex = await ladeLexikon(), st = Object.fromEntries(ix.module.flatMap((x) => x.lektionen).map((l) => [l.id, l.st])), extra = lex.filter((b) => module.includes(b.m)).map((b) => begriffFrage(b, lex, st[b.l])); return waehle(p, [...fragen.filter((f) => f.art === 'mc'), ...waehle(p, extra, 60)], 10); }
