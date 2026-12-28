@@ -13,7 +13,7 @@ export function KarriereSeite({ ix }: SeitenProps) {
   const { stufen, erreicht } = useMemo(() => karriere(p, ix), [p, ix]);
   const aktuell = stufen[Math.min(erreicht, stufen.length - 1)];
   return <>
-    <Kopf titel="Karriereweg" text="Sieben Stufen, die sich allein aus dem erreichen lassen, was tatsächlich gelernt und geprüft wurde." />
+    <Kopf nr="Persönlicher Teil" titel="Karriereweg" text="Sieben Stufen, die sich allein aus dem erreichen lassen, was tatsächlich gelernt und geprüft wurde." />
     <div class="karrierekopf">
       <div>
         <p class="klein">Erreichte Stufe</p>

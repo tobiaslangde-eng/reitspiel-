@@ -97,7 +97,7 @@ export function TerminologieSeite({ ix }: SeitenProps) {
   void ix;
   const gefiltert = teile.filter((t) => (art === 'alle' || t.art === art) && (!suche.trim() || [t.teil, t.bedeutung, t.beispiel].some((x) => x.toLowerCase().includes(suche.toLowerCase()))));
   return <>
-    <Kopf titel="Fachsprache und Terminologie" text="Medizinische Begriffe sind aus wenigen Bausteinen gebaut. Wer die Bausteine kennt, versteht auch unbekannte Wörter." zurueck={['lexikon', 'Lexikon']} />
+    <Kopf nr="Teil VI · Fachsprache" titel="Fachsprache und Terminologie" text="Medizinische Begriffe sind aus wenigen Bausteinen gebaut. Wer die Bausteine kennt, versteht auch unbekannte Wörter." zurueck={['lexikon', 'Lexikon']} />
     {!teile.length ? <p>Lädt …</p> : <>
       <Zerleger teile={teile} />
       <Uebung teile={teile} />

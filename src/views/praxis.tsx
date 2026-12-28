@@ -100,7 +100,7 @@ export function PraxisSeite({ ix }: SeitenProps) {
   if (lauf && daten) return <Parcours key={lauf.map((s) => s.id).join()} stationen={lauf} ix={ix} zu={() => setLauf(null)} />;
   const frueher = p.pruefungen.filter((x) => x.art === 'praxis');
   return <>
-    <Kopf titel="Praktische Prüfung" text="An jeder Station steht ein Befund: ein EKG-Streifen, eine Laborkonstellation, ein Präparat unter dem Mikroskop oder ein Einsatzfall. Du entscheidest unter Zeitdruck, die Auflösung kommt erst am Ende." zurueck={['pruefung', 'Prüfungsvorbereitung']} />
+    <Kopf nr="Teil V · Prüfungen" titel="Praktische Prüfung" text="An jeder Station steht ein Befund: ein EKG-Streifen, eine Laborkonstellation, ein Präparat unter dem Mikroskop oder ein Einsatzfall. Du entscheidest unter Zeitdruck, die Auflösung kommt erst am Ende." zurueck={['pruefung', 'Prüfungsvorbereitung']} />
     <p class="hinweis"><Icon n="info" s={20} /><span>Die Befunde sind berechnet, nicht gemessen: EKG-Kurven aus einem Vektormodell, Präparate prozedural gezeichnet, Laborwerte aus Lehrbuchkonstellationen. Sie üben das Vorgehen, ersetzen aber keine echten Befunde.</span></p>
     <div class="feld"><span>Umfang</span><div class="wahl" role="group" aria-label="Umfang">{[6, 8, 12, 16].map((v) => <button aria-pressed={n === v} onClick={() => setN(v)}>{v} Stationen</button>)}</div></div>
     <p>Zeitlimit: {Math.round((n * 75) / 60)} Minuten, also 75 Sekunden je Station.</p>

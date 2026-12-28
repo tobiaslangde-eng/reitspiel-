@@ -45,7 +45,7 @@ const SICHT: Record<string, string[]> = { 'm-ekg': ['m-ekg'], 'm-12kanal': ['m-e
 
 export function PatientSeite({ arg, ix }: SeitenProps) {
   const p = usePr(), f = FAELLE.find((x) => x.id === arg);
-  if (!f) return <><Kopf titel="Patientensimulator" zurueck={['klinik', 'Klinik']} text="Vierzehn Einsätze. Du untersuchst nach ABCDE, erhebst Anamnese, entscheidest über Maßnahmen, und die Werte verändern sich mit dem Verlauf und deinen Entscheidungen." />
+  if (!f) return <><Kopf nr="Teil IV · Klinik" titel="Patientensimulator" zurueck={['klinik', 'Klinik']} text="Vierzehn Einsätze. Du untersuchst nach ABCDE, erhebst Anamnese, entscheidest über Maßnahmen, und die Werte verändern sich mit dem Verlauf und deinen Entscheidungen." />
     <p class="hinweis"><Icon n="info" s={20} /><span>Jede Maßnahme ist mit der üblichen Mindestqualifikation gekennzeichnet. Invasive Maßnahmen setzen Ausbildung, Schulung und die Freigabe der ärztlichen Leitung voraus. Maßgeblich sind immer die Vorgaben deines Rettungsdienstbereichs.</span></p>
     <ul class="faelle">{FAELLE.map((x) => { const e = p.faelle[x.id]; return <li><a href={`#patient-${x.id}`}><span class="fkopf"><b>{x.titel}</b>{e && <span class={`fbest ${e.best >= 70 ? 'gut' : ''}`}>{e.best} %</span>}</span><small>{x.melde}</small><small class="klein">{STUFEN[x.stufe]}{e && `, ${e.n}× geübt`}</small></a></li>; })}</ul></>;
   return <Einsatz f={f} ix={ix} key={f.id} />;

@@ -11,7 +11,7 @@ export interface Meldung { d: string; ort: string; text: string }
 export interface Profil {
   id: string; name: string; stufe: number; ziel: number; erstellt: string; frei: boolean; pruefung: { datum: string; module: string[] } | null;
   gelesen: Record<string, string>; bestanden: Record<string, number>; karten: Record<string, Karte>; elo: Record<string, { r: number; n: number }>;
-  log: Record<string, TagesLog>; versuche: Versuch[]; favoriten: string[]; notizen: Record<string, string>; abzeichen: Record<string, string>;
+  log: Record<string, TagesLog>; versuche: Versuch[]; favoriten: string[]; notizen: Record<string, string>; marken: Record<string, string[]>; abzeichen: Record<string, string>;
   rekorde: Record<string, number>; pruefungen: Pruefung[]; faelle: Record<string, { best: number; n: number; d: string }>; frei_test: string[]; tagesaufgabe: Record<string, number>;
   meldungen: Meldung[]; sims: string[]; reisen: string[]; netz: { v: string; z: string; t: string }[]; eigene: { id: string; frage: string; antwort: string; quelle: string; d: string }[]; tafel: { striche: { f: string; b: number; d: string }[]; zettel: { x: number; y: number; t: string; f: string }[] }; gesehen: string[]; zuletzt: string; xp: number;
 }
@@ -22,7 +22,7 @@ export const plusTage = (t: string, n: number) => { const d = ausTag(t); d.setDa
 export const tageZwischen = (a: string, b: string) => Math.round((ausTag(b).getTime() - ausTag(a).getTime()) / 864e5);
 
 export const neuesProfil = (name: string, stufe: number, ziel: number): Profil => ({
-  id: Math.random().toString(36).slice(2, 10), name, stufe, ziel, erstellt: tag(), frei: stufe >= 3, pruefung: null, gelesen: {}, bestanden: {}, karten: {}, elo: {}, log: {}, versuche: [], favoriten: [], notizen: {},
+  id: Math.random().toString(36).slice(2, 10), name, stufe, ziel, erstellt: tag(), frei: stufe >= 3, pruefung: null, gelesen: {}, bestanden: {}, karten: {}, elo: {}, log: {}, versuche: [], favoriten: [], notizen: {}, marken: {},
   abzeichen: {}, rekorde: {}, pruefungen: [], faelle: {}, frei_test: [], tagesaufgabe: {}, meldungen: [], sims: [], reisen: [], netz: [], eigene: [], tafel: { striche: [], zettel: [] }, gesehen: [], zuletzt: '', xp: 0,
 });
 

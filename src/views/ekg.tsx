@@ -31,7 +31,7 @@ export function Streifen({ werte, abtast, sek, mmS, mmV, hoehe, name, kalibrieru
     {kalibrierung && <path d={`M1 ${basis}h2v${-mmV}h2v${mmV}h2`} fill="none" stroke="var(--ekglinie)" stroke-width=".35" />}
     <g transform={kalibrierung ? 'translate(7 0)' : undefined}><path d={pfad(werte, abtast, mmS, mmV, basis)} fill="none" stroke="var(--ekglinie)" stroke-width=".35" stroke-linejoin="round" /></g>
     <text x="1.6" y="4.8" font-size="5.2" fill="var(--ekglinie)" font-weight="600">{name}</text>
-    {mess && <g><rect x={Math.min(mess[0], mess[1])} y="0" width={Math.abs(mess[1] - mess[0])} height={hoehe} fill="var(--blau)" opacity=".16" /><path d={`M${mess[0]} 0v${hoehe}M${mess[1]} 0v${hoehe}`} stroke="var(--blau)" stroke-width=".3" /></g>}
+    {mess && <g><rect x={Math.min(mess[0], mess[1])} y="0" width={Math.abs(mess[1] - mess[0])} height={hoehe} fill="var(--akzent)" opacity=".16" /><path d={`M${mess[0]} 0v${hoehe}M${mess[1]} 0v${hoehe}`} stroke="var(--akzent)" stroke-width=".3" /></g>}
   </svg>;
 }
 
@@ -60,7 +60,7 @@ export function EkgSeite({ arg, ix }: SeitenProps) {
   const achse = herzachse(flaeche('I'), flaeche('aVF'));
   const messzeit = mess ? (Math.abs(mess[1] - mess[0]) / mmS) * 1000 : 0;
   return <div class="ekgseite">
-    <Kopf titel="EKG-Trainer" zurueck={['klinik', 'Klinik']} text="Zwölf Ableitungen, erzeugt aus einem Vektormodell des Herzens. Alle Kurven sind berechnet, keine Patientenaufzeichnungen." />
+    <Kopf nr="Klinik · Elektrokardiografie" titel="EKG-Trainer" zurueck={['klinik', 'Klinik']} text="Zwölf Ableitungen, erzeugt aus einem Vektormodell des Herzens. Alle Kurven sind berechnet, keine Patientenaufzeichnungen." />
     <Wahl name="Modus" klasse="breit" wert={modus} optionen={[['ueben', 'Ansehen'], ['befunden', 'Systematisch befunden'], ['quiz', 'Erkennen üben']]} setze={(m) => { setModus(m); setOffen([]); }} />
     {modus === 'quiz' ? <Quiz /> : <div class="ekglayout">
       <div class="ekgpapierbox">

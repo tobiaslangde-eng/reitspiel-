@@ -54,7 +54,7 @@ export function UnterlagenSeite({ ix }: SeitenProps) {
   const weg = (id: string) => aendere((pr) => ({ ...pr, eigene: (pr.eigene ?? []).filter((k) => k.id !== id) }));
 
   return <>
-    <Kopf titel="Eigene Unterlagen" text="Skript, Mitschrift oder Foliensatz einlesen und daraus Karteikarten machen. Die Dateien bleiben auf diesem Gerät." />
+    <Kopf nr="Persönlicher Teil" titel="Eigene Unterlagen" text="Skript, Mitschrift oder Foliensatz einlesen und daraus Karteikarten machen. Die Dateien bleiben auf diesem Gerät." />
     <section class="einleseblock">
       <input ref={feld} type="file" accept=".txt,.md,.csv,.docx,.pptx,.pdf" onChange={(e) => { const f = (e.target as HTMLInputElement).files?.[0]; if (f) lies(f); }} />
       <p class="klein">Unterstützt: Textdateien (.txt, .md, .csv), Word (.docx), PowerPoint (.pptx) und PDF mit eingebettetem Text. Eingescannte Seiten und Bilder enthalten keinen auslesbaren Text; eine Texterkennung ist nicht enthalten.</p>

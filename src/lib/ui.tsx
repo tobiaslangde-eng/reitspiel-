@@ -11,17 +11,39 @@ const I: Record<string, string> = {
   puls: 'M3 12h5l2-5 4 10 2-5h5', gehirn: 'M12 5a3 3 0 0 0-5 1 3 3 0 0 0-2 5 3 3 0 0 0 1 5 3 3 0 0 0 6 2zM12 5a3 3 0 0 1 5 1 3 3 0 0 1 2 5 3 3 0 0 1-1 5 3 3 0 0 1-6 2z', wdh: 'M4 12a8 8 0 0 1 14-5l2 2M20 4v5h-5M20 12a8 8 0 0 1-14 5l-2-2M4 20v-5h5', sim: 'M4 7h9M17 7h3M4 17h3M11 17h9M15 4.500a2.500 2.500 0 1 1 0 5 2.500 2.500 0 0 1 0-5zM9 14.500a2.500 2.500 0 1 1 0 5 2.500 2.500 0 0 1 0-5z', patient: 'M9 3v5a4 4 0 0 1-8 0V3M5 12v3a5 5 0 0 0 10 0v-2M15 13a2.500 2.500 0 1 1 5 0 2.500 2.500 0 0 1-5 0z', pruefung: 'M6 3h9l4 4v14H6zM9 12l2 2 4-4M9 18h6', schloss: 'M6 11h12v10H6zM8.500 11V8a3.500 3.500 0 0 1 7 0v3', uhr: 'M12 3a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM12 7v5l4 2', auge: 'M2 12c3-5 6-7 10-7s7 2 10 7c-3 5-6 7-10 7s-7-2-10-7zM12 9a3 3 0 1 1 0 6 3 3 0 0 1 0-6z', augezu: 'M3 3l18 18M6 7c-2 1-3 3-4 5 3 5 6 7 10 7 2 0 4-.5 5-1.500M10 5c5-1 9 2 12 7l-2 3', ebenen: 'M12 3l9 5-9 5-9-5zM3 12.500l9 5 9-5M3 17l9 5 9-5', ziel: 'M12 4a8 8 0 1 1 0 16 8 8 0 0 1 0-16zM12 1v5M12 18v5M1 12h5M18 12h5', karten: 'M8 8h12v12H8zM4 16V4h12', statistik: 'M4 20V10M10 20V4M16 20v-7M21 20H3', flagge: 'M5 21V4h12l-2 4 2 4H5', play: 'M7 4l13 8-13 8z', pause: 'M8 5v14M16 5v14', schnitt: 'M4 4h16v16H4zM12 2v20', info: 'M12 3a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM12 11v6M12 7.500v.1', notiz: 'M4 20l1-5L16 4l4 4L9 19zM13 7l4 4', medikament: 'M6 12l6-6a4.200 4.200 0 0 1 6 6l-6 6a4.200 4.200 0 0 1-6-6zM9 9l6 6', kreis: 'M12 4a8 8 0 1 1 0 16 8 8 0 0 1 0-16z',
   lupe: 'M10.5 3a7.5 7.5 0 1 1 0 15 7.5 7.5 0 0 1 0-15zM16 16l5 5M10.5 7v7M7 10.5h7', herz: 'M12 20S4 15 4 9.5A3.5 3.5 0 0 1 12 7a3.5 3.5 0 0 1 8 2.5C20 15 12 20 12 20z', drehen: 'M12 4a8 8 0 1 1-7.5 10.5M4 9l1 5 5-1',
 };
-export const Icon = ({ n, s = 22, voll }: { n: string; s?: number; voll?: boolean }) => <svg width={s} height={s} viewBox="0 0 24 24" fill={voll ? 'currentColor' : 'none'} stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={I[n] ?? I.info} /></svg>;
+export const Icon = ({ n, s = 22, voll }: { n: string; s?: number; voll?: boolean }) => <svg width={s} height={s} viewBox="0 0 24 24" fill={voll ? 'currentColor' : 'none'} stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={I[n] ?? I.info} /></svg>;
 
 /** Quellenangabe mit Stand, überall gleich aufgebaut */
 export const Quellen = ({ k, ix, stand = true }: { k: string; ix: { quellen: Record<string, { t: string; u?: string }>; stand: string }; stand?: boolean }) =>
   <p class="quellzeile klein">Quellen: {k.split(',').map((x) => x.trim()).filter((x) => ix.quellen[x]).map((x, i) => <>{i ? '; ' : ''}{ix.quellen[x].u ? <a href={ix.quellen[x].u} target="_blank" rel="noopener">{ix.quellen[x].t}</a> : ix.quellen[x].t}</>)}{stand && <>. Stand: {datum(ix.stand)}.</>}</p>;
 
 /** Inline-Auszeichnung: **fett** und _lateinisch_ */
-export function Text({ t }: { t: string }) {
+export interface Erklaerbar { id: string; fach: string; de: string; lat: string; def: string }
+/**
+ * Fließtext mit **fett** und _lateinisch_. Sind Fachbegriffe übergeben, wird jeder
+ * davon im Text einmal anklickbar ausgezeichnet, wie die Ersterwähnung in einem Lehrbuch.
+ */
+export function Text({ t, begriffe, aufBegriff }: { t: string; begriffe?: Erklaerbar[]; aufBegriff?: (b: Erklaerbar) => void }) {
   const r: ComponentChildren[] = []; const re = /\*\*(.+?)\*\*|(?<![\wäöüÄÖÜ])_([^_]+?)_(?![\wäöüÄÖÜ])/g; let i = 0, m;
-  while ((m = re.exec(t))) { r.push(t.slice(i, m.index)); r.push(m[1] ? <strong>{m[1]}</strong> : <i lang="la">{m[2]}</i>); i = m.index + m[0].length; }
-  r.push(t.slice(i)); return <>{r}</>;
+  const roh = (s: string): ComponentChildren => (begriffe && aufBegriff ? zeigeBegriffe(s, begriffe, aufBegriff) : s);
+  while ((m = re.exec(t))) { r.push(roh(t.slice(i, m.index))); r.push(m[1] ? <strong>{roh(m[1])}</strong> : <i lang="la">{m[2]}</i>); i = m.index + m[0].length; }
+  r.push(roh(t.slice(i))); return <>{r}</>;
+}
+const flucht = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+function zeigeBegriffe(s: string, begriffe: Erklaerbar[], auf: (b: Erklaerbar) => void): ComponentChildren {
+  const lang = [...begriffe].sort((a, b) => b.fach.length - a.fach.length).filter((b) => b.fach.length > 3);
+  if (!lang.length || !s) return s;
+  const re = new RegExp(`(?<![\\wäöüß])(${lang.map((b) => flucht(b.fach)).join('|')})(?![\\wäöüß])`, 'gi');
+  const teile: ComponentChildren[] = []; let i = 0, m: RegExpExecArray | null; const schon = new Set<string>();
+  while ((m = re.exec(s))) {
+    const b = lang.find((x) => x.fach.toLowerCase() === m![1].toLowerCase());
+    if (!b || schon.has(b.id)) continue;
+    schon.add(b.id); teile.push(s.slice(i, m.index));
+    teile.push(<button type="button" class="fachbegriff" onClick={() => auf(b)} title={`${b.fach}: Erklärung anzeigen`}>{m[1]}</button>);
+    i = m.index + m[0].length;
+  }
+  if (!teile.length) return s;
+  teile.push(s.slice(i)); return <>{teile}</>;
 }
 const ALT: Record<string, string> = { hero: 'Anatomischer Körper mit Muskeln', herz: 'Herz von vorn', lunge: 'Lunge und Luftwege', gehirn: 'Gehirn von der Seite', skelett: 'Skelett von vorn' };
 export function Bild({ n, alt, faul = true }: { n: string; alt?: string; faul?: boolean }) {
@@ -59,6 +81,7 @@ export function Laden<T>({ p, children, k }: { p: () => Promise<T>; children: (d
   if (z.f) return <div class="leer"><h2>Laden fehlgeschlagen</h2><p>{z.f}. Prüfe die Verbindung.</p><button class="haupt" onClick={() => { setZ({ k: '' }); setN(n + 1); }}>Erneut versuchen</button></div>;
   return children(z.d as T);
 }
-export const Kopf = ({ titel, text, zurueck, children }: { titel: string; text?: string; zurueck?: [string, string]; children?: ComponentChildren }) => <header class="kopf">{zurueck && <a class="zurueck" href={`#${zurueck[0]}`}><Icon n="zurueck" s={18} /> {zurueck[1]}</a>}<div class="kopfzeile"><h1>{titel}</h1>{children}</div>{text && <p class="vorspann">{text}</p>}</header>;
+/** Seitenkopf im Stil eines Fachbuchkapitels: Rubrik, Titel, lateinische Bezeichnung, Vorspann */
+export const Kopf = ({ titel, text, zurueck, nr, lat, children }: { titel: string; text?: string; zurueck?: [string, string]; nr?: string; lat?: string; children?: ComponentChildren }) => <header class="kopf">{zurueck && <a class="zurueck" href={`#${zurueck[0]}`}><Icon n="zurueck" s={18} /> {zurueck[1]}</a>}{nr && <span class="kapitelnr">{nr}</span>}<div class="kopfzeile"><h1>{titel}</h1>{children}</div>{lat && <p class="lat latzeile">{lat}</p>}{text && <p class="vorspann">{text}</p>}</header>;
 export const datum = (t: string) => { const [a, b, c] = t.split('-'); return `${+c}.${+b}.${a}`; };
 export const zahl = (n: number, k = 0) => n.toLocaleString('de-DE', { minimumFractionDigits: k, maximumFractionDigits: k });

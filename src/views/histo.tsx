@@ -19,7 +19,7 @@ export function HistoSeite({ arg, ix }: SeitenProps) {
   if (!liste) return <div class="laden" role="status">Präparate werden vorbereitet</div>;
   const g = liste.find((x) => x.k === k) ?? liste[0];
   return <div class="histoseite">
-    <Kopf titel="Histologie-Labor" zurueck={['klinik', 'Klinik']} text="Achtzehn Gewebe unter dem virtuellen Mikroskop: vergrößern, den Ausschnitt verschieben, Strukturen beschriften lassen und erkennen üben." />
+    <Kopf nr="Klinik · Mikroskopie" titel="Histologie-Labor" zurueck={['klinik', 'Klinik']} text="Achtzehn Gewebe unter dem virtuellen Mikroskop: vergrößern, den Ausschnitt verschieben, Strukturen beschriften lassen und erkennen üben." />
     <p class="hinweis"><Icon n="info" s={20} /><span>Die Schnittbilder sind im Browser gezeichnet und keine Fotografien echter Präparate. Sie geben Bauprinzip und Anordnung wieder, nicht das Aussehen unter einem bestimmten Mikroskop, und sie sind nicht maßstabsgetreu. Die Farben folgen der üblichen Hämatoxylin-Eosin-Färbung: Zellkerne blauviolett, Zytoplasma und Fasern rosa.</span></p>
     <Wahl name="Bereich" klasse="breit" wert={modus} optionen={[['mikroskop', 'Mikroskopieren'], ['quiz', 'Erkennen üben']]} setze={setModus} />
     {modus === 'mikroskop' ? <Mikroskopieren liste={liste} g={g} setK={setK} ix={ix} /> : <Quiz liste={liste} ix={ix} />}

@@ -144,7 +144,7 @@ export function StationSeite({ arg, ix }: SeitenProps) {
   const f = faelle.find((x) => x.id === arg);
   if (f) return <Dienst key={f.id} f={f} ix={ix} />;
   return <>
-    <Kopf titel="Virtuelles Krankenhaus" text="Fünfzehn Fachabteilungen, je ein Fall von der Übergabe bis zum Verlauf. Sie führen die Anamnese, untersuchen, fordern Diagnostik an, stellen die Verdachtsdiagnose und entscheiden über das Vorgehen. Alter und Geschlecht wechseln, die Reihenfolge der Auswahl ebenfalls." zurueck={['klinik', 'Klinik']} />
+    <Kopf nr="Klinik · Stationsalltag" titel="Virtuelles Krankenhaus" text="Fünfzehn Fachabteilungen, je ein Fall von der Übergabe bis zum Verlauf. Sie führen die Anamnese, untersuchen, fordern Diagnostik an, stellen die Verdachtsdiagnose und entscheiden über das Vorgehen. Alter und Geschlecht wechseln, die Reihenfolge der Auswahl ebenfalls." zurueck={['klinik', 'Klinik']} />
     <ul class="abteilungen">{faelle.map((x) => {
       const st = p.faelle[`klinik:${x.id}`];
       return <li><a href={`#station-${x.id}`}>

@@ -78,7 +78,7 @@ export function AnimationSeite({ arg, ix }: SeitenProps) {
   if (s) return <Lauf key={s.id} s={s} ix={ix} />;
   const p = profil();
   return <>
-    <Kopf titel="Animierte Anatomie" text="Vierzehn Vorgänge als Bewegung: anhalten, verlangsamen, Bild für Bild oder Phase für Phase durchgehen. Jede Phase ist beschrieben." zurueck={['klinik', 'Klinik']} />
+    <Kopf nr="Teil III · Physiologie" titel="Animierte Anatomie" text="Vierzehn Vorgänge als Bewegung: anhalten, verlangsamen, Bild für Bild oder Phase für Phase durchgehen. Jede Phase ist beschrieben." zurueck={['klinik', 'Klinik']} />
     <ul class="animliste">{SZENEN.map((x) => <li><a href={`#animation-${x.id}`}>
       <span class="avorschau"><svg viewBox="0 0 700 400" aria-hidden="true" class="schema">{x.bild(0.35)}</svg></span>
       <b>{x.titel}</b><small>{x.frage}</small>

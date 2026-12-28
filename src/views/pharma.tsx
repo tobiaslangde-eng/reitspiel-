@@ -17,7 +17,7 @@ export function PharmaSeite({ arg, ix }: SeitenProps) {
   if (!stoffe) return <div class="laden" role="status">Wirkstoffe werden geladen</div>;
   const s = stoffe.find((x) => x.k === k) ?? stoffe[0];
   return <div class="pharmaseite">
-    <Kopf titel="Pharmakologie-Labor" zurueck={['klinik', 'Klinik']} text="Wie ein Wirkstoff wirkt (Pharmakodynamik) und was der Körper mit ihm macht (Pharmakokinetik). Lerninhalt zum Verständnis, keine Therapieempfehlung und keine Dosierungsanweisung für die Anwendung am Menschen." />
+    <Kopf nr="Klinik · Pharmakologie" titel="Pharmakologie-Labor" zurueck={['klinik', 'Klinik']} text="Wie ein Wirkstoff wirkt (Pharmakodynamik) und was der Körper mit ihm macht (Pharmakokinetik). Lerninhalt zum Verständnis, keine Therapieempfehlung und keine Dosierungsanweisung für die Anwendung am Menschen." />
     <Wahl name="Bereich" klasse="breit" wert={modus} optionen={[['stoffe', 'Wirkstoffe'], ['pk', 'Spiegel im Blut'], ['pd', 'Dosis und Wirkung']]} setze={setModus} />
     <div class="pharmalayout">
       <nav class="pharmaliste" aria-label="Wirkstoffe"><ul>{stoffe.map((x) => <li><button aria-pressed={x.k === s.k} onClick={() => setK(x.k)}><b>{x.name}</b><small>{x.gruppe}</small></button></li>)}</ul></nav>

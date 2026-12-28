@@ -64,7 +64,7 @@ export function TafelSeite({ ix }: SeitenProps) {
   const leeren = () => { speichere({ striche: [], zettel: [] }); melde('Tafel geleert', 'info'); };
 
   return <>
-    <Kopf titel="Tafel" text="Platz zum Mitdenken: zeichnen, beschriften, Zusammenhänge festhalten. Alles bleibt in diesem Profil gespeichert." zurueck={['netz', 'Wissensnetz']} />
+    <Kopf nr="Persönlicher Teil" titel="Tafel" text="Platz zum Mitdenken: zeichnen, beschriften, Zusammenhänge festhalten. Alles bleibt in diesem Profil gespeichert." zurueck={['netz', 'Wissensnetz']} />
     <div class="tafelleiste">
       <div class="wahl" role="group" aria-label="Werkzeug">
         {([['stift', 'Stift'], ['radierer', 'Radierer'], ['zettel', 'Notizzettel']] as const).map(([k, n]) => <button aria-pressed={werkzeug === k} onClick={() => setWerkzeug(k)}>{n}</button>)}

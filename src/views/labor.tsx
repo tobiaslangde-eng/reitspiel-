@@ -47,7 +47,7 @@ export function LaborSeite({ arg, ix }: SeitenProps) {
   if (!d) return <div class="laden" role="status">Laborwerte werden geladen</div>;
   const refText = (w: Wert) => (person === 'kind' ? w.kind || w.m : person === 'w' ? w.w : w.m);
   return <div class="laborseite">
-    <Kopf titel="Laborwerte" zurueck={['klinik', 'Klinik']} text="Referenzbereiche, was ein Wert bedeutet und wie er sich verändert. Dazu acht Fallbeispiele zum Befunden." />
+    <Kopf nr="Klinik · Labordiagnostik" titel="Laborwerte" zurueck={['klinik', 'Klinik']} text="Referenzbereiche, was ein Wert bedeutet und wie er sich verändert. Dazu acht Fallbeispiele zum Befunden." />
     <Wahl name="Bereich" klasse="breit" wert={modus} optionen={[['werte', 'Werte nachschlagen'], ['faelle', 'Befunde üben']]} setze={setModus} />
     {modus === 'werte' ? <>
       <div class="lwkopf">

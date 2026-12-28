@@ -103,7 +103,7 @@ export function RadioSeite({ ix }: SeitenProps) {
   const gross = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
   const name = (s: Struktur) => (spr === 'lat' ? s.lat || s.de : spr === 'en' ? gross(s.k) : s.de);
   return <div class="radioseite">
-    <Kopf titel="Schnittbild-Labor" zurueck={['klinik', 'Klinik']} text="Schnitte durch den Körper in allen drei Ebenen: Schicht für Schicht durchblättern, Gewebe ein- und ausblenden, Strukturen antippen und benennen lassen." />
+    <Kopf nr="Klinik · Schnittbildanatomie" titel="Schnittbild-Labor" zurueck={['klinik', 'Klinik']} text="Schnitte durch den Körper in allen drei Ebenen: Schicht für Schicht durchblättern, Gewebe ein- und ausblenden, Strukturen antippen und benennen lassen." />
     <p class="hinweis"><Icon n="info" s={20} /><span><b>Aus dem anatomischen Modell berechnet, kein Patientenbild.</b> Die Graustufen sind feste Annahmen je Gewebegruppe, keine gemessenen Schwächungswerte, und es gibt weder echte Hounsfield-Einheiten noch Teilvolumeneffekte oder Artefakte. Zum Lesen echter Computertomogramme, Kernspin- oder Ultraschallbilder braucht es einen Bilddatensatz mit passender Lizenz und einen DICOM-Betrachter; beides ist hier nicht enthalten.</span></p>
     <Wahl name="Modus" klasse="breit" wert={modus} optionen={[['ansehen', 'Schichten ansehen'], ['suchen', 'Strukturen finden']]} setze={(v) => { setModus(v as 'ansehen' | 'suchen'); setAntwort(''); }} />
     <div class="radiolayout">

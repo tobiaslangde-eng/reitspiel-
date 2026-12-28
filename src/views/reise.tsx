@@ -96,7 +96,7 @@ export function ReiseSeite({ arg, ix }: SeitenProps) {
   if (r) return <Lauf key={r.id} r={r} ix={ix} />;
   const fertig = profil().reisen;
   return <>
-    <Kopf titel="Reisen durch den Körper" text="Begleite ein rotes Blutkörperchen, ein Sauerstoffmolekül, eine Mahlzeit, ein Nervensignal, eine Tablette oder eine Abwehrzelle. Jede Reise führt vom ganzen Körper bis zum Molekül und lässt sich anhalten." zurueck={['klinik', 'Klinik']} />
+    <Kopf nr="Teil III · Physiologie" titel="Reisen durch den Körper" text="Begleite ein rotes Blutkörperchen, ein Sauerstoffmolekül, eine Mahlzeit, ein Nervensignal, eine Tablette oder eine Abwehrzelle. Jede Reise führt vom ganzen Körper bis zum Molekül und lässt sich anhalten." zurueck={['klinik', 'Klinik']} />
     <ul class="spiele">{REISEN.map((x) => <li><a href={`#reise-${x.id}`}><Icon n={fertig.includes(x.id) ? 'haken' : 'play'} s={28} /><span><b>{x.titel}</b><small>{x.frage} · {x.stationen.length} Stationen</small></span></a></li>)}</ul>
   </>;
 }
