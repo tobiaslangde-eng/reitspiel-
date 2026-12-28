@@ -8,7 +8,7 @@ import { Verdeckung } from './nachbearbeitung';
 export const EBENEN: Ebene[] = ['haut', 'muskeln', 'gefaesse', 'nerven', 'lymphe', 'organe', 'skelett'];
 const Q = 0.05;
 const cache = new Map<Ebene, Promise<Daten>>();
-interface Daten { pos: Float32Array; nor: Int8Array; idx: Uint32Array; part: Uint16Array; bereich: Map<string, [number, number]> }
+export interface Daten { pos: Float32Array; nor: Int8Array; idx: Uint32Array; part: Uint16Array; bereich: Map<string, [number, number]> }
 let strukturen: Promise<Struktur[]> | null = null;
 export const basisPfad = import.meta.env.BASE_URL;
 export const ladeStrukturen = () => (strukturen ??= fetch(`${basisPfad}daten/anatomie.json`).then((r) => { if (!r.ok) throw new Error('Anatomiedaten nicht erreichbar'); return r.json(); }).catch((e) => { strukturen = null; throw e; }));
@@ -20,7 +20,7 @@ async function entpacke(r: Response): Promise<Uint8Array> {
   return new Uint8Array(await new Response(new Blob([roh]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
 }
 /** Dekodiert eine Gewebeebene (Varint-Deltas) und berechnet weiche Normalen */
-function ladeEbene(e: Ebene, alle: Struktur[]): Promise<Daten> {
+export function ladeEbene(e: Ebene, alle: Struktur[]): Promise<Daten> {
   let p = cache.get(e);
   if (!p) {
     p = fetch(`${basisPfad}modell/${e}.json`).then(async (r) => {
