@@ -10,6 +10,7 @@ const MU = await import('../src/pruefung/muendlich.ts');
 const TM = await import('../src/pruefung/termini.ts');
 const NZ = await import('../src/lib/netz.ts');
 const KA = await import('../src/lib/karriere.ts');
+const EI = await import('../src/lib/einlesen.ts');
 const E = await import('../src/ekg/modell.ts');
 const { etco2 } = await import('../src/patient/typen.ts');
 const { spiegel, wirkung } = await import('../src/pharma/modell.ts');
@@ -404,6 +405,30 @@ test('Karriereweg: Stufen messen den echten Stand', () => {
   assert.ok(k1.stufen[1].anteil > 0 && k1.stufen[1].anteil < 1);
   // Kein Teilwert übersteigt sein Ziel
   for (const s of k1.stufen) for (const t of s.teile) assert.ok(t.ist <= t.soll);
+});
+
+test('Eigene Unterlagen: Text lesen und Karten vorschlagen', async () => {
+  const lies = (p) => { const f = fs.readFileSync(p); return f.buffer.slice(f.byteOffset, f.byteOffset + f.byteLength); };
+  const docx = 'scripts/probe/probe.docx', pptx = 'scripts/probe/probe.pptx';
+  const t = await EI.textAusDocx(lies(docx));
+  assert.match(t, /Mitralklappe/);
+  assert.match(t, /Systole/);
+  // Zusammengesetzte Textläufe in einem Absatz bleiben eine Zeile
+  assert.match(t, /Mitralklappe: liegt zwischen linkem Vorhof und linker Kammer/);
+  const q = await EI.textAusPptx(lies(pptx));
+  assert.match(q, /Folie 1/);
+  assert.match(q, /Folie 2/);
+  // Kartenvorschläge
+  const v = EI.vorschlaege(t, 'probe.docx');
+  assert.ok(v.some((x) => x.frage === 'Mitralklappe'), 'Doppelpunkt-Zeile nicht erkannt');
+  assert.ok(v.some((x) => x.frage === 'Systole'), 'Definitionssatz nicht erkannt');
+  assert.ok(!v.some((x) => /^Abbildung/.test(x.frage)), 'Bildunterschrift wurde als Karte vorgeschlagen');
+  for (const x of v) { assert.ok(x.antwort.length >= 12, 'zu kurze Antwort'); assert.equal(x.quelle, 'probe.docx'); }
+  // Keine doppelten Fragen, auch bei doppeltem Text
+  const doppelt = EI.vorschlaege(t + '\n' + t, 'x');
+  assert.equal(new Set(doppelt.map((x) => x.frage)).size, doppelt.length);
+  // Eine Datei ohne Archivaufbau wird sauber abgewiesen
+  await assert.rejects(() => EI.textAusDocx(new TextEncoder().encode('kein zip').buffer));
 });
 
 await run;

@@ -455,3 +455,23 @@ small,.klein,.stufen span,.spiele small,.faelle small{font-size:.9rem}
 .azahl{font-variant-numeric:tabular-nums}
 .hinweisblock{display:grid;grid-template-columns:22px 1fr;gap:12px;padding:13px 16px;border-radius:10px;background:var(--blauh);margin:1.4rem 0}
 @media(max-width:700px){.karrierekopf{grid-template-columns:1fr;gap:16px}}
+
+/* Eigene Unterlagen */
+.einleseblock{margin:1.2rem 0;padding:16px 18px;border:1px dashed var(--linie);border-radius:14px}
+.einleseblock input[type=file]{margin-bottom:10px}
+.stand{color:var(--ink2)}
+.warnblock{display:grid;grid-template-columns:22px 1fr;gap:12px;padding:13px 16px;border-radius:10px;background:var(--gelbh);margin:.8rem 0}
+.warnblock svg{color:var(--gelb)}
+.vorschlagliste,.kartenliste{display:grid;gap:8px;margin:.8rem 0}
+.vorschlagliste li,.kartenliste li{display:flex;gap:14px;align-items:start;justify-content:space-between;padding:11px 14px;border:1px solid var(--linie);border-radius:11px}
+.vorschlagliste li div,.kartenliste li div{display:grid;gap:3px}
+.vorschlagliste small,.kartenliste small{color:var(--ink2);font-size:.82rem}
+.volltext{margin:1rem 0}
+.volltext pre{white-space:pre-wrap;max-height:320px;overflow:auto;background:var(--flaeche);padding:14px;border-radius:12px;font-size:.9rem}
+.handkarte{display:grid;gap:10px;margin-top:1.2rem;padding:14px 16px;border:1px solid var(--linie);border-radius:14px;max-width:560px}
+.handkarte label{display:grid;gap:5px;font-size:.92rem}
+.handkarte input{padding:9px 12px;border:1px solid var(--linie);border-radius:10px;background:var(--grund)}
+.handkarte button{justify-self:start}
+.uebungskarte{position:sticky;bottom:12px;margin:1.4rem 0;padding:18px 20px;border:1px solid var(--linie);border-radius:16px;background:var(--grund);box-shadow:0 6px 24px rgba(0,0,0,.1);display:grid;gap:10px;justify-items:start}
+.uebungskarte .kfrage{font:600 1.3rem/1.35 var(--titel);margin:0}
+.uebungskarte .kantwort{margin:0}
