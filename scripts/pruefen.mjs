@@ -312,4 +312,22 @@ test('mündliche Prüfung: Stichwortabgleich', () => {
   assert.equal(new Set(auswahl.map((x) => x.modul)).size, 4);
 });
 
+test('virtuelles Krankenhaus: Falldaten', () => {
+  const faelle = JSON.parse(fs.readFileSync('public/daten/klinik.json', 'utf8'));
+  assert.equal(faelle.length, 15, 'je Fachabteilung ein Fall');
+  assert.equal(new Set(faelle.map((f) => f.abt)).size, faelle.length);
+  for (const f of faelle) {
+    assert.equal(f.dd.filter((x) => x.richtig).length, 1, `${f.id}: genau eine richtige Diagnose`);
+    assert.ok(f.mass.filter((m) => m.richtig).length >= 3 && f.mass.filter((m) => !m.richtig).length >= 2, `${f.id}: Maßnahmen unausgewogen`);
+    assert.ok(f.diag.some((d) => d.noetig) && f.diag.some((d) => !d.noetig), `${f.id}: Diagnostik ohne Gewichtung`);
+    assert.ok(f.person.bis > f.person.von, `${f.id}: Altersspanne`);
+    assert.ok(/^[\d/]+$/.test(f.vital.rr), `${f.id}: Blutdruck ${f.vital.rr}`);
+    assert.ok(Number(f.vital.gcs) >= 3 && Number(f.vital.gcs) <= 15, `${f.id}: GCS`);
+    assert.ok(Number(f.vital.spo2) > 50 && Number(f.vital.spo2) <= 100, `${f.id}: Sättigung`);
+    assert.ok(f.lern.length >= 2 && f.verlauf.length > 80, `${f.id}: Verlauf oder Lernpunkte zu knapp`);
+    // Der Platzhalter der Person muss ersetzbar sein
+    assert.ok(!/\{(Anrede|alter)\}/.test(f.person.text.replace(/\{alter\}/g, '40').replace(/\{Anrede\}/g, 'Patient')), `${f.id}: unbekannter Platzhalter`);
+  }
+});
+
 await run;

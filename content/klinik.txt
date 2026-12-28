@@ -1,0 +1,588 @@
+# Fälle des virtuellen Krankenhauses. Ein Fall je Fachabteilung.
+# Aufbau:
+#   @ id | abteilung | Name der Abteilung | stufe | quellen
+#   T: Titel des Falls
+#   P: Altersspanne | Geschlecht (m, w oder beide) | Kurzvorstellung
+#   V: Vorstellungsgrund, wie ihn die aufnehmende Pflegekraft meldet
+#   W: Vitalwerte, Kürzel=Wert, durch Semikolon getrennt
+#   A: Anamnesefrage | Antwort des Patienten
+#   U: Untersuchung | Befund
+#   D: Diagnostik | Befund | 1 = zielführend, 0 = hier verzichtbar
+#   X: Verdachtsdiagnose | 1 = richtig, 0 = falsch | Begründung
+#   M: Maßnahme | 1 = angezeigt, 0 = nicht angezeigt | Folge
+#   E: Verlauf
+#   L: Lernpunkt
+# Die Fälle sind erfunden und zum Üben gedacht. Sie bilden Leitlinien sinngemäß ab,
+# ersetzen aber keine Behandlungsanweisung.
+
+@ kardio-nstemi | kardiologie | Kardiologie | 3 | esc_acs, herold
+T: Druck auf der Brust seit dem Morgen
+P: 58-74 | beide | {Anrede} {alter} Jahre, bekannter Bluthochdruck, raucht seit Jahrzehnten
+V: Seit heute früh ein dumpfer Druck hinter dem Brustbein, nicht atemabhängig, kommt und geht.
+W: rr=148/88; hf=96; af=18; spo2=96; temp=36.8; bz=142; gcs=15
+A: Seit wann bestehen die Beschwerden? | Seit etwa sechs Stunden, erst beim Treppensteigen, jetzt auch in Ruhe.
+A: Wohin strahlt der Schmerz aus? | In den linken Arm und in den Unterkiefer, manchmal zwischen die Schultern.
+A: Gibt es Begleitsymptome? | Mir war übel und ich habe geschwitzt, als es am schlimmsten war.
+A: Welche Vorerkrankungen sind bekannt? | Bluthochdruck, erhöhte Blutfette. Mein Vater hatte mit 60 einen Infarkt.
+A: Welche Medikamente nehmen Sie? | Ramipril und ein Statin, sonst nichts.
+A: Ändert sich der Schmerz mit der Atmung oder der Lage? | Nein, das macht keinen Unterschied.
+U: Herzauskultation | Reine Herztöne, keine Geräusche, rhythmisch.
+U: Lungenauskultation | Vesikuläratmen beidseits, keine Rasselgeräusche.
+U: Halsvenen und Beinödeme | Halsvenen nicht gestaut, keine Ödeme.
+U: Thoraxpalpation | Der Schmerz lässt sich durch Druck nicht auslösen.
+U: Pulsstatus | Alle Pulse seitengleich tastbar, kein Pulsdefizit.
+D: 12-Kanal-EKG | Sinusrhythmus 96 pro Minute, ST-Senkungen in V4 bis V6, keine ST-Hebung. | 1
+D: Troponin, hochsensitiv | 180 ng/l, in der Kontrolle nach drei Stunden 940 ng/l. | 1
+D: Blutbild, Elektrolyte, Kreatinin | Unauffällig bis auf einen Blutzucker von 142 mg/dl. | 1
+D: Röntgen-Thorax | Herz normal groß, keine Stauung, kein Infiltrat. | 0
+D: Echokardiografie | Hypokinesie der Lateralwand, Auswurffraktion etwa 48 Prozent. | 1
+D: D-Dimere | 310 µg/l, nicht erhöht. | 0
+D: CT-Angiografie des Thorax | Keine Lungenembolie, keine Dissektion. | 0
+X: Nicht-ST-Hebungsinfarkt (NSTEMI) | 1 | Typische Beschwerden, ST-Senkungen und ein deutlicher Troponinanstieg im Verlauf: Myokardinfarkt ohne ST-Hebung.
+X: ST-Hebungsinfarkt | 0 | Dafür fehlen die ST-Hebungen; die Unterscheidung bestimmt, wie eilig die Katheteruntersuchung ist.
+X: Lungenembolie | 0 | Die D-Dimere sind normal und die Sättigung gut; das macht eine Embolie sehr unwahrscheinlich.
+X: Aortendissektion | 0 | Kein Vernichtungsschmerz, keine Blutdruckdifferenz, seitengleiche Pulse.
+X: Refluxbeschwerden | 0 | Erklärt weder die ST-Senkungen noch den Troponinanstieg.
+M: Sauerstoff nur bei Sättigung unter 90 Prozent | 1 | Richtig zurückhaltend: Sauerstoff ohne Hypoxämie bringt keinen Vorteil.
+M: Acetylsalicylsäure geben | 1 | Die Thrombozytenaggregation wird gehemmt, Standard beim akuten Koronarsyndrom.
+M: Heparin nach ärztlicher Anordnung | 1 | Antikoagulation gehört zur Erstbehandlung des NSTEMI.
+M: Nitrat bei anhaltendem Druck und ausreichendem Blutdruck | 1 | Lindert die Beschwerden; bei Hypotonie oder PDE-5-Hemmern verboten.
+M: Sofortige Lysetherapie | 0 | Beim NSTEMI ist die Lyse nicht angezeigt, es folgt eine Katheteruntersuchung.
+M: Entlassung nach unauffälligem erstem Troponin | 0 | Ein einzelner Wert schließt nichts aus; erst der Verlauf zeigt den Anstieg.
+E: Der Patient kommt binnen 24 Stunden in den Katheter. Dort zeigt sich eine hochgradige Stenose des Ramus circumflexus, die mit einem Stent versorgt wird. Troponin fällt danach ab, die Beschwerden verschwinden. Entlassung mit dualer Plättchenhemmung, Statin, Betablocker und ACE-Hemmer sowie einer Anmeldung zur Rehabilitation.
+L: Ein normales erstes Troponin schließt einen Infarkt nicht aus; entscheidend ist die Dynamik in der Kontrolle.
+L: ST-Hebung oder nicht entscheidet über die Dringlichkeit der Katheteruntersuchung, nicht über die Schwere des Infarkts.
+L: Sauerstoff wird beim akuten Koronarsyndrom nur bei Hypoxämie gegeben.
+
+@ pneumo-copd | pneumologie | Pneumologie | 3 | gold, herold
+T: Zunehmende Luftnot bei bekannter COPD
+P: 62-80 | beide | {Anrede} {alter} Jahre, COPD seit Jahren, 40 Packungsjahre
+V: Seit drei Tagen mehr Luftnot als sonst, der Auswurf ist gelblich geworden.
+W: rr=138/82; hf=104; af=26; spo2=86; temp=37.9; bz=118; gcs=15
+A: Wie hat sich die Luftnot verändert? | Sonst schaffe ich zwei Etagen, jetzt komme ich kaum ins Bad.
+A: Wie ist der Auswurf? | Mehr als sonst, zäh und gelblich-grün.
+A: Haben Sie Fieber bemerkt? | Erhöhte Temperatur, kein hohes Fieber.
+A: Welche Inhalatoren nehmen Sie? | Ein langwirksames Spray morgens und ein Notfallspray, das ich zuletzt ständig gebraucht habe.
+A: Gab es Brustschmerz oder einen plötzlichen Beginn? | Nein, das kam langsam über Tage.
+A: Rauchen Sie noch? | Ja, etwa zehn Zigaretten am Tag, früher deutlich mehr.
+U: Lungenauskultation | Verlängertes Exspirium, Giemen und Brummen über allen Feldern.
+U: Atemmechanik | Lippenbremse, Einsatz der Atemhilfsmuskulatur, Fassthorax.
+U: Beinödeme und Halsvenen | Leichte Knöchelödeme, Halsvenen nicht deutlich gestaut.
+U: Bewusstsein | Wach und orientiert, etwas unruhig.
+U: Kreislauf | Warme Peripherie, Rekapillarisierungszeit unter zwei Sekunden.
+D: Blutgasanalyse | pH 7,33; pCO2 58 mmHg; pO2 52 mmHg; Bikarbonat 29 mmol/l. | 1
+D: Röntgen-Thorax | Überblähung, abgeflachte Zwerchfelle, kein Infiltrat, kein Pneumothorax. | 1
+D: Blutbild und CRP | Leukozyten 13/nl, CRP 48 mg/l. | 1
+D: EKG | Sinustachykardie, Steiltyp, keine Ischämiezeichen. | 1
+D: D-Dimere | 420 µg/l, nicht erhöht. | 0
+D: Sputumkultur | Wird abgenommen, Ergebnis dauert zwei Tage. | 0
+X: Akute Exazerbation der COPD | 1 | Mehr Luftnot, mehr und eitriger Auswurf und Giemen bei bekannter COPD mit respiratorischer Azidose.
+X: Lungenembolie | 0 | Der Beginn war schleichend, die D-Dimere sind normal, das Giemen spricht für eine Obstruktion.
+X: Kardiales Lungenödem | 0 | Es fehlen feuchte Rasselgeräusche und die Stauung im Röntgenbild.
+X: Pneumonie | 0 | Ohne Infiltrat im Röntgenbild und ohne hohes Fieber eher die Exazerbation, auch wenn beides zusammen vorkommen kann.
+X: Spontanpneumothorax | 0 | Kein plötzlicher Beginn, seitengleiches Atemgeräusch, unauffälliges Röntgenbild.
+M: Sauerstoff kontrolliert auf eine Sättigung von 88 bis 92 Prozent titrieren | 1 | Richtig: Zu viel Sauerstoff kann bei chronischer Hyperkapnie die Atmung dämpfen.
+M: Inhalation mit kurzwirksamem Beta-2-Mimetikum und Ipratropium | 1 | Erste Maßnahme gegen die Obstruktion.
+M: Systemische Glukokortikoide nach Anordnung | 1 | Verkürzen die Exazerbation und verbessern die Lungenfunktion.
+M: Nicht-invasive Beatmung erwägen | 1 | Bei respiratorischer Azidose mit pH unter 7,35 trotz Therapie der nächste Schritt.
+M: Sauerstoff mit 15 Litern über Reservoirmaske | 0 | Unkontrolliert hohe Gaben können die Hyperkapnie verstärken.
+M: Sofortige Intubation | 0 | Erst nach Versagen der nicht-invasiven Beatmung oder bei Erschöpfung.
+E: Unter Inhalation, Steroiden und kontrolliertem Sauerstoff bessert sich die Atemnot. Der pH steigt nach zwei Stunden nicht-invasiver Beatmung auf 7,37, das pCO2 fällt auf 49 mmHg. Antibiotika werden wegen des eitrigen Auswurfs gegeben. Nach vier Tagen Entlassung mit Schulung zur Inhalationstechnik und einem Angebot zur Rauchentwöhnung.
+L: Bei COPD wird Sauerstoff auf 88 bis 92 Prozent titriert, nicht maximal gegeben.
+L: Die Blutgasanalyse entscheidet, ob eine nicht-invasive Beatmung nötig ist, nicht die Sättigung allein.
+L: Antibiotika sind bei Exazerbation nur bei Hinweisen auf eine bakterielle Infektion sinnvoll, etwa eitrigem Auswurf.
+
+@ gastro-blutung | gastroenterologie | Gastroenterologie | 4 | herold, physio
+T: Schwarzer Stuhl und Schwindel
+P: 55-78 | beide | {Anrede} {alter} Jahre, nimmt wegen Rückenschmerzen seit Wochen Ibuprofen
+V: Seit zwei Tagen pechschwarzer Stuhl, heute beim Aufstehen fast umgekippt.
+W: rr=104/64; hf=112; af=20; spo2=97; temp=36.5; bz=98; gcs=15
+A: Wie sieht der Stuhl aus? | Tiefschwarz und klebrig, mit einem strengen Geruch.
+A: Haben Sie erbrochen? | Einmal, das sah bräunlich aus wie Kaffeesatz.
+A: Welche Schmerzmittel nehmen Sie? | Ibuprofen, teils dreimal täglich seit etwa sechs Wochen.
+A: Nehmen Sie Blutverdünner? | Nein, nur ASS 100 wegen der Gefäße.
+A: Trinken Sie Alkohol? | Gelegentlich ein Bier, nicht regelmäßig.
+A: Hatten Sie schon einmal ein Magengeschwür? | Vor Jahren einmal, das war mit Tabletten ausgeheilt.
+U: Kreislauf | Blass, kühle Hände, Rekapillarisierungszeit drei Sekunden.
+U: Abdomen | Weich, im Oberbauch druckschmerzhaft, Darmgeräusche lebhaft.
+U: Rektale Untersuchung | Schwarzer, teerartiger Stuhl am Handschuh.
+U: Schocklage und Blutdruck im Stehen | Im Stehen fällt der Blutdruck auf 88 systolisch, der Puls steigt.
+U: Haut und Schleimhäute | Blasse Bindehäute, trockene Zunge.
+D: Blutbild | Hämoglobin 8,1 g/dl, Hämatokrit 25 Prozent, Thrombozyten normal. | 1
+D: Gerinnung und Blutgruppe mit Kreuzprobe | INR 1,1, Blutgruppe bestimmt, Konserven bereitgestellt. | 1
+D: Harnstoff und Kreatinin | Harnstoff erhöht bei normalem Kreatinin, passend zur oberen Blutung. | 1
+D: Gastroskopie | Ulcus im Bulbus duodeni mit sichtbarem Gefäßstumpf, Forrest IIa. | 1
+D: Abdomensonografie | Keine freie Flüssigkeit, Leber unauffällig. | 0
+D: Koloskopie | Zunächst nicht angezeigt, die Blutungsquelle liegt oben. | 0
+X: Obere gastrointestinale Blutung bei Ulkus | 1 | Teerstuhl, Kaffeesatzerbrechen, NSAR-Einnahme und erhöhter Harnstoff bei normalem Kreatinin.
+X: Untere gastrointestinale Blutung | 0 | Dann wäre das Blut eher hellrot; Teerstuhl spricht für eine Quelle oberhalb des Treitz-Bandes.
+X: Ösophagusvarizenblutung | 0 | Möglich, aber ohne Hinweise auf eine Leberzirrhose weniger wahrscheinlich als das NSAR-Ulkus.
+X: Eisenmangelanämie ohne akute Blutung | 0 | Erklärt die Kreislaufreaktion und den Teerstuhl nicht.
+X: Gastroenteritis | 0 | Kein Durchfall, kein Erbrechen von Speiseresten, kein Fieber.
+M: Zwei großlumige Zugänge und Volumen | 1 | Erste Maßnahme bei Blutung mit Kreislaufreaktion.
+M: Protonenpumpenhemmer intravenös | 1 | Stabilisiert den Thrombus durch Anheben des pH im Magen.
+M: Erythrozytenkonzentrate nach Anordnung bereitstellen | 1 | Bei Hämoglobin um 8 g/dl und aktiver Blutung angezeigt, Transfusion zurückhaltend steuern.
+M: Zügige Gastroskopie veranlassen | 1 | Diagnostik und Therapie in einem: Clip, Unterspritzung oder thermische Blutstillung.
+M: Weiter Ibuprofen gegen die Schmerzen | 0 | NSAR sind die Ursache; sie müssen abgesetzt werden.
+M: Nahrungsaufbau sofort beginnen | 0 | Vor der Endoskopie bleibt der Patient nüchtern.
+E: In der Gastroskopie wird das Gefäß geclippt und unterspritzt. Unter Protonenpumpenhemmer und zwei Erythrozytenkonzentraten stabilisiert sich der Kreislauf. Ein Test auf Helicobacter pylori fällt positiv aus, die Eradikation wird eingeleitet, Ibuprofen wird abgesetzt. Nach drei Tagen Entlassung mit Kontrolltermin.
+L: Teerstuhl und erhöhter Harnstoff bei normalem Kreatinin sprechen für eine obere Blutung.
+L: Die Hämoglobinkonzentration fällt erst verzögert; ein normaler Wert schließt eine frische Blutung nicht aus.
+L: NSAR und ASS sind eine häufige, vermeidbare Ursache von Ulkusblutungen.
+
+@ neuro-stroke | neurologie | Neurologie | 3 | dgn_stroke, herold
+T: Plötzliche Halbseitenschwäche
+P: 60-82 | beide | {Anrede} {alter} Jahre, Vorhofflimmern bekannt, Antikoagulation eigenmächtig pausiert
+V: Vor 50 Minuten plötzlich hängender Mundwinkel und schwacher rechter Arm, die Sprache ist verwaschen.
+W: rr=182/96; hf=88; af=16; spo2=96; temp=36.9; bz=126; gcs=15
+A: Wann wurden die Beschwerden bemerkt? | Beim Frühstück um 8:10 Uhr, vorher war alles normal.
+A: Wie haben die Beschwerden begonnen? | Von einem Moment auf den anderen, nicht langsam zunehmend.
+A: Bestehen Kopfschmerzen oder Erbrechen? | Nein, keine Kopfschmerzen.
+A: Welche Medikamente nehmen Sie? | Ich sollte einen Blutverdünner nehmen, habe ihn aber vor zwei Wochen abgesetzt.
+A: Gab es ein Trauma? | Nein, kein Sturz, kein Anstoßen.
+A: Hatten Sie so etwas schon einmal? | Einmal kurz ein taubes Gefühl im Arm, das ging nach Minuten weg.
+U: Kraftprüfung | Armvorhalteversuch: rechter Arm sinkt binnen zehn Sekunden ab, Beinhalteversuch leichtgradig betroffen.
+U: Gesicht und Sprache | Rechter Mundwinkel hängt, Stirnrunzeln seitengleich, verwaschene Sprache bei erhaltenem Verständnis.
+U: Pupillen | Seitengleich mittelweit, prompte Lichtreaktion.
+U: Sensibilität | Rechts leicht vermindert im Vergleich zu links.
+U: Herzrhythmus | Unregelmäßig unregelmäßiger Puls, passend zu Vorhofflimmern.
+D: Blutzucker | 126 mg/dl, eine Hypoglykämie ist ausgeschlossen. | 1
+D: Natives CT des Kopfes | Keine Blutung, frühe Infarktzeichen allenfalls angedeutet. | 1
+D: CT-Angiografie | Verschluss der Arteria cerebri media links im M1-Segment. | 1
+D: EKG | Absolute Arrhythmie bei Vorhofflimmern. | 1
+D: Gerinnung und Blutbild | INR 1,0, Thrombozyten normal. | 1
+D: Liquorpunktion | Hier nicht angezeigt und zeitraubend. | 0
+X: Ischämischer Schlaganfall im Mediastromgebiet | 1 | Plötzliche Halbseitensymptomatik, Blutung im CT ausgeschlossen, Gefäßverschluss nachgewiesen, Vorhofflimmern als Quelle.
+X: Hirnblutung | 0 | Im nativen CT nicht nachweisbar; genau dafür wird es vor jeder Lyse gemacht.
+X: Hypoglykämie | 0 | Der Blutzucker ist normal. Als Schlaganfall-Nachahmer muss er trotzdem immer gemessen werden.
+X: Migräne mit Aura | 0 | Keine Kopfschmerzen, kein langsam wanderndes Bild, Beginn schlagartig.
+X: Epileptischer Anfall mit Todd-Parese | 0 | Kein beobachteter Anfall, kein Zungenbiss, kein Einnässen, keine postiktale Verwirrtheit.
+M: Symptombeginn genau erfragen und dokumentieren | 1 | Entscheidet über Lyse und Thrombektomie.
+M: Blutzucker messen | 1 | Hypoglykämie ist der häufigste Nachahmer und sofort behandelbar.
+M: Voranmeldung in der Stroke Unit | 1 | Spart Zeit und ermöglicht die direkte Übergabe in die Bildgebung.
+M: Systemische Lyse nach Ausschluss einer Blutung vorbereiten | 1 | Im Zeitfenster und ohne Kontraindikation angezeigt, hier zusätzlich Thrombektomie.
+M: Blutdruck rasch auf Normalwerte senken | 0 | Vor der Lyse wird nur über 185/110 mmHg vorsichtig gesenkt; ein zu niedriger Druck schadet der Penumbra.
+M: Acetylsalicylsäure sofort geben | 0 | Vor der Lyse nicht: Das erhöht das Blutungsrisiko. Erst nach der Kontrollbildgebung.
+E: Die Lyse beginnt 95 Minuten nach Symptombeginn, anschließend wird der Verschluss mechanisch entfernt. Nach 24 Stunden ist die Kraft im Arm fast normal, die Sprache klar. Die Antikoagulation wird nach Kontrollbildgebung wieder begonnen, zusammen mit einer Aufklärung, warum sie nicht eigenmächtig pausiert werden darf.
+L: Der Symptombeginn ist die wichtigste Angabe des ganzen Falls.
+L: Vor jeder Lyse muss eine Blutung im CT ausgeschlossen sein.
+L: Ein hoher Blutdruck wird im Akutstadium nur sehr zurückhaltend gesenkt.
+
+@ nephro-ani | nephrologie | Nephrologie | 4 | kdigo, herold
+T: Wenig Urin nach Durchfallerkrankung
+P: 48-80 | beide | {Anrede} {alter} Jahre, nimmt Ramipril und Ibuprofen, seit vier Tagen Durchfall
+V: Seit gestern kaum noch Wasserlassen, zunehmend müde und übel.
+W: rr=98/58; hf=108; af=18; spo2=97; temp=37.2; bz=104; gcs=15
+A: Wie viel haben Sie getrunken? | Wenig, mir war ja übel. Vielleicht einen halben Liter am Tag.
+A: Wie oft lassen Sie Wasser? | Gestern zweimal, heute einmal, und nur sehr wenig.
+A: Welche Medikamente nehmen Sie? | Ramipril gegen den Blutdruck und Ibuprofen gegen Gelenkschmerzen.
+A: Hatten Sie Fieber oder Blut im Stuhl? | Fieber kaum, Blut war nicht dabei.
+A: Gibt es Nierenerkrankungen in der Vorgeschichte? | Nicht dass ich wüsste, die Werte waren immer in Ordnung.
+A: Haben Sie zugenommen oder Wasser in den Beinen? | Eher abgenommen, die Beine sind dünner als sonst.
+U: Volumenstatus | Trockene Schleimhäute, stehende Hautfalten, Halsvenen kollabiert.
+U: Kreislauf | Niedriger Blutdruck, Tachykardie, Rekapillarisierungszeit knapp drei Sekunden.
+U: Abdomen | Weich, kein Druckschmerz, keine Resistenz, Blase nicht gefüllt.
+U: Beine | Keine Ödeme.
+U: Bewusstsein | Wach, verlangsamt, orientiert.
+D: Kreatinin und Harnstoff | Kreatinin 3,1 mg/dl (Vorwert 0,9), Harnstoff stark erhöht. | 1
+D: Elektrolyte | Kalium 5,9 mmol/l, Natrium 133 mmol/l. | 1
+D: Blutgasanalyse | pH 7,29; Bikarbonat 16 mmol/l: metabolische Azidose. | 1
+D: Urinstatus und Urinnatrium | Konzentrierter Urin, Natrium im Urin unter 20 mmol/l, kein Eiweiß, kein Blut. | 1
+D: Sonografie der Nieren | Normale Größe, keine Stauung, keine Steine. | 1
+D: EKG | Hohe, spitze T-Wellen, passend zur Hyperkaliämie. | 1
+D: Nierenbiopsie | Im akuten prärenalen Bild nicht angezeigt. | 0
+X: Prärenales akutes Nierenversagen | 1 | Volumenmangel, niedriges Urinnatrium, konzentrierter Urin, unauffällige Sonografie, verschärft durch ACE-Hemmer und NSAR.
+X: Postrenales Nierenversagen | 0 | Die Sonografie zeigt keine Harnstauung.
+X: Akute Glomerulonephritis | 0 | Es fehlen Eiweiß und Erythrozytenzylinder im Urin.
+X: Chronische Niereninsuffizienz | 0 | Der Vorwert war normal, die Nieren sind normal groß.
+X: Akute Tubulusnekrose durch Kontrastmittel | 0 | Es gab keine Kontrastmittelgabe; das Urinnatrium wäre außerdem höher.
+M: Kristalloide Infusion nach Anordnung | 1 | Behebt die Ursache: Der Volumenmangel ist das Problem.
+M: ACE-Hemmer und NSAR pausieren | 1 | Beide verschlechtern die Nierendurchblutung und die Filtration.
+M: Kalium kontrollieren und bei EKG-Veränderungen behandeln | 1 | 5,9 mmol/l mit spitzen T-Wellen erfordert Überwachung und Senkung.
+M: Bilanzierung von Ein- und Ausfuhr | 1 | Die Urinmenge ist die wichtigste Verlaufsgröße.
+M: Schleifendiuretikum zur Steigerung der Urinmenge | 0 | Bei Volumenmangel schädlich; Diuretika verbessern die Prognose des Nierenversagens nicht.
+M: Sofortige Dialyse | 0 | Erst bei Überwässerung, therapierefraktärer Hyperkaliämie, Azidose oder Urämie.
+E: Nach zwei Litern Infusion steigt die Urinmenge wieder an, das Kreatinin fällt über drei Tage auf 1,3 mg/dl, das Kalium normalisiert sich. Ramipril wird später in niedrigerer Dosis wieder begonnen, Ibuprofen dauerhaft abgesetzt. Der Patient bekommt einen schriftlichen Hinweis, diese Medikamente bei Durchfall oder Fieber zu pausieren.
+L: ACE-Hemmer, Sartane, NSAR und Diuretika zusammen sind bei Flüssigkeitsverlust eine gefährliche Kombination.
+L: Ein niedriges Urinnatrium spricht für eine prärenale Ursache, die Niere hält Natrium zurück.
+L: Diuretika machen aus einem oligurischen kein besseres Nierenversagen; sie behandeln nur die Überwässerung.
+
+@ endo-dka | endokrinologie | Endokrinologie und Diabetologie | 3 | ddg, herold
+T: Durst, Erbrechen und tiefe Atmung
+P: 16-34 | beide | {Anrede} {alter} Jahre, Typ-1-Diabetes seit der Jugend, Insulinpumpe seit einer Woche verstopft
+V: Seit zwei Tagen ständiger Durst, viel Wasserlassen, heute Erbrechen und Bauchschmerzen.
+W: rr=104/62; hf=124; af=30; spo2=98; temp=37.1; bz=486; gcs=14
+A: Wie steht es mit dem Insulin? | Die Pumpe hat wohl nicht richtig abgegeben, der Katheter war abgeknickt.
+A: Wie viel trinken Sie? | Literweise, und trotzdem habe ich Durst.
+A: Haben Sie Bauchschmerzen? | Ja, diffus im ganzen Bauch, dazu ist mir übel.
+A: Gab es einen Infekt? | Erkältet war ich leicht, aber kein Fieber.
+A: Wie ist das Gewicht? | Drei Kilo weniger in zwei Wochen.
+A: Haben Sie Ketone gemessen? | Nein, ich habe keine Teststreifen mehr.
+U: Atmung | Tiefe, geräuschvolle Atemzüge, Acetongeruch in der Ausatemluft.
+U: Hautturgor und Schleimhäute | Stehende Hautfalten, trockene Zunge, eingefallene Augen.
+U: Bewusstsein | Verlangsamt, auf Ansprache orientiert, GCS 14.
+U: Abdomen | Diffus druckschmerzhaft, keine Abwehrspannung.
+U: Kreislauf | Tachykard, Blutdruck grenzwertig niedrig, kühle Akren.
+D: Blutzucker und Ketone | Blutzucker 486 mg/dl, Beta-Hydroxybutyrat 5,8 mmol/l. | 1
+D: Blutgasanalyse | pH 7,12; Bikarbonat 8 mmol/l; pCO2 22 mmHg: metabolische Azidose mit respiratorischer Kompensation. | 1
+D: Elektrolyte | Kalium 5,2 mmol/l im Serum, Natrium 131 mmol/l. | 1
+D: Kreatinin und Blutbild | Kreatinin leicht erhöht, Leukozyten 14/nl ohne Infektfokus. | 1
+D: Urinstatus | Glukose und Ketone stark positiv, kein Hinweis auf Harnwegsinfekt. | 1
+D: CT des Abdomens | Bei diffusem Bauchschmerz in der Ketoazidose zunächst nicht nötig. | 0
+X: Diabetische Ketoazidose | 1 | Hoher Blutzucker, Ketone, metabolische Azidose, Kussmaul-Atmung und Exsikkose bei Insulinmangel.
+X: Hyperosmolares hyperglykämisches Syndrom | 0 | Dort sind die Zucker meist über 600 mg/dl ohne nennenswerte Ketose, typischerweise bei Typ 2.
+X: Akutes Abdomen | 0 | Der Bauchschmerz gehört zur Ketoazidose und verschwindet mit ihrer Behandlung.
+X: Gastroenteritis | 0 | Erklärt weder die Azidose noch den Blutzucker.
+X: Hypoglykämie | 0 | Der Blutzucker ist fast fünfmal zu hoch.
+M: Kristalloide Infusion beginnen | 1 | Das Volumendefizit ist das drängendste Problem, noch vor dem Insulin.
+M: Kalium bestimmen und ersetzen, bevor Insulin wirkt | 1 | Insulin treibt Kalium in die Zelle; das Gesamtkalium ist trotz normaler Werte erniedrigt.
+M: Insulin niedrig dosiert über Perfusor nach Anordnung | 1 | Langsame Senkung verhindert Hirnödem und Elektrolytentgleisungen.
+M: Stündliche Kontrolle von Blutzucker, Kalium und Blutgasen | 1 | Die Therapie wird am Verlauf gesteuert.
+M: Bikarbonat zum Ausgleich der Azidose | 0 | Nur in Ausnahmefällen bei sehr niedrigem pH; es verschlechtert sonst Kalium und Hirndruck.
+M: Blutzucker schnell auf Normalwerte senken | 0 | Zu rascher Abfall begünstigt ein Hirnödem; etwa 50 bis 70 mg/dl pro Stunde sind das Ziel.
+E: Unter Volumen, Kaliumersatz und Insulinperfusor normalisiert sich der pH über zwölf Stunden. Sobald der Blutzucker unter 250 mg/dl fällt, wird Glukose zugegeben, damit das Insulin weiterlaufen kann, bis die Ketose beseitigt ist. Nach zwei Tagen Verlegung auf die Normalstation, Schulung zur Pumpe und Ausstattung mit Ketonteststreifen.
+L: In der Ketoazidose fehlt Kalium, auch wenn der Serumwert normal oder hoch ist.
+L: Volumen zuerst, Insulin dicht danach, Bikarbonat fast nie.
+L: Der Blutzucker darf nicht zu schnell fallen; das Insulin wird mit Glukose weitergeführt, bis die Ketone verschwunden sind.
+
+@ chirurgie-appendizitis | chirurgie | Allgemein- und Viszeralchirurgie | 2 | herold, prometheus
+T: Bauchschmerz, der nach rechts unten gewandert ist
+P: 14-35 | beide | {Anrede} {alter} Jahre, zuvor gesund
+V: Seit gestern Abend Bauchschmerzen um den Nabel, heute rechts unten, Übelkeit, kein Appetit.
+W: rr=124/76; hf=96; af=16; spo2=99; temp=38.1; bz=96; gcs=15
+A: Wo hat der Schmerz begonnen? | Erst um den Nabel herum, seit heute Morgen ganz rechts unten.
+A: Haben Sie Appetit? | Gar keinen, mir ist übel, erbrochen habe ich einmal.
+A: Gab es Durchfall oder Verstopfung? | Weder noch, der letzte Stuhlgang war gestern normal.
+A: Brennt es beim Wasserlassen? | Nein.
+A: Bei Frauen: Wann war die letzte Regel? | Vor zehn Tagen, regelmäßig, keine Schwangerschaftsmöglichkeit verneint.
+A: Wird der Schmerz beim Gehen stärker? | Ja, Erschütterungen tun weh, im Auto war jede Bodenwelle unangenehm.
+U: Palpation des Abdomens | Druckschmerz über dem McBurney-Punkt, lokale Abwehrspannung.
+U: Loslassschmerz und Blumberg-Zeichen | Kontralateraler Loslassschmerz positiv.
+U: Psoas-Zeichen | Schmerz beim Anheben des gestreckten rechten Beins gegen Widerstand.
+U: Darmgeräusche | Spärlich, aber vorhanden.
+U: Temperaturdifferenz axillär und rektal | Differenz von etwa 0,9 Grad.
+D: Blutbild und CRP | Leukozyten 14,8/nl mit Linksverschiebung, CRP 42 mg/l. | 1
+D: Urinstatus | Kein Nitrit, keine Leukozyturie: Harnwegsinfekt unwahrscheinlich. | 1
+D: Schwangerschaftstest | Negativ. | 1
+D: Abdomensonografie | Nicht komprimierbare, 9 mm durchmessende Appendix mit Flüssigkeitssaum. | 1
+D: CT des Abdomens | Bei eindeutiger Sonografie und jungem Alter verzichtbar. | 0
+D: Koloskopie | Im akuten Zustand nicht angezeigt. | 0
+X: Akute Appendizitis | 1 | Wandernder Schmerz, McBurney-Druckschmerz, Abwehrspannung, Entzündungszeichen und typischer Sonografiebefund.
+X: Harnwegsinfekt | 0 | Urinstatus unauffällig, kein Flankenklopfschmerz.
+X: Gastroenteritis | 0 | Kein Durchfall, der Schmerz ist lokalisiert statt krampfartig und diffus.
+X: Extrauteringravidität | 0 | Der Schwangerschaftstest ist negativ; bei positivem Test wäre sie die wichtigste Differenzialdiagnose.
+X: Nierenkolik | 0 | Kein wellenförmiger Flankenschmerz, keine Hämaturie.
+M: Nüchtern lassen | 1 | Vorbereitung auf eine mögliche Operation.
+M: Analgesie geben | 1 | Schmerzmittel verschleiern die Diagnostik nicht und gehören zur Versorgung.
+M: Chirurgische Vorstellung veranlassen | 1 | Die Appendektomie ist die Therapie der Wahl.
+M: Infusion und Antibiotikum nach Anordnung | 1 | Perioperativ üblich, bei Perforationsverdacht erweitert.
+M: Abführmittel geben | 0 | Bei Verdacht auf Appendizitis gefährlich: Perforationsgefahr.
+M: Entlassung mit Wärmflasche und Kontrolle in einer Woche | 0 | Die Appendizitis kann binnen Stunden perforieren.
+E: Die laparoskopische Appendektomie zeigt eine phlegmonöse, nicht perforierte Appendix. Der Verlauf ist unkompliziert, am zweiten Tag erfolgt die Entlassung. Die Histologie bestätigt die Diagnose.
+L: Der Schmerz wandert typischerweise vom Nabel in den rechten Unterbauch, weil zuerst viszeral und dann parietal gereizt wird.
+L: Bei jeder Frau im gebärfähigen Alter gehört ein Schwangerschaftstest dazu.
+L: Analgesie darf nicht vorenthalten werden, um den Befund nicht zu verschleiern: Das ist überholt.
+
+@ trauma-schaedel | unfallchirurgie | Unfallchirurgie und Trauma | 3 | polytrauma, herold
+T: Sturz vom Gerüst
+P: 25-58 | beide | {Anrede} {alter} Jahre, Dachdecker, Sturz aus etwa vier Metern auf Beton
+V: Sturz aus vier Metern, kurz bewusstlos, jetzt wach, klagt über Kopf- und Beckenschmerzen.
+W: rr=108/68; hf=116; af=22; spo2=94; temp=36.4; bz=108; gcs=14
+A: Was ist genau passiert? | Ich bin vom Gerüst gefallen, etwa vier Meter, auf den Rücken.
+A: Gab es eine Bewusstlosigkeit? | Die Kollegen sagen, ich war kurz weg, eine halbe Minute vielleicht.
+A: Wo tut es am meisten weh? | Am Hinterkopf und im Becken, das Bein kann ich kaum bewegen.
+A: Nehmen Sie Blutverdünner? | Nein, keine Medikamente.
+A: Ist Ihnen übel oder sehen Sie doppelt? | Übel ja, Doppelbilder nicht.
+A: Wann war die letzte Tetanusimpfung? | Das ist über zehn Jahre her.
+U: ABCDE-Ersteinschätzung | Atemweg frei, Atmung seitengleich, Kreislauf grenzwertig, GCS 14, Wirbelsäule immobilisiert.
+U: Kopf und Gesicht | Platzwunde okzipital, kein Austritt von Blut oder Liquor aus Nase oder Ohr.
+U: Beckenstabilität | Beckenkompression einmalig vorsichtig: schmerzhaft, Instabilität nicht auszuschließen.
+U: Thorax | Seitengleiches Atemgeräusch, Prellmarke links, keine instabile Thoraxwand.
+U: Neurologie | Pupillen seitengleich, Kraft an allen Extremitäten vorhanden, keine Sensibilitätsausfälle.
+D: eFAST-Sonografie | Kein Perikarderguss, kein Pneumothorax, freie Flüssigkeit im Douglas-Raum fraglich. | 1
+D: Blutbild, Gerinnung, Kreuzblut | Hämoglobin 11,8 g/dl, Gerinnung normal, vier Konserven gekreuzt. | 1
+D: CT des Kopfes | Kleine epidurale Blutung links temporal, keine Mittellinienverlagerung. | 1
+D: Polytrauma-CT | Beckenringfraktur vom Typ B, keine weitere Organverletzung. | 1
+D: Röntgen des Beckens | Durch das CT bereits beantwortet. | 0
+D: MRT der Wirbelsäule | Im Schockraum nicht vorgesehen, zu zeitaufwendig. | 0
+X: Schädel-Hirn-Trauma mit epiduraler Blutung und Beckenfraktur | 1 | Bewusstlosigkeit, GCS 14, Blutung im CT und instabiler Beckenring nach Hochrasanztrauma.
+X: Commotio cerebri ohne strukturelle Verletzung | 0 | Das CT zeigt eine Blutung; damit ist es kein einfaches Schädel-Hirn-Trauma.
+X: Isolierte Beckenfraktur | 0 | Übersieht die intrakranielle Blutung.
+X: Wirbelsäulenverletzung mit Querschnitt | 0 | Kraft und Sensibilität sind erhalten.
+X: Spannungspneumothorax | 0 | Seitengleiches Atemgeräusch, Sonografie unauffällig, Kreislauf nicht so schwer betroffen.
+M: Beckenschlinge anlegen | 1 | Stabilisiert den Ring und begrenzt die Blutung.
+M: Wärmeerhalt und Gerinnungsmanagement | 1 | Unterkühlung, Azidose und Gerinnungsstörung verstärken sich gegenseitig.
+M: Tranexamsäure früh nach Anordnung | 1 | Innerhalb von drei Stunden nach Trauma sinnvoll.
+M: Neurochirurgische Vorstellung | 1 | Die epidurale Blutung muss bewertet und überwacht werden.
+M: Wiederholte Beckenkompressionsprüfung | 0 | Jede Wiederholung kann den gebildeten Thrombus lösen.
+M: Großzügige Volumengabe bis zum normalen Blutdruck | 0 | Vor der Blutstillung gilt eine zurückhaltende Volumentherapie.
+E: Die epidurale Blutung bleibt klein und wird überwacht, der Beckenring wird am Folgetag verschraubt. Der Patient bleibt neurologisch unauffällig, die Tetanusimpfung wird aufgefrischt. Nach zehn Tagen Verlegung in die Rehabilitation.
+L: Beim Hochrasanztrauma wird nach dem ABCDE-Schema gearbeitet, und lebensbedrohliche Befunde werden sofort behandelt.
+L: Eine Beckenschlinge gehört früh angelegt; die Stabilitätsprüfung wird nicht wiederholt.
+L: Hypothermie, Azidose und Gerinnungsstörung bilden zusammen den gefürchteten Kreislauf der Traumaspirale.
+
+@ intensiv-sepsis | intensivmedizin | Anästhesie und Intensivmedizin | 4 | ssc, herold
+T: Verwirrtheit und Fieber nach Harnwegsinfekt
+P: 65-88 | beide | {Anrede} {alter} Jahre, Diabetes und Dauerkatheter, seit drei Tagen Brennen beim Wasserlassen
+V: Zunehmend verwirrt, hohes Fieber, der Blutdruck fällt trotz Infusion.
+W: rr=84/48; hf=126; af=28; spo2=92; temp=39.2; bz=188; gcs=13
+A: Wie war der Verlauf? | Erst Brennen beim Wasserlassen, seit gestern Fieber und Schüttelfrost.
+A: Wie ist die Urinmenge? | Der Beutel war heute fast leer, der Urin ist trüb.
+A: Gibt es Husten oder Bauchschmerzen? | Nein, nur Schmerzen in der Flanke.
+A: Welche Vorerkrankungen bestehen? | Diabetes, ein Dauerkatheter seit einem halben Jahr.
+A: Wurden Antibiotika genommen? | Nein, bisher nicht.
+A: Gibt es Allergien? | Eine Penicillinallergie ist dokumentiert, Art unklar.
+U: Kreislauf | Warme Peripherie trotz niedrigem Blutdruck, kräftiger, schneller Puls.
+U: Bewusstsein | Zeitlich und örtlich desorientiert, GCS 13.
+U: Nierenlager | Rechts klopfschmerzhaft.
+U: Haut | Keine Blutungen, kein Exanthem, aber marmorierte Knie.
+U: Urin | Trüb, übelriechend, geringe Menge im Beutel.
+D: Laktat | 4,2 mmol/l. | 1
+D: Blutkulturen vor Antibiotikagabe | Zwei Paare abgenommen. | 1
+D: Blutbild, CRP, Procalcitonin | Leukozyten 19/nl, CRP 220 mg/l, Procalcitonin 8 ng/ml. | 1
+D: Urinstatus und Urinkultur | Massenhaft Leukozyten, Nitrit positiv, Kultur angelegt. | 1
+D: Sonografie der Nieren | Rechts aufgestautes Nierenbecken. | 1
+D: CT-Abdomen | Bestätigt die Harnstauung bei Harnleiterstein, kein Abszess. | 1
+D: Liquorpunktion | Ohne Meningismus und mit klarem Fokus nicht nötig. | 0
+X: Septischer Schock bei Urosepsis mit Harnstau | 1 | Infektfokus im Harntrakt, Organdysfunktion, Laktat über 2 mmol/l und anhaltende Hypotonie trotz Volumen.
+X: Kardiogener Schock | 0 | Die Peripherie ist warm, es gibt keine Stauung und keinen Hinweis auf Pumpversagen.
+X: Hypovolämischer Schock | 0 | Volumen allein stabilisiert nicht; der Widerstand ist erniedrigt.
+X: Delir ohne Infektion | 0 | Fieber, Laktat und Entzündungswerte sprechen klar dagegen.
+X: Anaphylaktischer Schock | 0 | Keine Exposition, kein Exanthem, kein Bronchospasmus.
+M: Blutkulturen abnehmen, dann sofort Antibiotikum | 1 | Innerhalb der ersten Stunde, unter Beachtung der Penicillinallergie.
+M: Kristalloide Infusion zügig nach Anordnung | 1 | Erste Maßnahme beim septischen Schock.
+M: Noradrenalin bei anhaltender Hypotonie | 1 | Hebt den Gefäßwiderstand, wenn Volumen allein nicht reicht.
+M: Harnstau entlasten lassen | 1 | Ohne Fokussanierung hilft kein Antibiotikum dauerhaft.
+M: Erst das CT abwarten, dann Antibiotikum | 0 | Jede Stunde Verzögerung erhöht die Sterblichkeit.
+M: Glukokortikoide bei jedem septischen Schock | 0 | Nur bei anhaltendem Katecholaminbedarf erwogen, nicht generell.
+E: Nach Volumen, Antibiotikum und Noradrenalin steigt der Blutdruck. Eine Harnleiterschiene entlastet die Stauung noch am selben Abend. Das Laktat fällt über Nacht auf 1,6 mmol/l, die Verwirrtheit bildet sich zurück. Nach vier Tagen Verlegung auf die Normalstation; in der Urinkultur wächst ein Escherichia coli, die Therapie wird angepasst.
+L: Blutkulturen vor der ersten Antibiotikagabe, aber die Gabe nicht verzögern.
+L: Der septische Schock braucht Volumen, Antibiotikum und Fokussanierung zusammen.
+L: Ein Laktat über 2 mmol/l trotz Volumengabe ist ein Warnzeichen für eine schwere Gewebehypoxie.
+
+@ notaufnahme-anaphylaxie | notaufnahme | Zentrale Notaufnahme | 2 | anaphylaxie, erc
+T: Quaddeln und Luftnot nach Wespenstich
+P: 18-62 | beide | {Anrede} {alter} Jahre, vor 20 Minuten im Garten von einer Wespe gestochen
+V: Nach einem Wespenstich Quaddeln am ganzen Körper, pfeifende Atmung, der Patient wirkt unruhig.
+W: rr=86/50; hf=128; af=28; spo2=91; temp=36.7; bz=112; gcs=15
+A: Wann war der Stich? | Vor etwa 20 Minuten am Unterarm.
+A: Wie hat es angefangen? | Erst Juckreiz, dann Quaddeln, jetzt bekomme ich schlecht Luft.
+A: Gab es schon einmal eine Reaktion? | Einmal nur eine große Schwellung, nie so etwas.
+A: Haben Sie ein Notfallset? | Nein, ich habe keins verschrieben bekommen.
+A: Nehmen Sie Betablocker? | Ja, Metoprolol gegen den Blutdruck.
+A: Ist der Hals eng? | Ja, es fühlt sich an, als würde es zuschwellen.
+U: Haut | Generalisierte Quaddeln, Rötung im Gesicht, Lippenschwellung.
+U: Atmung | Inspiratorischer Stridor, exspiratorisches Giemen, Sprechdyspnoe.
+U: Kreislauf | Tachykard, blass, Blutdruck 86 systolisch.
+U: Rachen | Schwellung der Uvula sichtbar.
+U: Bewusstsein | Wach, deutlich ängstlich.
+D: Klinische Einschätzung nach Schweregraden | Grad III: Atemwegsbeteiligung und Kreislaufreaktion. | 1
+D: Pulsoxymetrie und Monitoring | Sättigung 91 Prozent, engmaschige Blutdruckmessung. | 1
+D: Blutgasanalyse | Leichte respiratorische Alkalose bei Hyperventilation. | 0
+D: Tryptase nach ein bis zwei Stunden | Abgenommen, bestätigt die Mastzellaktivierung im Nachhinein. | 1
+D: Röntgen-Thorax | Trägt in der Akutsituation nichts bei. | 0
+D: Allergietestung | Erst nach einigen Wochen sinnvoll, nicht jetzt. | 0
+X: Anaphylaxie Grad III | 1 | Haut, Atemwege und Kreislauf sind beteiligt, Auslöser und zeitlicher Zusammenhang sind klar.
+X: Asthmaanfall | 0 | Erklärt weder Quaddeln noch Lippenschwellung noch den Blutdruckabfall.
+X: Panikattacke | 0 | Stridor, Quaddeln und Hypotonie sind keine Angstsymptome.
+X: Vasovagale Synkope | 0 | Dort ist der Puls langsam und die Haut blass ohne Quaddeln.
+X: Angioödem unter ACE-Hemmer | 0 | Anderer Auslöser, keine Quaddeln, hier besteht ein klarer Stichbezug.
+M: Adrenalin intramuskulär in den Oberschenkel | 1 | Die wichtigste Maßnahme, so früh wie möglich.
+M: Flachlagerung mit erhöhten Beinen | 1 | Bei Kreislaufreaktion; Patienten mit Atemnot dürfen sitzen.
+M: Sauerstoff hoch dosiert und großlumiger Zugang | 1 | Bei Anaphylaxie mit Hypoxämie angezeigt.
+M: Antihistaminikum und Glukokortikoid nach Anordnung | 1 | Ergänzend, aber nie statt Adrenalin.
+M: Zuerst Antihistaminikum, Adrenalin nur bei Verschlechterung | 0 | Die häufigste und gefährlichste Verzögerung.
+M: Patient nach Besserung sofort nach Hause schicken | 0 | Wegen möglicher biphasischer Reaktion ist eine Überwachung nötig.
+E: Nach intramuskulärem Adrenalin bessern sich Stridor und Blutdruck binnen Minuten; eine zweite Gabe ist nicht nötig. Der Patient wird überwacht, bleibt stabil und erhält ein Notfallset mit Schulung sowie die Überweisung zur Allergologie, wo eine Hyposensibilisierung besprochen wird. Der Betablocker wird überdacht, weil er die Adrenalinwirkung abschwächen kann.
+L: Adrenalin intramuskulär ist die erste Maßnahme, nicht das Antihistaminikum.
+L: Betablocker können die Wirkung von Adrenalin abschwächen; dann wird Glukagon erwogen.
+L: Nach einer Anaphylaxie folgt immer eine Überwachung wegen möglicher zweiter Welle.
+
+@ paediatrie-pseudokrupp | paediatrie | Kinder- und Jugendmedizin | 2 | herold, nfs
+T: Bellender Husten in der Nacht
+P: 1-5 | beide | Kind, {alter} Jahre, seit zwei Tagen Schnupfen
+V: Nachts plötzlich bellender Husten, heiseres Weinen, beim Einatmen ein pfeifendes Geräusch.
+W: rr=95/60; hf=140; af=36; spo2=95; temp=38.0; bz=92; gcs=15
+A: Wie hat es begonnen? | Ganz plötzlich nachts, tagsüber war nur Schnupfen.
+A: Wie klingt der Husten? | Wie ein bellender Hund, die Stimme ist heiser.
+A: Trinkt und schluckt das Kind? | Ja, es trinkt, Speichel läuft nicht aus dem Mund.
+A: Gibt es Hinweise auf einen Fremdkörper? | Nein, es hat nichts Kleines gespielt oder gegessen.
+A: Ist das Kind geimpft? | Ja, alle Impfungen nach Plan, auch gegen Haemophilus influenzae Typ b.
+A: Gab es so etwas schon einmal? | Letzten Winter einmal etwas Ähnliches, das ging von allein weg.
+U: Atmung | Inspiratorischer Stridor in Ruhe, leichte juguläre Einziehungen.
+U: Allgemeinzustand | Wach, lässt sich von den Eltern beruhigen, kein Speichelfluss.
+U: Auskultation | Beidseits belüftet, kein Giemen, kein einseitig abgeschwächtes Atemgeräusch.
+U: Haut und Kreislauf | Rosig, warm, Rekapillarisierungszeit unter zwei Sekunden.
+U: Rachen | Keine Racheninspektion mit Spatel bei Stridor, um keine Verschlechterung auszulösen.
+D: Klinische Einschätzung des Schweregrads | Stridor in Ruhe mit leichten Einziehungen: mittelschwer. | 1
+D: Pulsoxymetrie | 95 Prozent unter Raumluft. | 1
+D: Röntgen des Halses | Bei typischem Bild nicht nötig und belastend. | 0
+D: Blutentnahme | Verunsichert das Kind und verschlechtert den Stridor; nicht angezeigt. | 0
+D: Beobachtung nach Steroidgabe | Nach 30 Minuten deutlich ruhigere Atmung. | 1
+X: Krupp-Syndrom (Pseudokrupp) | 1 | Bellender Husten, Heiserkeit und inspiratorischer Stridor nach Infekt der oberen Atemwege, Kind trinkt und speichelt nicht.
+X: Epiglottitis | 0 | Dort sieht das Kind schwer krank aus, speichelt, sitzt vornübergebeugt und ist meist nicht geimpft.
+X: Fremdkörperaspiration | 0 | Kein plötzlicher Beginn beim Spielen oder Essen, seitengleiches Atemgeräusch.
+X: Bronchiolitis | 0 | Dort steht die exspiratorische Atemnot mit feinen Rasselgeräuschen im Vordergrund.
+X: Anaphylaxie | 0 | Keine Quaddeln, kein Auslöser, langsamer Beginn über Tage.
+M: Kind beruhigen und auf dem Arm der Eltern lassen | 1 | Aufregung verschlimmert den Stridor sofort.
+M: Glukokortikoid geben (oral oder rektal) | 1 | Wirksamste Maßnahme, wirkt innerhalb von 30 Minuten.
+M: Kühle, feuchte Luft anbieten | 1 | Lindert subjektiv, auch wenn die Datenlage schwach ist; schadet nicht.
+M: Bei schwerem Stridor vernebeltes Adrenalin erwägen | 1 | Wirkt schnell, danach ist eine Überwachung nötig.
+M: Racheninspektion mit Spatel | 0 | Kann bei Epiglottitis eine vollständige Verlegung auslösen.
+M: Antibiotikum geben | 0 | Die Ursache ist viral.
+E: Nach dem Steroid beruhigt sich die Atmung, der Stridor verschwindet in Ruhe. Das Kind wird zwei Stunden überwacht und darf dann nach Hause, mit einer schriftlichen Anleitung, wann die Eltern wiederkommen müssen: Stridor in Ruhe, Einziehungen, Trinkverweigerung oder bläuliche Lippen.
+L: Pseudokrupp ist viral; Steroide sind die wirksamste Behandlung.
+L: Bei Stridor wird nicht mit dem Spatel in den Rachen geschaut.
+L: Ein ruhiges Kind atmet besser: Beruhigung ist Teil der Therapie.
+
+@ gyn-eug | gynaekologie | Gynäkologie und Geburtshilfe | 4 | gyn, herold
+T: Unterbauchschmerz bei ausgebliebener Regel
+P: 22-38 | w | Frau, {alter} Jahre, letzte Regel vor sieben Wochen
+V: Seit heute einseitiger Unterbauchschmerz, leichte Schmierblutung, kurz schwarz vor Augen geworden.
+W: rr=96/58; hf=112; af=18; spo2=99; temp=36.8; bz=94; gcs=15
+A: Wann war die letzte Regel? | Vor sieben Wochen, sie ist sonst pünktlich.
+A: Besteht die Möglichkeit einer Schwangerschaft? | Ja, wir verhüten nicht konsequent.
+A: Wie ist die Blutung? | Nur eine bräunliche Schmierblutung, keine richtige Regel.
+A: Wo genau sind die Schmerzen? | Rechts unten, ziehend, seit heute stärker, auch in die Schulter.
+A: Gab es Voroperationen oder Entzündungen? | Vor Jahren eine Eileiterentzündung.
+A: Haben Sie Fieber? | Nein.
+U: Kreislauf | Blass, Puls 112, Blutdruck niedrig für ihr Alter.
+U: Abdomen | Rechter Unterbauch druckschmerzhaft, beginnende Abwehrspannung.
+U: Gynäkologische Untersuchung | Portioschiebeschmerz, rechter Adnexbereich druckschmerzhaft.
+U: Schulterschmerz | Rechtsseitiger Schulterschmerz als Hinweis auf Zwerchfellreizung durch freies Blut.
+U: Haut | Kühle Hände, verzögerte Rekapillarisierung.
+D: Schwangerschaftstest im Urin | Positiv. | 1
+D: Beta-hCG im Serum | 3.400 IU/l. | 1
+D: Vaginale Sonografie | Leeres Cavum uteri, rechts adnexal eine Raumforderung, freie Flüssigkeit im Douglas-Raum. | 1
+D: Blutbild, Blutgruppe und Kreuzprobe | Hämoglobin 10,2 g/dl, Blutgruppe bestimmt, Konserven bereitgestellt. | 1
+D: Urinstatus | Unauffällig. | 0
+D: CT des Abdomens | Bei Schwangerschaft zu vermeiden, Sonografie ist das Mittel der Wahl. | 0
+X: Rupturierte Extrauteringravidität | 1 | Positiver Schwangerschaftstest, leeres Cavum bei hohem hCG, freie Flüssigkeit und Kreislaufreaktion.
+X: Appendizitis | 0 | Erklärt den positiven Schwangerschaftstest und die freie Flüssigkeit nicht.
+X: Ovarialzystenruptur | 0 | Möglich, aber mit positivem Test und leerem Cavum ist die Eileiterschwangerschaft führend.
+X: Harnwegsinfekt | 0 | Urin unauffällig, kein Brennen, kein Fieber.
+X: Frühabort | 0 | Dann müsste eine intrauterine Fruchtanlage sichtbar sein oder gewesen sein.
+M: Großlumige Zugänge und Volumen | 1 | Es besteht eine akute innere Blutung.
+M: Sofortige gynäkologische und operative Vorstellung | 1 | Die rupturierte Eileiterschwangerschaft ist ein chirurgischer Notfall.
+M: Blutprodukte bereitstellen | 1 | Hämoglobinabfall und Kreislaufreaktion machen eine Transfusion wahrscheinlich.
+M: Nüchtern lassen | 1 | Eine Operation steht unmittelbar bevor.
+M: Ambulante Kontrolle des hCG in 48 Stunden | 0 | Nur bei stabiler Patientin ohne Ruptur vertretbar, hier gefährlich.
+M: Schmerzmittel geben und abwarten | 0 | Verschleppt die notwendige Operation.
+E: In der Notfalllaparoskopie findet sich eine rupturierte Tubargravidität rechts mit 700 Millilitern Blut im Bauchraum. Der Eileiter wird entfernt, die Patientin erhält zwei Erythrozytenkonzentrate und erholt sich rasch. Weil sie Rhesus-negativ ist, wird Anti-D gegeben. Die Entlassung erfolgt am dritten Tag mit Beratung zu Risiken künftiger Schwangerschaften.
+L: Bei jeder Frau im gebärfähigen Alter mit Unterbauchschmerz gehört ein Schwangerschaftstest zur Basisdiagnostik.
+L: Leeres Cavum uteri bei deutlich positivem hCG spricht für eine Eileiterschwangerschaft, bis das Gegenteil bewiesen ist.
+L: Schulterschmerz kann ein Hinweis auf freies Blut im Bauchraum sein.
+
+@ uro-kolik | urologie | Urologie | 2 | herold, physio
+T: Wellenförmiger Flankenschmerz
+P: 28-60 | beide | {Anrede} {alter} Jahre, trinkt im Alltag wenig, arbeitet körperlich im Freien
+V: Seit zwei Stunden heftiger, wellenförmiger Schmerz in der rechten Flanke, Übelkeit, Unruhe.
+W: rr=152/90; hf=98; af=20; spo2=98; temp=37.1; bz=101; gcs=15
+A: Wie ist der Schmerz? | Er kommt in Wellen, dazwischen wird es kurz besser, ich kann nicht stillliegen.
+A: Wohin strahlt er aus? | Von der Flanke in die Leiste und den Hoden.
+A: Ist Blut im Urin? | Der Urin sah heute rötlich aus.
+A: Haben Sie Fieber? | Nein.
+A: Gab es so etwas schon einmal? | Vor drei Jahren einmal, da ging ein Stein ab.
+A: Wie viel trinken Sie? | Vielleicht einen Liter am Tag, bei der Arbeit draußen oft weniger.
+U: Verhalten | Bewegungsunruhe, der Patient läuft umher, findet keine Lage.
+U: Nierenlager | Rechts deutlich klopfschmerzhaft.
+U: Abdomen | Weich, keine Abwehrspannung, Darmgeräusche normal.
+U: Haut | Warm, trocken, kein Schüttelfrost.
+U: Hoden | Unauffällig, keine Schwellung, Hoden gut verschieblich und nicht hochstehend.
+D: Urinstatus | Erythrozyten im Urin, kein Nitrit, wenige Leukozyten. | 1
+D: Sonografie der Nieren | Rechts Harnstau Grad I bis II, kein Abszess. | 1
+D: Blutbild, CRP, Kreatinin | Leicht erhöhte Leukozyten, CRP normal, Kreatinin 1,1 mg/dl. | 1
+D: Low-dose-CT des Harntrakts | Konkrement von 4 mm im distalen Harnleiter. | 1
+D: Blutkulturen | Ohne Fieber nicht nötig. | 0
+D: Zystoskopie | In der Akutsituation nicht angezeigt. | 0
+X: Harnleiterkolik bei Konkrement | 1 | Wellenförmiger Flankenschmerz mit Ausstrahlung, Mikrohämaturie, Harnstau und nachgewiesener Stein.
+X: Pyelonephritis | 0 | Kein Fieber, keine Leukozyturie mit Nitrit; bei beidem zusammen wäre es ein Notfall.
+X: Hodentorsion | 0 | Der Hoden ist unauffällig; beim Jungen oder jungen Mann wäre sie unbedingt auszuschließen.
+X: Appendizitis | 0 | Kein McBurney-Schmerz, keine Abwehrspannung, kein wandernder Schmerz.
+X: Bauchaortenaneurysma | 0 | Bei älteren Patienten mit Flankenschmerz immer mitzudenken; hier Sonografie unauffällig.
+M: Analgesie, bevorzugt mit einem NSAR nach Anordnung | 1 | Wirkt bei der Kolik besonders gut, weil es den Harnleiterdruck senkt.
+M: Trinkmenge und Urin kontrollieren, Sieb zum Auffangen | 1 | Der Stein kann analysiert werden und die Steinabgabe wird dokumentiert.
+M: Auf Fieber achten und bei Infektzeichen sofort melden | 1 | Harnstau mit Infektion ist ein urologischer Notfall mit Entlastungspflicht.
+M: Spontanabgang abwarten bei kleinem Stein ohne Infekt | 1 | Bei bis zu etwa 5 mm häufig erfolgreich.
+M: Große Infusionsmengen zum Durchspülen | 0 | Erhöht den Druck oberhalb des Steins und verstärkt die Schmerzen.
+M: Sofortige Steinentfernung bei jedem Stein | 0 | Nur bei Infekt, Niereninsuffizienz, Einzelniere, großem Stein oder anhaltenden Schmerzen.
+E: Unter NSAR wird der Patient schmerzfrei. Der Stein geht am dritten Tag spontan ab und besteht aus Calciumoxalat. Zur Vorbeugung wird eine Trinkmenge von mindestens zwei Litern besprochen; bei erneuten Koliken soll er sich sofort vorstellen.
+L: Der klassische Kolikschmerz ist wellenförmig, und der Patient ist unruhig, während er bei Peritonitis still liegt.
+L: Fieber plus Harnstau ist ein Notfall: Der Harnweg muss entlastet werden.
+L: NSAR wirken bei der Kolik besser als Opioide allein, weil sie den Druck im Harnleiter senken.
+
+@ psych-suizid | psychiatrie | Psychiatrie und Psychotherapie | 3 | herold, dgppn_depression
+T: Vorstellung nach Krise mit Suizidgedanken
+P: 19-55 | beide | {Anrede} {alter} Jahre, seit Monaten zunehmend niedergeschlagen, wird von Angehörigen gebracht
+V: Die Schwester bringt die Patientin, weil sie seit Tagen nicht mehr aufsteht und gesagt hat, sie wolle nicht mehr leben.
+W: rr=118/74; hf=82; af=14; spo2=99; temp=36.6; bz=88; gcs=15
+A: Wie geht es Ihnen in den letzten Wochen? | Alles ist schwer. Ich schlafe schlecht, esse kaum, nichts macht mehr Freude.
+A: Haben Sie daran gedacht, sich das Leben zu nehmen? | Ja, in den letzten Tagen oft.
+A: Gibt es konkrete Pläne oder Vorbereitungen? | Ich habe Tabletten gesammelt. Getan habe ich noch nichts.
+A: Was hält Sie im Moment? | Meine Schwester und mein Hund.
+A: Gab es früher Versuche? | Vor fünf Jahren einmal, danach war ich kurz in der Klinik.
+A: Nehmen Sie Alkohol oder Drogen? | Abends Wein, in letzter Zeit mehr als früher.
+U: Allgemeinzustand | Verlangsamt, leise Sprache, wenig Blickkontakt, gepflegt.
+U: Orientierung und Wahrnehmung | Voll orientiert, keine Halluzinationen, kein Wahn.
+U: Körperliche Untersuchung | Unauffällig, keine Verletzungen, keine Narben frischen Datums.
+U: Absprachefähigkeit | Sie sagt zu, sich zu melden, wirkt dabei aber unsicher.
+U: Soziales Umfeld | Schwester ist anwesend und bereit zu unterstützen.
+D: Strukturierte Suizidalitätseinschätzung | Konkrete Gedanken, Vorbereitung, frühere Versuche: hohes Risiko. | 1
+D: Blutzucker und Blutbild | Unauffällig, keine körperliche Ursache erkennbar. | 1
+D: TSH | Normal, eine Schilddrüsenstörung als Ursache ist unwahrscheinlich. | 1
+D: Alkohol- und Drogenanamnese | Steigender Alkoholkonsum, keine weiteren Substanzen. | 1
+D: CT des Kopfes | Ohne neurologische Auffälligkeit nicht angezeigt. | 0
+D: Liquorpunktion | Nicht angezeigt. | 0
+X: Schwere depressive Episode mit akuter Suizidalität | 1 | Kernsymptome über Wochen, konkrete Suizidgedanken mit Vorbereitung und früherem Versuch.
+X: Anpassungsstörung | 0 | Dafür sind Dauer und Schwere zu ausgeprägt und die Suizidalität zu konkret.
+X: Bipolare Störung in der manischen Phase | 0 | Es fehlen Antriebssteigerung, Größenideen und vermindertes Schlafbedürfnis.
+X: Schizophrene Psychose | 0 | Keine Halluzinationen, kein Wahn, keine Ich-Störungen.
+X: Delir | 0 | Orientierung und Aufmerksamkeit sind erhalten, der Verlauf ist nicht fluktuierend.
+M: Offen und direkt nach Suizidgedanken fragen | 1 | Das Ansprechen erhöht das Risiko nicht, sondern entlastet.
+M: Nicht allein lassen und Zugang zu Mitteln einschränken | 1 | Die gesammelten Tabletten werden besprochen und sichergestellt.
+M: Stationäre Aufnahme anbieten | 1 | Bei konkreter Suizidalität mit Vorbereitung die sicherste Option.
+M: Angehörige einbeziehen, mit Einverständnis | 1 | Die Schwester ist eine tragende Ressource.
+M: Nur einen ambulanten Termin in zwei Wochen vergeben | 0 | Zu lange bei akuter Suizidalität.
+M: Suizidgedanken nicht ansprechen, um nicht auf Ideen zu bringen | 0 | Ein verbreiteter Irrtum; das Gespräch schützt.
+E: Die Patientin stimmt einer freiwilligen stationären Aufnahme zu. Die gesammelten Tabletten werden der Schwester übergeben. In der Klinik beginnt eine Behandlung aus Psychotherapie und medikamentöser Therapie, die Suizidgedanken treten nach zwei Wochen in den Hintergrund. Vor der Entlassung werden ein Krisenplan und feste ambulante Termine vereinbart.
+L: Suizidalität wird direkt angesprochen; die Frage erhöht das Risiko nicht.
+L: Konkrete Pläne, Vorbereitungen und frühere Versuche sind die wichtigsten Risikomerkmale.
+L: Eine Vereinbarung, sich zu melden, ersetzt keine Sicherung, wenn das Risiko hoch bleibt.
+
+@ infekt-meningitis | infektiologie | Infektiologie | 4 | herold, dgn_meningitis
+T: Fieber, Kopfschmerz und steifer Nacken
+P: 17-45 | beide | {Anrede} {alter} Jahre, zuvor gesund, lebt in einer Wohngemeinschaft
+V: Seit heute Morgen heftige Kopfschmerzen, hohes Fieber, der Nacken lässt sich kaum beugen.
+W: rr=112/68; hf=118; af=22; spo2=96; temp=39.6; bz=106; gcs=14
+A: Wie haben die Kopfschmerzen begonnen? | Über Stunden zunehmend, jetzt sind sie kaum auszuhalten.
+A: Stört Licht oder Lärm? | Ja, ich kann kaum die Augen offen halten.
+A: Gab es Erbrechen? | Zweimal, ohne Übelkeit davor.
+A: Gibt es Hautveränderungen? | Heute früh sind kleine rote Punkte an den Beinen aufgefallen.
+A: Gab es Kontakt zu Erkrankten? | Eine Mitbewohnerin hatte letzte Woche eine Erkältung.
+A: Besteht ein Immunschwäche oder eine Impflücke? | Keine bekannten Erkrankungen, Meningokokken geimpft bin ich nicht.
+U: Meningismus | Nackensteife deutlich, Brudzinski-Zeichen positiv.
+U: Haut | Petechien an beiden Unterschenkeln, nicht wegdrückbar.
+U: Bewusstsein | Somnolent, aber erweckbar, GCS 14.
+U: Pupillen und Fokalneurologie | Seitengleich, keine Lähmungen, keine Anisokorie.
+U: Kreislauf | Tachykard, warme Peripherie, Rekapillarisierung zwei Sekunden.
+D: Blutkulturen | Zwei Paare vor der Antibiotikagabe abgenommen. | 1
+D: Blutbild, CRP, Gerinnung | Leukozyten 21/nl, CRP 190 mg/l, Gerinnung grenzwertig. | 1
+D: Liquorpunktion | Trüber Liquor, Zellzahl 4.800/µl überwiegend Granulozyten, Eiweiß erhöht, Glukose erniedrigt. | 1
+D: CT des Kopfes vor der Punktion | Ohne Fokalneurologie und Stauungspapille nicht zwingend, verzögert aber oft die Therapie. | 0
+D: Liquorkultur und PCR | Meningokokken nachgewiesen. | 1
+D: Rachenabstrich | Ergänzend, nicht entscheidend. | 0
+X: Bakterielle Meningitis, Meningokokken | 1 | Fieber, Meningismus, Bewusstseinstrübung, Petechien und eitriger Liquor mit Erregernachweis.
+X: Virale Meningitis | 0 | Dort ist der Liquor klar mit lymphozytärer Zellzahl und normaler Glukose.
+X: Subarachnoidalblutung | 0 | Dort beginnt der Kopfschmerz schlagartig, und Fieber fehlt zu Beginn.
+X: Migräneattacke | 0 | Erklärt Fieber, Petechien und Nackensteife nicht.
+X: Sinusvenenthrombose | 0 | Möglich bei Kopfschmerz und Fieber, aber der eitrige Liquor beweist die bakterielle Meningitis.
+M: Antibiotikum sofort, unmittelbar nach den Blutkulturen | 1 | Jede Stunde Verzögerung verschlechtert die Prognose.
+M: Dexamethason vor oder mit der ersten Antibiotikagabe | 1 | Senkt bei bakterieller Meningitis Hörschäden und Sterblichkeit.
+M: Isolierung bis 24 Stunden nach Therapiebeginn | 1 | Meningokokken werden über Tröpfchen übertragen.
+M: Umgebungsprophylaxe für enge Kontaktpersonen veranlassen | 1 | Pflicht bei Meningokokken, zusammen mit der Meldung an das Gesundheitsamt.
+M: Erst das CT abwarten, dann Antibiotikum | 0 | Nur bei Fokalneurologie oder Bewusstlosigkeit; dann wird nach den Blutkulturen sofort behandelt.
+M: Ambulante Behandlung mit oralem Antibiotikum | 0 | Die bakterielle Meningitis gehört in die Klinik, oft auf die Intensivstation.
+E: Unter Ceftriaxon und Dexamethason bessert sich der Zustand innerhalb von 24 Stunden. Die Meldung an das Gesundheitsamt erfolgt noch am Aufnahmetag, die Mitbewohner erhalten eine Prophylaxe. Nach zehn Tagen Entlassung; die Hörprüfung vor der Entlassung ist unauffällig.
+L: Blutkulturen abnehmen, dann sofort behandeln: Die Antibiotikagabe wird nicht durch Bildgebung verzögert.
+L: Petechien bei Fieber und Meningismus sprechen für Meningokokken und bedeuten höchste Dringlichkeit.
+L: Bakterielle Meningitis ist meldepflichtig, und enge Kontaktpersonen brauchen eine Prophylaxe.

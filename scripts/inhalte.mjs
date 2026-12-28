@@ -151,7 +151,56 @@ for (const f of muendlich) {
 }
 if (new Set(muendlich.map((f) => f.id)).size !== muendlich.length) fehler2.push('muendlich: doppelte Kennung');
 fs.writeFileSync('public/daten/muendlich.json', JSON.stringify(muendlich));
+// Fälle des virtuellen Krankenhauses
+const klinik = []; let kf = null;
+for (const roh of fs.readFileSync('content/klinik.txt', 'utf8').split('\n')) {
+  const z = roh.trim();
+  if (!z || z[0] === '#') continue;
+  if (z[0] === '@') {
+    const [id, abt, abtName, stufe, q] = z.slice(1).split('|').map((x) => x.trim());
+    kf = { id, abt, abtName, stufe: Number(stufe), q, titel: '', person: null, grund: '', vital: {}, anamnese: [], unters: [], diag: [], dd: [], mass: [], verlauf: '', lern: [] };
+    q.split(',').map((x) => x.trim()).forEach((x) => quellen[x] || fehler2.push(`klinik ${id}: Quelle ${x} unbekannt`));
+    klinik.push(kf); continue;
+  }
+  if (!kf) { fehler2.push(`klinik: Zeile ohne Fall: ${z.slice(0, 30)}`); continue; }
+  const rest = z.slice(2).trim(), teile = rest.split('|').map((x) => x.trim());
+  switch (z.slice(0, 2)) {
+    case 'T:': kf.titel = rest; break;
+    case 'P:': {
+      const [spanne, g, text] = teile;
+      const [von, bis] = spanne.split('-').map(Number);
+      if (!(von > 0 && bis >= von)) fehler2.push(`klinik ${kf.id}: Altersspanne ${spanne}`);
+      if (!['m', 'w', 'beide'].includes(g)) fehler2.push(`klinik ${kf.id}: Geschlecht ${g}`);
+      kf.person = { von, bis, g, text }; break;
+    }
+    case 'V:': kf.grund = rest; break;
+    case 'W:': for (const t of rest.split(';')) { const [k, v] = t.split('=').map((x) => x.trim()); if (k) kf.vital[k] = v; } break;
+    case 'A:': kf.anamnese.push({ f: teile[0], a: teile[1] }); break;
+    case 'U:': kf.unters.push({ f: teile[0], a: teile[1] }); break;
+    case 'D:': kf.diag.push({ f: teile[0], a: teile[1], noetig: teile[2] === '1' }); break;
+    case 'X:': kf.dd.push({ f: teile[0], richtig: teile[1] === '1', a: teile[2] }); break;
+    case 'M:': kf.mass.push({ f: teile[0], richtig: teile[1] === '1', a: teile[2] }); break;
+    case 'E:': kf.verlauf = rest; break;
+    case 'L:': kf.lern.push(rest); break;
+    default: fehler2.push(`klinik ${kf.id}: unbekannte Zeile ${z.slice(0, 20)}`);
+  }
+}
+for (const f of klinik) {
+  if (!f.titel || !f.grund || !f.verlauf || !f.person) fehler2.push(`klinik ${f.id}: Pflichtangabe fehlt`);
+  for (const [n, l, min] of [['Anamnese', f.anamnese, 5], ['Untersuchung', f.unters, 4], ['Diagnostik', f.diag, 5], ['Differenzialdiagnosen', f.dd, 4], ['Maßnahmen', f.mass, 5], ['Lernpunkte', f.lern, 2]])
+    if (l.length < min) fehler2.push(`klinik ${f.id}: nur ${l.length} ${n}`);
+  for (const l of [...f.anamnese, ...f.unters]) if (!l.f || !l.a) fehler2.push(`klinik ${f.id}: unvollständige Zeile`);
+  for (const d of f.diag) if (!d.f || !d.a) fehler2.push(`klinik ${f.id}: Diagnostik unvollständig`);
+  if (f.dd.filter((x) => x.richtig).length !== 1) fehler2.push(`klinik ${f.id}: genau eine richtige Diagnose nötig`);
+  if (f.mass.filter((x) => x.richtig).length < 3) fehler2.push(`klinik ${f.id}: zu wenige angezeigte Maßnahmen`);
+  if (f.mass.filter((x) => !x.richtig).length < 2) fehler2.push(`klinik ${f.id}: zu wenige nicht angezeigte Maßnahmen`);
+  if (!f.diag.some((d) => d.noetig) || !f.diag.some((d) => !d.noetig)) fehler2.push(`klinik ${f.id}: Diagnostik ohne Gewichtung`);
+  for (const k of Object.keys(f.vital)) if (!['rr', 'hf', 'af', 'spo2', 'temp', 'bz', 'gcs'].includes(k)) fehler2.push(`klinik ${f.id}: Vitalwert ${k} unbekannt`);
+  if (Object.keys(f.vital).length < 6) fehler2.push(`klinik ${f.id}: zu wenige Vitalwerte`);
+}
+if (new Set(klinik.map((f) => f.abt)).size !== klinik.length) fehler2.push('klinik: jede Abteilung nur einmal');
+fs.writeFileSync('public/daten/klinik.json', JSON.stringify(klinik));
 if (fehler2.length) { console.error(fehler2.join('\n')); process.exit(1); }
 fs.writeFileSync('public/daten/labor.json', JSON.stringify({ werte, faelle: laborfaelle }));
-console.log(`${Object.keys(details).length} Strukturdetails, ${werte.length} Laborwerte, ${laborfaelle.length} Laborfälle, ${stoffe.length} Wirkstoffe, ${gewebe.length} Gewebe, ${muendlich.length} Prüfungsfragen`);
+console.log(`${Object.keys(details).length} Strukturdetails, ${werte.length} Laborwerte, ${laborfaelle.length} Laborfälle, ${stoffe.length} Wirkstoffe, ${gewebe.length} Gewebe, ${muendlich.length} Prüfungsfragen, ${klinik.length} Klinikfälle`);
 console.log(`${module.length} Module, ${lektionen.length} Lektionen, ${lektionen.reduce((a, l) => a + l.fragen.length, 0)} Aufgaben, ${begriffe.length} Lexikonbegriffe`);

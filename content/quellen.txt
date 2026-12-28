@@ -28,3 +28,5 @@ bp3d | BodyParts3D, © The Database Center for Life Science, CC BY-SA 2.1 JP; Mi
 labor | Thomas L (Hrsg.): Labor und Diagnose, TH-Books; Referenzbereiche sind labor- und methodenabhängig |
 rki | Robert Koch-Institut: Empfehlungen der Kommission für Krankenhaushygiene und Infektionsprävention (KRINKO), Händehygiene | https://www.rki.de/
 who | World Health Organization: Guidelines on Hand Hygiene in Health Care, Five Moments | https://www.who.int/
+dgn_meningitis | Deutsche Gesellschaft für Neurologie: S2k-Leitlinie Ambulant erworbene bakterielle Meningoenzephalitis, AWMF 030-089 | https://register.awmf.org/
+dgppn_depression | DGPPN u. a.: Nationale VersorgungsLeitlinie Unipolare Depression, AWMF nvl-005 | https://register.awmf.org/
