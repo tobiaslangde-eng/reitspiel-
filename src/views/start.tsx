@@ -11,7 +11,7 @@ const BEREICHE: { ziel: string; titel: string; text: string; bild?: string; icon
   { ziel: 'animation', titel: 'Animierte Abläufe', text: '14 Vorgänge in Bewegung', bild: 'lunge', icon: 'play', farbe: 'atmung' },
   { ziel: 'ekg', titel: 'EKG-Trainer', text: '20 Rhythmen befunden', bild: 'koronarien', icon: 'puls', farbe: 'blut' },
   { ziel: 'labor', titel: 'Laborwerte', text: '55 Werte, 8 Befundfälle', bild: 'niere', icon: 'sim', farbe: 'hormon' },
-  { ziel: 'histologie', titel: 'Histologie', text: '18 Gewebe im Mikroskop', bild: 'immun', icon: 'lupe', farbe: 'nerven' },
+  { ziel: 'histologie', titel: 'Histologie', text: '18 Gewebe im Mikroskop', bild: 'schema:zelle', icon: 'lupe', farbe: 'nerven' },
   { ziel: 'pharmalabor', titel: 'Pharmakologie', text: '18 Wirkstoffe im Verlauf', bild: 'leber', icon: 'medikament', farbe: 'verdauung' },
 ];
 const WERKZEUG = [
