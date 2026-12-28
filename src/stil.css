@@ -376,3 +376,24 @@ small,.klein,.stufen span,.spiele small,.faelle small{font-size:.9rem}
 .avorschau{display:block;overflow:hidden;border-radius:10px;background:var(--flaeche)}
 .avorschau svg{width:100%;height:auto;display:block}
 .avorschau svg text{display:none}
+
+/* Fachsprache und Terminologie */
+.zerleger,.tuebung,.tliste{margin:1.4rem 0}
+.zerleger input,.tliste input{flex:1;min-width:0;padding:10px 13px;border:1px solid var(--linie);border-radius:11px;background:var(--grund)}
+.zerleger label{display:block;margin:0 0 6px;font-weight:600}
+.vorschlaege{flex-wrap:wrap;gap:8px;margin:.6rem 0}
+.knopf.klein{padding:5px 10px;font-size:.88rem}
+.zerlegt{display:flex;flex-wrap:wrap;gap:4px;font:600 1.5rem/1.3 var(--titel);margin:1rem 0}
+.baustein{padding:2px 8px;border-radius:8px}
+.baustein.praefix{background:#dbe9f8;color:#1c4f85}
+.baustein.stamm{background:#e3eedd;color:#3d6030}
+.baustein.suffix{background:#f6e2dd;color:#8a3b2c}
+.unbekannt{color:var(--ink2)}
+.fuge{color:var(--ink2);opacity:.65}
+.bausteinliste{display:grid;gap:10px;margin:.8rem 0}
+.bausteinliste li{display:grid;gap:3px;padding:10px 13px;border:1px solid var(--linie);border-radius:11px}
+.bausteinliste .art{font-size:.86rem;color:var(--ink2)}
+.bausteinliste.gross{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.bausteinliste .bsp{font-size:.92rem;color:var(--ink2);display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.deutung{margin:.6rem 0}
+.tfrage{font:600 1.15rem/1.4 var(--titel);margin:.6rem 0}

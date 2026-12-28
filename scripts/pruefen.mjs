@@ -7,6 +7,7 @@ const M = await import('../src/sim/modelle.ts');
 const { FAELLE } = await import('../src/patient/faelle.ts');
 const { AKT } = await import('../src/patient/aktionen.ts');
 const MU = await import('../src/pruefung/muendlich.ts');
+const TM = await import('../src/pruefung/termini.ts');
 const E = await import('../src/ekg/modell.ts');
 const { etco2 } = await import('../src/patient/typen.ts');
 const { spiegel, wirkung } = await import('../src/pharma/modell.ts');
@@ -328,6 +329,30 @@ test('virtuelles Krankenhaus: Falldaten', () => {
     // Der Platzhalter der Person muss ersetzbar sein
     assert.ok(!/\{(Anrede|alter)\}/.test(f.person.text.replace(/\{alter\}/g, '40').replace(/\{Anrede\}/g, 'Patient')), `${f.id}: unbekannter Platzhalter`);
   }
+});
+
+test('Fachsprache: Zerlegung von Begriffen', () => {
+  const teile = JSON.parse(fs.readFileSync('public/daten/terminologie.json', 'utf8'));
+  assert.ok(teile.length >= 80, `nur ${teile.length} Bausteine`);
+  // Jeder Baustein muss in seinem eigenen Beispiel gefunden werden
+  for (const t of teile) {
+    const f = TM.zerlege(t.beispiel, teile);
+    assert.ok(f.some((x) => x.teil.teil === t.teil), `${t.teil} nicht in ${t.beispiel} gefunden`);
+  }
+  // Zusammengesetzte Begriffe werden vollständig zerlegt
+  const probe = { Perikarditis: ['peri-', 'kardi-', '-itis'], Thrombozytopenie: ['thromb-', 'zyt-', '-penie'], Hyperglykämie: ['hyper-', 'glyk-', '-ämie'] };
+  for (const [wort, erwartet] of Object.entries(probe)) {
+    const hat = TM.zerlege(wort, teile).map((x) => x.teil.teil);
+    for (const e of erwartet) assert.ok(hat.includes(e), `${wort}: ${e} fehlt (gefunden: ${hat.join(',')})`);
+  }
+  // Schreibvarianten dürfen nichts ändern
+  assert.equal(TM.normal('Zyste'), TM.normal('Cyste'));
+  assert.equal(TM.normal('Phlebitis'), TM.normal('Flebitis'));
+  // Ein Fantasiewort liefert keine falschen Treffer quer durchs Wort
+  const quatsch = TM.zerlege('Zwetschgenkuchen', teile);
+  assert.ok(quatsch.length <= 2, `zu viele Treffer in einem Nichtbegriff: ${quatsch.map((x) => x.teil.teil)}`);
+  // Lücken werden benannt
+  assert.ok(TM.luecken('Osteoporose', TM.zerlege('Osteoporose', teile)).length >= 1);
 });
 
 await run;

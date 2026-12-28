@@ -200,7 +200,25 @@ for (const f of klinik) {
 }
 if (new Set(klinik.map((f) => f.abt)).size !== klinik.length) fehler2.push('klinik: jede Abteilung nur einmal');
 fs.writeFileSync('public/daten/klinik.json', JSON.stringify(klinik));
+// Wortbestandteile der Fachsprache
+const TF = ['teil', 'art', 'herkunft', 'bedeutung', 'beispiel', 'erklaerung', 'gruppe'];
+const termini = [];
+for (const z of fs.readFileSync('content/terminologie.txt', 'utf8').split('\n')) {
+  if (!z.trim() || z[0] === '#') continue;
+  const sp = z.split('|').map((x) => x.trim());
+  if (sp.length !== TF.length) { fehler2.push(`terminologie ${sp[0]}: ${sp.length} statt ${TF.length} Felder`); continue; }
+  const o = {}; TF.forEach((f, i) => (o[f] = sp[i]));
+  if (!['praefix', 'stamm', 'suffix'].includes(o.art)) fehler2.push(`terminologie ${o.teil}: Art ${o.art} unbekannt`);
+  if (!['gr', 'lat', 'gr/lat'].includes(o.herkunft)) fehler2.push(`terminologie ${o.teil}: Herkunft ${o.herkunft} unbekannt`);
+  if (o.art === 'suffix' && !o.teil.startsWith('-')) fehler2.push(`terminologie ${o.teil}: Suffix ohne Bindestrich`);
+  if (o.art === 'praefix' && !o.teil.endsWith('-')) fehler2.push(`terminologie ${o.teil}: Präfix ohne Bindestrich`);
+  if (!o.beispiel || !o.erklaerung || !o.bedeutung) fehler2.push(`terminologie ${o.teil}: Angabe fehlt`);
+  termini.push(o);
+}
+if (termini.length < 50) fehler2.push(`terminologie: nur ${termini.length} Bestandteile`);
+if (new Set(termini.map((t) => t.teil)).size !== termini.length) fehler2.push('terminologie: doppelter Bestandteil');
+fs.writeFileSync('public/daten/terminologie.json', JSON.stringify(termini));
 if (fehler2.length) { console.error(fehler2.join('\n')); process.exit(1); }
 fs.writeFileSync('public/daten/labor.json', JSON.stringify({ werte, faelle: laborfaelle }));
-console.log(`${Object.keys(details).length} Strukturdetails, ${werte.length} Laborwerte, ${laborfaelle.length} Laborfälle, ${stoffe.length} Wirkstoffe, ${gewebe.length} Gewebe, ${muendlich.length} Prüfungsfragen, ${klinik.length} Klinikfälle`);
+console.log(`${Object.keys(details).length} Strukturdetails, ${werte.length} Laborwerte, ${laborfaelle.length} Laborfälle, ${stoffe.length} Wirkstoffe, ${gewebe.length} Gewebe, ${muendlich.length} Prüfungsfragen, ${klinik.length} Klinikfälle, ${termini.length} Wortbestandteile`);
 console.log(`${module.length} Module, ${lektionen.length} Lektionen, ${lektionen.reduce((a, l) => a + l.fragen.length, 0)} Aufgaben, ${begriffe.length} Lexikonbegriffe`);

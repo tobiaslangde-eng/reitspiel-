@@ -1,0 +1,109 @@
+# Wortbestandteile der medizinischen Fachsprache.
+# Teil | Art (praefix, stamm, suffix) | Herkunft (gr, lat) | Bedeutung | Beispiel | Erklärung des Beispiels | Gruppe
+# Die Aussprachehilfe ist eine Annäherung an die im deutschen Sprachraum übliche Schulaussprache,
+# keine wissenschaftliche Lautschrift.
+
+a-/an-|praefix|gr|ohne, fehlend|Anurie|Fehlen der Harnausscheidung|verneinung
+dys-|praefix|gr|gestört, fehlerhaft|Dysphagie|gestörtes Schlucken|verneinung
+hyper-|praefix|gr|über, zu viel|Hyperkaliämie|zu viel Kalium im Blut|menge
+hypo-|praefix|gr|unter, zu wenig|Hypoglykämie|zu niedriger Blutzucker|menge
+poly-|praefix|gr|viel|Polyurie|vermehrte Harnausscheidung|menge
+oligo-|praefix|gr|wenig|Oligurie|verminderte Harnausscheidung|menge
+makro-|praefix|gr|groß|Makrozytose|zu große rote Blutkörperchen|menge
+mikro-|praefix|gr|klein|Mikroangiopathie|Erkrankung der kleinen Gefäße|menge
+brady-|praefix|gr|langsam|Bradykardie|verlangsamter Herzschlag|zeit
+tachy-|praefix|gr|schnell|Tachypnoe|beschleunigte Atmung|zeit
+peri-|praefix|gr|um herum|Perikard|Herzbeutel, der das Herz umgibt|lage
+endo-|praefix|gr|innen|Endokard|Innenauskleidung des Herzens|lage
+epi-|praefix|gr|auf, über|Epidermis|Oberhaut|lage
+sub-|praefix|lat|unter|subkutan|unter der Haut|lage
+inter-|praefix|lat|zwischen|interkostal|zwischen den Rippen|lage
+intra-|praefix|lat|innerhalb|intravenös|in die Vene hinein|lage
+extra-|praefix|lat|außerhalb|extrazellulär|außerhalb der Zelle|lage
+retro-|praefix|lat|hinter|retrosternal|hinter dem Brustbein|lage
+trans-|praefix|lat|hindurch|transdermal|durch die Haut hindurch|lage
+prae-|praefix|lat|vor|präoperativ|vor der Operation|zeit
+post-|praefix|lat|nach|postprandial|nach dem Essen|zeit
+anti-|praefix|gr|gegen|Antikoagulation|Gegenwirkung zur Gerinnung|richtung
+dia-|praefix|gr|hindurch|Diarrhoe|Durchfall|richtung
+syn-/sym-|praefix|gr|zusammen|Symphyse|knorpelige Verbindung zweier Knochen|richtung
+kardi-|stamm|gr|Herz|Myokard|Herzmuskel|organ
+pneum-/pulmo-|stamm|gr/lat|Lunge, Luft|Pneumothorax|Luft im Pleuraspalt|organ
+hepat-|stamm|gr|Leber|Hepatitis|Leberentzündung|organ
+nephr-/ren-|stamm|gr/lat|Niere|Nephrologie|Lehre von den Nierenerkrankungen|organ
+gastr-|stamm|gr|Magen|Gastroskopie|Magenspiegelung|organ
+enter-|stamm|gr|Darm|Enteritis|Darmentzündung|organ
+derm-/kut-|stamm|gr/lat|Haut|Dermatose|Hauterkrankung|organ
+oste-|stamm|gr|Knochen|Osteoporose|poröser, abgebauter Knochen|organ
+my-/muskul-|stamm|gr/lat|Muskel|Myalgie|Muskelschmerz|organ
+neur-|stamm|gr|Nerv|Neuropathie|Nervenerkrankung|organ
+angi-/vas-|stamm|gr/lat|Gefäß|Angiografie|Darstellung der Gefäße|organ
+häm-/häma-|stamm|gr|Blut|Hämatom|Bluterguss|organ
+encephal-|stamm|gr|Gehirn|Enzephalitis|Gehirnentzündung|organ
+chol-|stamm|gr|Galle|Cholezystitis|Gallenblasenentzündung|organ
+zyst-|stamm|gr|Blase, Hohlraum|Zystitis|Blasenentzündung|organ
+arthr-|stamm|gr|Gelenk|Arthroskopie|Gelenkspiegelung|organ
+rhin-|stamm|gr|Nase|Rhinitis|Schnupfen|organ
+ot-|stamm|gr|Ohr|Otitis media|Mittelohrentzündung|organ
+ophthalm-/okul-|stamm|gr/lat|Auge|Ophthalmoskopie|Augenhintergrundspiegelung|organ
+thorak-|stamm|gr|Brustkorb|Thorakotomie|Eröffnung des Brustkorbs|organ
+-itis|suffix|gr|Entzündung|Appendizitis|Entzündung des Wurmfortsatzes|krankheit
+-ose|suffix|gr|nicht entzündliche Erkrankung, Vermehrung|Arthrose|Gelenkverschleiß|krankheit
+-pathie|suffix|gr|Leiden, Erkrankung|Kardiomyopathie|Erkrankung des Herzmuskels|krankheit
+-algie|suffix|gr|Schmerz|Neuralgie|Nervenschmerz|zeichen
+-ämie|suffix|gr|im Blut|Bakteriämie|Bakterien im Blut|zeichen
+-urie|suffix|gr|im Harn|Hämaturie|Blut im Harn|zeichen
+-penie|suffix|gr|Mangel|Thrombopenie|Mangel an Blutplättchen|zeichen
+-zytose|suffix|gr|Vermehrung von Zellen|Leukozytose|Vermehrung weißer Blutkörperchen|zeichen
+-megalie|suffix|gr|Vergrößerung|Splenomegalie|vergrößerte Milz|zeichen
+-sklerose|suffix|gr|Verhärtung|Arteriosklerose|Verhärtung der Schlagadern|krankheit
+-tomie|suffix|gr|Schnitt, Eröffnung|Laparotomie|Eröffnung der Bauchhöhle|eingriff
+-ektomie|suffix|gr|Entfernung|Appendektomie|Entfernung des Wurmfortsatzes|eingriff
+-stomie|suffix|gr|künstliche Öffnung|Kolostomie|künstlicher Darmausgang|eingriff
+-skopie|suffix|gr|Spiegelung, Betrachtung|Bronchoskopie|Spiegelung der Bronchien|eingriff
+-grafie|suffix|gr|Aufzeichnung, Darstellung|Sonografie|Darstellung mit Ultraschall|diagnostik
+-gramm|suffix|gr|Aufzeichnung als Ergebnis|Elektrokardiogramm|Aufzeichnung der Herzströme|diagnostik
+-logie|suffix|gr|Lehre von|Pathologie|Lehre von den Krankheiten|fach
+-plastik/-plastie|suffix|gr|formende Wiederherstellung|Angioplastie|Wiederherstellung eines Gefäßlumens|eingriff
+-punktion|suffix|lat|Einstich zur Entnahme|Lumbalpunktion|Entnahme von Liquor im Lendenbereich|eingriff
+-genese|suffix|gr|Entstehung|Pathogenese|Entstehung einer Krankheit|verlauf
+-plegie|suffix|gr|Lähmung|Hemiplegie|vollständige Halbseitenlähmung|zeichen
+-parese|suffix|gr|unvollständige Lähmung|Paraparese|unvollständige Lähmung beider Beine|zeichen
+-dynie|suffix|gr|Schmerz|Pleurodynie|Schmerz im Bereich des Rippenfells|zeichen
+-stase|suffix|gr|Stillstand, Stauung|Cholestase|Gallestauung|verlauf
+-trophie|suffix|gr|Ernährung, Wachstum|Hypertrophie|Vergrößerung durch Zellwachstum|verlauf
+-plasie|suffix|gr|Gewebebildung|Hyperplasie|Vermehrung der Zellzahl|verlauf
+-lyse|suffix|gr|Auflösung|Hämolyse|Auflösung roter Blutkörperchen|verlauf
+-emesis|suffix|gr|Erbrechen|Hämatemesis|Bluterbrechen|zeichen
+-pnoe|suffix|gr|Atmung|Apnoe|Atemstillstand|zeichen
+-ödem|suffix|gr|Schwellung durch Flüssigkeit|Lungenödem|Flüssigkeit im Lungengewebe|zeichen
+glyk-|stamm|gr|Zucker|Hyperglykämie|zu hoher Blutzucker|stoff
+lip-|stamm|gr|Fett|Lipolyse|Abbau von Fett|stoff
+hydr-|stamm|gr|Wasser|Hydratation|Wasserhaushalt, Flüssigkeitszufuhr|stoff
+therm-|stamm|gr|Wärme|Hypothermie|Unterkühlung|stoff
+elektr-|stamm|gr|elektrisch|Elektrokardiogramm|Aufzeichnung der Herzströme|stoff
+leuk-|stamm|gr|weiß|Leukozyt|weiße Blutzelle|zelle
+erythr-|stamm|gr|rot|Erythrozyt|rote Blutzelle|zelle
+thromb-|stamm|gr|Gerinnsel|Thrombose|Gefäßverschluss durch ein Gerinnsel|zelle
+zyt-|stamm|gr|Zelle|Zytologie|Lehre von den Zellen|zelle
+path-|stamm|gr|Leiden, Krankheit|Pathologie|Lehre von den Krankheiten|krankheit
+-om|suffix|gr|Geschwulst, Schwellung|Hämatom|Bluterguss|krankheit
+-pexie|suffix|gr|Anheftung, Befestigung|Gastropexie|operative Befestigung des Magens|eingriff
+-ptose|suffix|gr|Absinken|Nephroptose|Senkniere|zeichen
+-rrhagie|suffix|gr|starke Blutung|Menorrhagie|verstärkte Regelblutung|zeichen
+-rrhoe|suffix|gr|Fluss, Ausfluss|Diarrhoe|Durchfall|zeichen
+splen-|stamm|gr|Milz|Splenektomie|Entfernung der Milz|organ
+lith-|stamm|gr|Stein|Nephrolithiasis|Steinleiden der Niere|krankheit
+myel-|stamm|gr|Mark|Myelografie|Darstellung des Wirbelkanals|organ
+phleb-|stamm|gr|Vene|Phlebitis|Venenentzündung|organ
+arteri-|stamm|gr|Schlagader|Arteriitis|Entzündung einer Schlagader|organ
+lymph-|stamm|lat|klares Wasser, Lymphe|Lymphadenitis|Entzündung eines Lymphknotens|organ
+aden-|stamm|gr|Drüse|Adenom|gutartige Drüsengeschwulst|organ
+bronch-|stamm|gr|Luftröhrenast|Bronchitis|Entzündung der Bronchien|organ
+laryng-|stamm|gr|Kehlkopf|Laryngitis|Kehlkopfentzündung|organ
+trache-|stamm|gr|Luftröhre|Tracheotomie|Eröffnung der Luftröhre|organ
+kol-|stamm|gr|Dickdarm|Kolitis|Entzündung des Dickdarms|organ
+pyel-|stamm|gr|Nierenbecken|Pyelonephritis|Entzündung von Nierenbecken und Niere|organ
+onk-|stamm|gr|Geschwulst|Onkologie|Lehre von den Geschwulsterkrankungen|krankheit
+sept-/seps-|stamm|gr|Fäulnis, Infektion|Sepsis|lebensbedrohliche Reaktion auf eine Infektion|krankheit
+ur-|stamm|gr|Harn|Urologie|Lehre von den Harnorganen|organ
