@@ -8,6 +8,7 @@ const { FAELLE } = await import('../src/patient/faelle.ts');
 const { AKT } = await import('../src/patient/aktionen.ts');
 const MU = await import('../src/pruefung/muendlich.ts');
 const TM = await import('../src/pruefung/termini.ts');
+const NZ = await import('../src/lib/netz.ts');
 const E = await import('../src/ekg/modell.ts');
 const { etco2 } = await import('../src/patient/typen.ts');
 const { spiegel, wirkung } = await import('../src/pharma/modell.ts');
@@ -353,6 +354,33 @@ test('Fachsprache: Zerlegung von Begriffen', () => {
   assert.ok(quatsch.length <= 2, `zu viele Treffer in einem Nichtbegriff: ${quatsch.map((x) => x.teil.teil)}`);
   // Lücken werden benannt
   assert.ok(TM.luecken('Osteoporose', TM.zerlege('Osteoporose', teile)).length >= 1);
+});
+
+test('Wissensnetz: Schichten und Anordnung', () => {
+  const ix = JSON.parse(fs.readFileSync('public/daten/index.json', 'utf8'));
+  const tiefe = NZ.schichten(ix.module.map((m) => ({ id: m.id, vor: m.vor ?? [] })));
+  // Jedes Modul liegt hinter allen seinen Voraussetzungen
+  for (const m of ix.module) for (const v of m.vor ?? []) assert.ok(tiefe[m.id] > tiefe[v], `${m.id} liegt nicht hinter ${v}`);
+  assert.ok(Object.values(tiefe).some((t) => t === 0), 'kein Einstiegsmodul');
+  const netz = NZ.baueNetz(ix);
+  assert.equal(netz.knoten.length, ix.module.length);
+  // Keine zwei Knoten an derselben Stelle
+  const orte = new Set(netz.knoten.map((k) => `${k.x}/${k.y}`));
+  assert.equal(orte.size, netz.knoten.length, 'Knoten überlagern sich');
+  // Alle Knoten liegen innerhalb der angegebenen Fläche
+  for (const k of netz.knoten) { assert.ok(k.x > 0 && k.x < netz.breite, `${k.id} liegt außerhalb`); assert.ok(k.y > 0 && k.y < netz.hoehe, `${k.id} liegt außerhalb`); }
+  // Kanten zeigen immer nach rechts, also in Lernrichtung
+  for (const kante of netz.kanten) {
+    const a = netz.knoten.find((k) => k.id === kante.von), b = netz.knoten.find((k) => k.id === kante.zu);
+    assert.ok(a.x < b.x, `Kante ${kante.von}->${kante.zu} zeigt zurück`);
+  }
+  // Eigene Verbindungen kommen hinzu, unbekannte werden verworfen
+  const mit = NZ.baueNetz(ix, [{ von: ix.module[0].id, zu: ix.module[3].id, text: 'Test' }, { von: 'gibtesnicht', zu: ix.module[1].id }]);
+  assert.equal(mit.kanten.filter((k) => k.eigen).length, 1);
+  // Ein Ring in den Voraussetzungen bringt die Anordnung nicht zum Stillstand
+  const ring = NZ.schichten([{ id: 'a', vor: ['b'] }, { id: 'b', vor: ['a'] }, { id: 'c', vor: [] }]);
+  assert.equal(ring.c, 0);
+  assert.ok(Number.isFinite(ring.a) && Number.isFinite(ring.b));
 });
 
 await run;
