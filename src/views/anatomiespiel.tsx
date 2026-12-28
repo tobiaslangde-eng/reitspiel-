@@ -62,6 +62,33 @@ const SAETZE: Record<string, Satz> = {
   gehirn: { t: 'Gehirn von der Seite', e: ['nerven'], nur: true, m: [[/^middle frontal gyrus/, 'L'], [/^precentral gyrus/, 'L'], [/^postcentral gyrus/, 'L'], [/^occipital lobe/, 'L'], [/^middle temporal gyrus/, 'L'], [/^cerebellum/], [/^angular gyrus/, 'L']], blick: [1, 0, 0] },
   gefaesse: { t: 'Große Gefäße', e: ['gefaesse'], m: [[/^superior vena cava/], [/^arch of aorta/], [/^descending aorta/], [/^inferior vena cava/], [/^common carotid artery/, 'R'], [/^renal vein|^renal artery/, 'L'], [/^external iliac artery/, 'R'], [/^femoralis-a/, 'R']], blick: [0, 0, 1] },
 };
+
+/** Schiebt Punkte auseinander, die einander im Bild überdecken, damit jeder anklickbar bleibt */
+function entzerre(punkte: { x: number; y: number }[], abstand = 44, breite = 0, hoehe = 0) {
+  const p = punkte.map((q) => ({ ...q }));
+  const halte = (q: { x: number; y: number }) => {
+    if (breite > 60) q.x = Math.min(breite - 24, Math.max(24, q.x));
+    if (hoehe > 60) q.y = Math.min(hoehe - 24, Math.max(24, q.y));
+  };
+  for (let runde = 0; runde < 12; runde++) {
+    let bewegt = false;
+    for (let i = 0; i < p.length; i++) for (let j = i + 1; j < p.length; j++) {
+      let dx = p[j].x - p[i].x, dy = p[j].y - p[i].y;
+      let d = Math.hypot(dx, dy);
+      if (d >= abstand) continue;
+      if (d < 0.01) { dx = 1; dy = 0; d = 1; }
+      const schub = (abstand - d) / 2 / d;
+      p[i].x -= dx * schub; p[i].y -= dy * schub;
+      p[j].x += dx * schub; p[j].y += dy * schub;
+      bewegt = true;
+    }
+    p.forEach(halte);
+    if (!bewegt) break;
+  }
+  p.forEach(halte);
+  return p;
+}
+
 function Zuordnen({ id }: { id: string }) {
   const S = SAETZE[id], { name, zweit } = useName(), [ziele, setZ] = useState<{ s: Struktur; v: THREE.Vector3 }[]>([]), [pos, setPos] = useState<{ x: number; y: number }[]>([]), [zu, setZu] = useState<Record<number, string>>({}), [wahl, setWahl] = useState(''), [zieh, setZieh] = useState<{ id: string; x: number; y: number } | null>(null), [fertig, setF] = useState(false), start = useRef<{ id: string; x: number; y: number } | null>(null);
   const { canvas, k, fehler, laedt, nochmal } = useKoerper(S.e, (k) => {
@@ -69,7 +96,7 @@ function Zuordnen({ id }: { id: string }) {
     const l = S.m.map(([r, s]) => k.alle.filter((x) => r.test(x.k) && (!s || !x.s || x.s === s)).sort((a, b) => b.t - a.t)[0]).filter(Boolean);
     k.fliegeZu(l.map((s) => s.id), 0.98, false, new THREE.Vector3(...S.blick)); setZ(l.map((s) => ({ s, p: k.sichtpunkt(s, 12) })).filter((x) => x.p).map((x) => ({ s: x.s, v: x.p!.v })));
   });
-  useEffect(() => { if (!k || !ziele.length) return; const f = () => setPos(ziele.map((z) => k.zuBild(z.v))); k.beiFrame = f; f(); return () => { k.beiFrame = null; }; }, [k, ziele]);
+  useEffect(() => { if (!k || !ziele.length) return; const f = () => { const r = canvas.current?.getBoundingClientRect(); setPos(entzerre(ziele.map((z) => k.zuBild(z.v)), 44, r?.width ?? 0, r?.height ?? 0)); }; k.beiFrame = f; f(); return () => { k.beiFrame = null; }; }, [k, ziele]);
   const chips = useMemo(() => mische(ziele.map((z) => z.s)), [ziele]), frei = chips.filter((s) => !Object.values(zu).includes(s.id));
   const lege = (n: number, sid: string) => { if (fertig || !sid) return; const x = { ...zu }; for (const i in x) if (x[i] === sid) delete x[i]; x[n] = sid; setZu(x); setWahl(''); };
   const pinBei = (x: number, y: number) => { const r = canvas.current!.getBoundingClientRect(); let best = -1, d = 46; pos.forEach((p, i) => { const e = Math.hypot(p.x + r.left - x, p.y + r.top - y); if (e < d) { d = e; best = i; } }); return best; };
